@@ -1,0 +1,35 @@
+# This project shares a directory with local PDFs, holdout cases and private notes.
+# Track only the paths below. Add new paths deliberately and review the staged diff.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CONTRIBUTING.md
+
+!/academic-response/
+!/academic-response/SKILL.md
+!/academic-response/agents/
+!/academic-response/agents/openai.yaml
+!/academic-response/references/
+!/academic-response/references/*.md
+
+!/knowledge/
+!/knowledge/cases.json
+!/knowledge/build.py
+!/knowledge/README.md
+!/knowledge/maintenance.md
+!/knowledge/strategies.md
+!/knowledge/index.md
+!/knowledge/followups.md
+!/knowledge/cases/
+!/knowledge/cases/D[0-9][0-9].md
+
+!/scripts/
+!/scripts/build_skill.py
+!/scripts/check_repo.py
+!/docs/
+!/docs/validation.md
+!/.github/
+!/.github/pull_request_template.md
+!/.github/workflows/
+!/.github/workflows/check.yml
