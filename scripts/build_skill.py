@@ -13,9 +13,8 @@ TOPICS = dict(zip("ABCDEFG", (
     "measurement", "comparison", "statistics", "generalization",
     "bias", "claims", "verification",
 )))
-FILES = ("SKILL.md", "agents/openai.yaml") + tuple(
-    f"references/{name}.md" for name in (*TOPICS.values(), "reply", "sources")
-)
+GUIDES = (*TOPICS.values(), "reply", "followups", "sources")
+FILES = ("SKILL.md", "agents/openai.yaml") + tuple(f"references/{name}.md" for name in GUIDES)
 
 
 def require(ok, message):
@@ -76,6 +75,11 @@ def verify(data, expected):
         cited = set(re.findall(r"D\d+\.\d+(?!\d)", body))
         assigned = {key for key, q in issues.items() if q["topic"] == topic}
         require(assigned <= cited <= set(issues), (name, assigned - cited, cited - set(issues)))
+    followups = (INDEX.parent / "followups.md").read_text(encoding="utf-8")
+    examples = set(re.findall(r"D\d+\.\d+(?!\d)", followups))
+    require(examples and examples <= set(issues), "Unknown follow-up case")
+    require({issues[x]["feedback_type"] for x in examples} == {"followup", "specific"},
+            "Follow-up guide needs documented follow-ups and issue-specific feedback")
     paths = {SKILL / f for f in FILES}
     linked = set()
     for path in paths:
@@ -91,7 +95,7 @@ def verify(data, expected):
             require(target in paths, (path, link))
             if path.name == "SKILL.md":
                 linked.add(target)
-    require(set(INDEX.parent / (n + ".md") for n in (*TOPICS.values(), "reply", "sources")) <= linked,
+    require(set(INDEX.parent / (n + ".md") for n in GUIDES) <= linked,
             "A reference is missing from the skill entry point")
 
 

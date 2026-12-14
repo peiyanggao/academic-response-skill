@@ -51,6 +51,10 @@
 
 > We retained quarterly estimates because annual aggregation would obscure the within-year changes addressed by our research question. We have clarified the time scale in the Methods. The quarterly estimates remain less precise for sites with fewer observations.
 
-## 交付前反查
+## 两个方向核对
 
-逐条从英文往回找证据。核对正负号、单位、参照组、分母、时间窗、效应尺度、区间上下限和图号。对 primary、only、all、significantly、we have revised、did not、unavailable 分别找依据。把上轮中文解释与英文成稿对齐，确认后者没有改掉研究对象或把解释限制写成操作事实。若补充结果改变方向或精度，逐处核查摘要、正文、图注和回复。只标明影响提交的未决项，其他可完成部分照常交付。
+**从来信查漏答。** 对方若直接问“是否做过”“谁看得见”或“改在哪一处”，只说结果无法证明某种结论，仍可能回避了问题。确实无法确认时，在供作者审阅的回复中说清记录能支持到哪里。要交正式定稿且这项事实不可缺时，单列待确认的记录，不替作者断言整个团队缺少资料。只要求英文时，在英文里保留必要限定。
+
+**从回信查越界。** 圈出每个主语、数量词、动作和时态，核对证据能否支持同一对象和同一范围。未寄出的拟稿有误，直接改对，不虚构先前给编辑的说法。旧信确实已寄且错误来源未查明，说明已核实的更正和仍不明的原因。只有事实支持时才说错误由何而来。
+
+复核正负号、参照组、分母、时间窗、区间和图号。对 primary、only、all、significantly、we have revised、did not、unavailable 分别找依据。若补充结果改变方向或精度，逐处核查摘要、正文、图注和回复。只标明影响提交的未决项，其他可完成部分照常交付。
