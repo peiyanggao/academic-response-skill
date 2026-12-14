@@ -2,9 +2,9 @@
 
 给准备修回论文的作者。先读清审稿人和编辑在问什么，再判断哪条证据会改变修订方案。作者确认实际完成的工作后，技能可以起草英文逐点回复，核对回信和稿件是否一致。
 
-**当前为 v0.2 验证版。** 本仓库用于私有开发。对 8 篇新论文的验证尚未证明新版稳定优于 v0.1。[查看验证结果与局限](docs/validation.md)
+**当前分支为 v0.3 开发候选版。** 在 8 个真实复审案例中，v0.3 有 5 题获两评满分，v0.2 有 2 题。另 8 个模拟修回咨询，两版均为 9.625/10。保留两个旧版对照。[查看验证结果与局限](docs/validation.md)
 
-[技能入口](academic-response/SKILL.md) · [案例知识库](knowledge/README.md) · [开发与检查](CONTRIBUTING.md) · [比较两版](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation)
+[技能入口](academic-response/SKILL.md) · [案例知识库](knowledge/README.md) · [开发与检查](CONTRIBUTING.md) · [v0.2 验证版](https://github.com/peiyanggao/academic-response-skill/tree/v0.2-validation)
 
 ## 从一条意见开始
 
@@ -14,6 +14,18 @@
 
 只需解释意见时，可以直接贴脱敏后的来信。需要回信时，再补充原稿关键句、相应结果、已经完成的改动和仍待确认的事项。作者在发信前应逐条复核数字、图表编号、修改位置和关键事实。
 
+## 同一条意见，三种答法
+
+下面是虚构的写作示范。审稿人问的是组间差异，只给出两组各自的估计值，还缺哪一步取决于作者手上的材料。
+
+| 作者核实的情况 | 可以怎么处理 |
+|---|---|
+| 只有分组表，暂时没找到比较结果 | 先找同一模型的交互项或直接对比输出。可以先说明分组估计本身不能回答组间差异，不断言从未检验。 |
+| 确认没做直接比较，已删除摘要中的组间优势，编辑允许保留描述 | 可写 “We did not directly compare the groups. We have removed the claim of a between-group advantage from the abstract.” 若正文仍有比较性措辞，先一并核实。 |
+| 已做直接比较，结果还没写进稿件 | 核对差值方向、尺度和区间。可据实说明已做分析，等结果写入后再给出稿内位置。若编辑明确要求报告比较结果，仅删除结论仍需另行说明。 |
+
+如果上轮只补了分组表，复审可能会问直接比较的结果在哪里。若审稿人只要求删除无法支持的优势表述，相关段落又已改完，可以先核对修订稿，避免无目的地加做分析。更多例子见[复审追问指南](academic-response/references/followups.md)。
+
 ## 本地使用
 
 将 `academic-response/` 整个目录放到支持 `SKILL.md` 的工具所使用的技能目录，保留 `agents/` 和 `references/` 结构。只想浏览内容时，可以先看[逐点回复核查指南](academic-response/references/reply.md)。
@@ -22,10 +34,10 @@
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.2.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.3.zip
 ```
 
-构建器只打包 11 个技能文件。已有同名包的内容不同会停止，开发时请另取输出文件名。
+构建器只打包 12 个技能文件。已有同名包的内容不同会停止，开发时请另取输出文件名。
 
 ## 开发材料
 
