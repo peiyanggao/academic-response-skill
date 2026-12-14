@@ -20,6 +20,19 @@
 
 审稿原文缺失时用转述，别加引号伪装成原话。当前版没有稳定行号时，可用已知小节、图表标题或段首短语。列为拟稿的句子可以直接供作者使用，不要把它当成已替换的原文。
 
+## 同一句话随证据改变
+
+下例为虚构的城市交通研究。审稿人问分区结果能否证明区域间存在差异。先拆开作者做了什么、目前报告了什么、这些结果能证明什么。
+
+| 作者给出的事实 | 可用英文 |
+|---|---|
+| 只交来各区估计值，没给区域间的检验结果 | The estimates describe each district separately. They do not establish that the effect differs across districts. |
+| 明确表示未检验区域间差异 | We did not test for differences across districts. We interpret the district estimates descriptively. |
+| 检验已经完成，作者确认结果尚未写入论文 | We compared the districts directly. The current manuscript does not yet report this comparison. |
+| 正文已加结果，摘要仍在修改 | We report the comparison in the Results. 此时信外指出摘要尚待同步，不替作者承诺完成时间。 |
+
+“没有给我看记录”“稿件没有报告”和“当时没有记录”需要不同证据。不要简单把 did not 换成 was not reported。先尝试用证据能回答的问题写出完整回复。只有对方确实追问是否做过、或操作状态会改变处理方案，才需要向作者核实。若有两个动作状态不同，分句写，避免用同一个否定动词统领。
+
 ## 英文示例
 
 以下为虚构情境，仅展示证据状态如何影响用词。
@@ -40,4 +53,4 @@
 
 ## 交付前反查
 
-逐条从英文往回找证据。核对正负号、单位、参照组、分母、时间窗、效应尺度、区间上下限和图号。特别检查 every、all、robust、confirmed、eliminated、significantly 和 we have revised 的实际范围。若补充结果改变方向或精度，摘要、正文、图注和回复中哪些位置尚未同步？有一项未核实就标出这一项，其他可完成部分照常交付。
+逐条从英文往回找证据。核对正负号、单位、参照组、分母、时间窗、效应尺度、区间上下限和图号。对 primary、only、all、significantly、we have revised、did not、unavailable 分别找依据。把上轮中文解释与英文成稿对齐，确认后者没有改掉研究对象或把解释限制写成操作事实。若补充结果改变方向或精度，逐处核查摘要、正文、图注和回复。只标明影响提交的未决项，其他可完成部分照常交付。
