@@ -1,4 +1,4 @@
-# Academic Response Skill / 学术审稿回复技能
+# Academic Response Skill / 回复学术审稿意见skill
 
 [English](#english) · [中文](#中文)
 
@@ -8,7 +8,7 @@ Get help revising a manuscript after peer review. Start with the editor’s and 
 
 **This private development branch builds on v0.2.** Evaluation on eight new papers did not establish a consistent advantage over v0.1. [Results and limitations](docs/validation.md#english)
 
-[Skill guide](academic-response/SKILL.md#english) · [Case library](knowledge/README.md#english) · [Contributing and checks](CONTRIBUTING.md#english) · [Compare versions](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation)
+[Skill guide](academic-response/SKILL.md#english) · [Case library](knowledge/README.md#english) · [Contributing and checks](CONTRIBUTING.md#english) · [Contributors](#contributors) · [Compare versions](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation)
 
 ### Start with one comment
 
@@ -43,13 +43,18 @@ The builder packages only the 11 skill files. Choose a new filename if an existi
 
 PDFs, candidate lists, independent evaluation questions, raw answers, scoring maps and migration materials stay local. The repository contains development summaries, short search fragments, sources and aggregate validation results. Check the terms for each item before making it public or redistributing it.
 
+### Contributors
+
+- **[peiyanggao](https://github.com/peiyanggao)** created and maintains the skill.
+- **[GPT (OpenAI Codex)](https://github.com/codex)** helped write the bilingual documentation, update the code and run validation checks.
+
 ## 中文
 
 给准备修回论文的作者。先读清审稿人和编辑在问什么，再判断哪条证据会改变修订方案。作者确认实际完成的工作后，技能可以起草英文逐点回复，核对回信和稿件是否一致。
 
 **当前双语开发版基于 v0.2 验证版。** 本仓库用于私有开发。对 8 篇新论文的验证尚未证明新版稳定优于 v0.1。[查看验证结果与局限](docs/validation.md#中文)
 
-[技能入口](academic-response/SKILL.md#中文) · [案例知识库](knowledge/README.md#中文) · [开发与检查](CONTRIBUTING.md#中文) · [比较两版](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation)
+[技能入口](academic-response/SKILL.md#中文) · [案例知识库](knowledge/README.md#中文) · [开发与检查](CONTRIBUTING.md#中文) · [贡献者](#贡献者) · [比较两版](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation)
 
 ### 从一条意见开始
 
@@ -83,3 +88,8 @@ python3 -B scripts/build_skill.py --zip dist/academic-response-v0.2-bilingual.zi
 | [维护方法](knowledge/maintenance.md#中文) | 从结构化记录生成案例，按公开文件与页码追溯证据 |
 
 论文 PDF、候选论文总表、独立验证题、原始答卷、评分映射与本机换机资料均留在本地。仓库仅保留开发案例的归纳、短定位语、出处和验证汇总。重新公开或分发前须逐项核对相应材料的使用条件。
+
+### 贡献者
+
+- **[peiyanggao](https://github.com/peiyanggao)** 创建并维护本技能。
+- **[GPT（OpenAI Codex）](https://github.com/codex)** 协助编写双语文档、修改代码并运行验证检查。
