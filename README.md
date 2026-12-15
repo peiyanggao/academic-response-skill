@@ -32,13 +32,15 @@ A subgroup table alone may prompt a request for the direct comparison in the nex
 
 ### Use locally
 
+The Chinese display name is **回复学术审稿意见skill**. Use `academic-response` as the skill identifier in both languages.
+
 Copy the entire `academic-response/` directory into the skills directory of a tool that supports `SKILL.md`. Keep `agents/` and `references/` in place. To read an example first, open the [point-by-point reply guide](academic-response/references/reply.md#english).
 
 Run the following commands from the repository root to check the project and build a ZIP of the runtime files. Routine checks use Git and the Python 3 standard library. They require no papers, API keys or model calls.
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.3-bilingual.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.3-dev.zip
 ```
 
 The builder packages only the 12 skill files. Choose a new filename if an existing ZIP has different contents. The bilingual build changes the runtime text. The reported scores and hashes refer to the original frozen builds. The bilingual build has yet to undergo the same evaluation.
@@ -90,13 +92,15 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 ### 本地使用
 
+中文显示名为 **回复学术审稿意见skill**。中英文均使用 `academic-response` 作为技能标识。
+
 将 `academic-response/` 整个目录放到支持 `SKILL.md` 的工具所使用的技能目录，保留 `agents/` 和 `references/` 结构。只想浏览内容时，可以先看[逐点回复核查指南](academic-response/references/reply.md#中文)。
 
 在项目根目录运行以下命令即可检查并生成包含运行文件的 ZIP。常规检查需要 Git 和 Python 3，使用标准库，无需下载论文、配置 API 密钥或调用模型。
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.3-bilingual.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.3-dev.zip
 ```
 
 构建器只打包 12 个技能文件。已有同名包的内容不同会停止，开发时请另取输出文件名。双语版改动了技能运行文本。所列分数和校验值对应原始冻结包，双语版尚未接受同样的评估。
