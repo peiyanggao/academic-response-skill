@@ -16,6 +16,8 @@ Quote or accurately paraphrase the verb, scope or time expression that most need
 
 ### When two approaches are feasible
 
+Use the [decision guide](decision.md#english) to choose between checking existing results, revising the claim and doing new work. If a narrower claim would abandon the main question, say so before recommending it.
+
 Start with the sentence the author wants to keep. Suppose a table reports errors by site while the text claims higher accuracy on the same records. If site-level performance suffices, describe the samples and metrics and withdraw the paired advantage. If the main contribution depends on that advantage, locate shared record IDs and prediction outputs. Only an overlap permits a paired difference on those records. If pairing excludes records, state which ones and how that changes the scope. More runs cannot recover irretrievably lost correspondence.
 
 Saving time cannot waive an explicit editorial request. If it is infeasible, give the constraint, alternative evidence and questions requiring the editor’s decision. If timing or budget is unknown, compare the material and work required without inventing durations.
@@ -43,6 +45,8 @@ Seven issues from six papers.
 | 研究对象无法代表整个领域（D13.4） | 说明纳入对象有何特点、哪些对象影响不同。把普遍建议改为适用条件，同时避免宣称未研究的情形一定不受影响 |
 
 ### 两条路都能走时
+
+按[决策指南](decision.md#中文)判断是核对已有结果、调整表述，还是补做分析。若收窄后无法回答核心问题，先说明这一代价。
 
 把选择落在作者想保留的那句话上。举例说，现有表格按各站分别列出误差，正文却说新方法在同一批记录上更准。若只需报告各站表现，补清样本和指标、撤回配对优势就够了。若核心贡献依赖配对优势，先找两法共有的记录编号与预测输出，有交集才值得计算同一批记录上的差异。若配对缩小了样本，交代排除了哪些记录，结论范围如何变化。连原始对应关系都无法重建时，单纯增加重复运行次数无济于事。
 

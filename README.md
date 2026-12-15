@@ -6,7 +6,11 @@
 
 Get help revising a manuscript after peer review. Start with the editor’s and reviewers’ questions, then identify the evidence that would change your revision plan. Once you confirm what you actually did, the skill can draft a point-by-point reply in English and check it against your manuscript.
 
-**v0.4.1 is a bilingual development candidate.** It helps the author decide when a reply is sufficient, which claim would need more evidence and whether the editor still requires action. Word searches distinguish old values from current text. In small paired checks, v0.4 and v0.4.1 received the same scores on new tasks. [Checks and limitations](docs/validation.md#english)
+**v0.4.2 is a bilingual development candidate.** Ask whether a revision needs a new analysis, a correction to an existing result or a clearer explanation. The [decision guide](academic-response/references/decision.md#english) separates what the editor still needs from what the evidence supports. [Checks and limitations](docs/validation.md#english)
+
+> The reviewer accepted a narrower claim. We also offered to send another table. Do we have to rerun the analysis?
+
+Check what was promised and what the editor actually requested. If the claim has been narrowed and the results still hold, an optional table can remain optional. If the required table already exists, attach it. If the new figures undermine the claim that remains, resolve the discrepancy before sending the letter.
 
 [Skill guide](academic-response/SKILL.md#english) · [Case library](knowledge/README.md#english) · [Contributing and checks](CONTRIBUTING.md#english) · [Contributors](#contributors) · [v0.2 validation build](https://github.com/peiyanggao/academic-response-skill/tree/v0.2-validation)
 
@@ -48,10 +52,10 @@ Run the following commands from the repository root to check the project and bui
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.1-dev.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.2-dev.zip
 ```
 
-The ZIP contains 14 runtime files, including the two optional helpers. Both use only the Python standard library. Text-only consultations require no scripts. Choose a new filename if an existing ZIP has different contents. Earlier evaluation scores apply to the original frozen builds.
+The ZIP contains 15 runtime files, including the two optional helpers. Both use only the Python standard library. Text-only consultations require no scripts. Choose a new filename if an existing ZIP has different contents. Earlier evaluation scores apply to the original frozen builds.
 
 ### Development resources
 
@@ -74,7 +78,11 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 给准备修回论文的作者。先读清审稿人和编辑在问什么，再判断哪条证据会改变修订方案。作者确认实际完成的工作后，技能可以起草英文逐点回复，核对回信和稿件是否一致。
 
-**v0.4.1 是双语开发候选版。** 协助作者判断现有答复是否足够、保留哪句结论才需补证、编辑还有哪些明确要求。检索 Word 时区分旧值与现行文字。小规模配对检查中，v0.4 和 v0.4.1 在新题上逐题同分。[查看检查结果与局限](docs/validation.md#中文)
+**v0.4.2 是双语开发候选版。** 可以询问一条意见究竟需要重算、纠正原结果，还是说清已经做过的事。[决策指南](academic-response/references/decision.md#中文)分别处理编辑仍要求什么、证据能支持什么。[检查结果与局限](docs/validation.md#中文)
+
+> 审稿人接受收窄结论。我们还主动提出可以再给一张表。现在必须重算吗？
+
+先看作者承诺了什么、编辑实际要求什么。若结论已收窄且结果仍成立，可选表格可以不交。若编辑确实要表，现成表格补入即可。若新数字动摇了保留的结论，寄信前仍须解决矛盾。
 
 [技能入口](academic-response/SKILL.md#中文) · [案例知识库](knowledge/README.md#中文) · [开发与检查](CONTRIBUTING.md#中文) · [贡献者](#贡献者) · [v0.2 验证版](https://github.com/peiyanggao/academic-response-skill/tree/v0.2-validation)
 
@@ -116,10 +124,10 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.1-dev.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.2-dev.zip
 ```
 
-ZIP 包含 14 个运行文件，含两个仅使用 Python 标准库的可选工具。纯文字咨询无需运行脚本。已有同名包的内容不同会停止，开发时请另取输出文件名。早期评估分数仅对应当时冻结的版本。
+ZIP 包含 15 个运行文件，含两个仅使用 Python 标准库的可选工具。纯文字咨询无需运行脚本。已有同名包的内容不同会停止，开发时请另取输出文件名。早期评估分数仅对应当时冻结的版本。
 
 ### 开发材料
 

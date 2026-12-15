@@ -27,7 +27,7 @@ python3 -B scripts/check_repo.py --staged
 ```
 
 The default `python3 -B scripts/check_repo.py` checks tracked files and new, unignored files in the working directory. With `--staged` it reads each file from the Git index. It checks local links, language sections, generated case pages and the skill archive in a temporary directory.
-The check compares each ZIP entry with its source, introduces an invalid follow-up ID in a disposable copy and tries to overwrite the ZIP with different contents. Both builds must stop and preserve the original ZIP.
+The check compares each ZIP entry with its source. In disposable copies it adds an invalid case ID to the follow-up and decision guides in turn, then tries to replace the ZIP with different contents. All three builds must stop and preserve the original ZIP.
 The same check runs `scripts/test_runtime.py` against the two helpers extracted from the new ZIP. Run `python3 -B scripts/test_runtime.py` for just the working-tree tests. They use generated Word markup and integer counts to check revision handling, table positions, rounding boundaries and invalid inputs. The temporary files are removed afterward. Check translation accuracy, scientific judgments and external link availability separately.
 
 ### Update cases and sources
@@ -81,7 +81,7 @@ git diff --cached --check
 python3 -B scripts/check_repo.py --staged
 ```
 
-普通的 `python3 -B scripts/check_repo.py` 会检查工作目录中已跟踪和未忽略的新文件。`--staged` 从 Git 暂存区逐个读取文件，在临时目录中验证相对链接、双语分区、知识库派生页和技能包。检查程序逐个比对 ZIP 文件和技能目录，还会在临时副本中加入无效的复审案例编号、尝试用改动后的内容覆盖原包。两次构建都应停止并保留原包。
+普通的 `python3 -B scripts/check_repo.py` 会检查工作目录中已跟踪和未忽略的新文件。`--staged` 从 Git 暂存区逐个读取文件，在临时目录中验证相对链接、双语分区、知识库派生页和技能包。检查程序逐个比对 ZIP 文件和技能目录，还会在临时副本中分别给复审指南和决策指南加入无效案例编号，并尝试用改动后的内容覆盖原包。三次构建都应停止并保留原包。
 同一次检查还会从新 ZIP 中取出两个工具并运行 `scripts/test_runtime.py`。若只想检查工作目录的工具，运行 `python3 -B scripts/test_runtime.py` 即可。测试用程序生成的 Word 标记和整数计数核对修订、表格位置、舍入边界及无效输入。检查结束后临时文件自动移除。译文准确性、学术判断和外部链接的在线可用性仍需另行核对。
 
 ### 更新案例与来源

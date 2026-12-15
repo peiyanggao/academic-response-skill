@@ -23,6 +23,8 @@ For a mixed revision, pair each claim with the exact object and version, the aut
 
 For a direct question about an unknown action, answer the supported part and say which fact remains unconfirmed. For a draft with no side notes allowed, retain material exceptions in the requested language. Omit routine reminders. Reserve “we will” for plans the author has accepted. If a conflict blocks submission, provide usable text and identify the unresolved claim without calling the letter ready.
 
+When the author asks if a reply is ready, [check the evidence](decision.md#english) separately from the submission tasks. A comparison can be sufficient and its file still missing. Conversely, a complete folder can contain an unsupported claim. Name the specific obstacle to sending and the smallest fix. Limit clearance to the items inspected.
+
 ### Write paragraphs the reader can verify
 
 Keep the original numbering. Lead with the answer, explain the evidence and its scope, then state what changed and where. When shortening, cut repeated thanks and general assurances first. Keep the action already taken next to any remaining condition. Preserve the original and corrected values when requested, the reason if established, the location and any limitation that changes the interpretation. A single numerical correction may need only the correction and its location.
@@ -98,6 +100,8 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 | 标为终稿的文件与回复冲突 | 先对齐版本、日期、结局和表行再决定改哪一处。旧附件本身不足以推翻作者后续确认。 |
 
 若对方直接问到未知事项，先答有依据的部分，说明哪一点仍未确认。只允许交回信草稿时，用指定语言保留影响判断的例外，省去内部提醒。作者已同意的计划才能写成“我们将”。若有妨碍定稿的冲突，交付可用部分并指出待确认的断言，避免声称可以发送。
+
+作者问能否提交时，分别[判断证据是否充分](decision.md#中文)和材料是否齐全。比较已经足够，附件仍可能没放进去。文件都齐了，结论也可能缺依据。指出阻碍提交的具体事项及最小改动，只对核对过的部分下判断。
 
 ### 写出让对方能核实的段落
 

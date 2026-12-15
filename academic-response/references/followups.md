@@ -11,7 +11,7 @@
 1. **What did the reviewer ask for?** Separate each required answer from examples and permitted alternatives. Name the action already taken and the part it resolves. If the author asked for just one prediction, check all parts internally before choosing.
 2. **What claim remains?** Read the revised claim alongside the original concern. If an accepted alternative or a narrower conclusion already answers it, check where the change should be visible. Test whether any echo of the stronger claim survives in the abstract, figure captions or reply. Keep an explicit editorial requirement in force.
 3. **What evidence could overturn that judgment?** Check the most informative record. If a reply promises coverage of “all” cases, look for an exclusion, fixed value or untested condition. State what an exception would change. If you have not seen the record, leave the exception open.
-4. **Where should the author stop?** If a specific gap remains, predict one question and say why it matters. Otherwise say that further substantive work looks unlikely and give one final check. A missing illustration or an optional invitation to add detail may need only a pointer. Keep predictions out of the list of actual requests.
+4. **Where should the author stop?** Before treating a voluntary offer as unfinished work, ask whether the original request is already met. Use the [decision guide](decision.md#english) if resolving the gap could require new analysis. If a specific gap remains, predict one question and say why it matters. Otherwise say that further substantive work looks unlikely and give one final check. A missing illustration or an optional invitation to add detail may need only a pointer. Keep predictions out of the list of actual requests.
 
 **Example.** A reviewer permits either a comparison on the same records or removal of a superiority claim. If the claim has been withdrawn throughout, verify the revised figure legend and stop. If the editor separately requests the comparison, locate the paired records or explain their absence and ask whether a narrower account is acceptable.
 
@@ -40,7 +40,7 @@ Record the speaker, issue and requested action separately. The same reviewer can
 1. **对方要什么？** 将逐项必答的请求与举例、允许的替代方案分开。说明作者已经做了什么、解决了哪一部分。作者只要一个预判时，先在内部核对各项，再选最关键的一项。
 2. **现在还主张什么？** 把修订后的结论和原疑虑放在一起。若已允许的替代方案或收窄结论已足够，先核对改动应出现的位置。查看摘要、图注和回信是否还保留更强的说法。编辑明确要求的工作仍须处理。
 3. **什么证据会改变判断？** 优先查最有判别力的一处。回复说“都涵盖”时，查有无被排除的对象、固定值或未验证的条件，说明有例外会如何影响判断。未见材料时不预设存在例外。
-4. **作者何时能停？** 还有具体缺口时，预判一句最可能的追问，说明它为什么重要。证据已够时，可以判断不大可能再要求实质补证，给最后一处核对位置。未找到图示或对方允许自愿补充时，可能只需指明出处。预测不写进实际要求清单。
+4. **作者何时能停？** 先判断原请求是否已满足，别把作者自愿提出的选项当作欠交事项。若可能需要新增分析，先看[决策指南](decision.md#中文)。还有具体缺口时，预判一句最可能的追问，说明它为什么重要。证据已够时，可以判断不大可能再要求实质补证，给最后一处核对位置。未找到图示或对方允许自愿补充时，可能只需指明出处。预测不写进实际要求清单。
 
 **示例。** 审稿人允许用同一批记录做对比，也允许撤回优越性主张。若已全文撤回，最后核实图例就可停。若编辑另行明确要求对比，应查配对记录。确实无法取得时，说明原因并请编辑判断能否接受范围更窄的表述。
 

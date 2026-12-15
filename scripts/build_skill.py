@@ -13,7 +13,7 @@ TOPICS = dict(zip("ABCDEFG", (
     "measurement", "comparison", "statistics", "generalization",
     "bias", "claims", "verification",
 )))
-GUIDES = (*TOPICS.values(), "reply", "followups", "sources")
+GUIDES = (*TOPICS.values(), "reply", "decision", "followups", "sources")
 HELPERS = ("scripts/docx_evidence.py", "scripts/percentage_counts.py")
 FILES = ("SKILL.md", "agents/openai.yaml") + tuple(f"references/{name}.md" for name in GUIDES) + HELPERS
 
@@ -90,6 +90,9 @@ def verify(data, expected):
     require(examples and examples <= set(issues), "Unknown follow-up case / 未知复审案例")
     require({issues[x]["feedback_type"] for x in examples} == {"followup", "specific"},
             "Follow-up guide needs documented follow-ups and issue-specific feedback / 复审指南需同时包含追问和单项评价")
+    decision = (INDEX.parent / "decision.md").read_text(encoding="utf-8")
+    unknown = set(re.findall(r"D\d+\.\d+(?!\d)", decision)) - set(issues)
+    require(not unknown, f"Unknown decision case / 未知决策案例 {sorted(unknown)}")
     paths = {SKILL / f for f in FILES}
     linked = set()
     helper_links = set()

@@ -167,21 +167,24 @@ def check_archive(root, archive):
         for name in expected:
             require(package.read(name) == (root / name).read_bytes(), f"Different bytes in / 文件内容不同 {name}")
 
-    # Exercise two failure paths on the disposable copy. Neither may overwrite the ZIP. / 在临时副本测试两种失败情形，均不得覆盖 ZIP。
+    # Failed builds must preserve the ZIP. / 在临时副本中确认构建失败时原包保持不变。
     original = archive.read_bytes()
-    guide = root / "academic-response/references/followups.md"
-    content = guide.read_bytes()
-    try:
-        for suffix, reason in ((b"\nD99.1\n", "Unknown follow-up case"),
-                               (b"\n", "Choose a new path")):
+    trials = (("followups.md", b"\nD99.1\n", "Unknown follow-up case"),
+              ("decision.md", b"\nD99.1\n", "Unknown decision case"),
+              ("decision.md", b"\n", "Choose a new path"))
+    for name, suffix, reason in trials:
+        guide = root / "academic-response/references" / name
+        content = guide.read_bytes()
+        try:
             guide.write_bytes(content + suffix)
             build = subprocess.run([sys.executable, "-B", "scripts/build_skill.py", "--zip", str(archive)],
                                    cwd=root, capture_output=True, text=True)
             require(build.returncode != 0 and reason in build.stderr, f"Expected rejection / 预期构建应被拒绝: {reason}")
             require(archive.read_bytes() == original, "Rejected build changed existing ZIP / 失败的构建改动了原 ZIP")
-    finally:
-        guide.write_bytes(content)
-    print(f"Verified {len(expected)} packaged files and two rejected builds. / 已检查 {len(expected)} 个打包文件和两次构建拒绝。")
+        finally:
+            guide.write_bytes(content)
+    print(f"Verified {len(expected)} packaged files and {len(trials)} rejected builds. / "
+          f"已检查 {len(expected)} 个打包文件和 {len(trials)} 次构建拒绝。")
 
 
 def main():

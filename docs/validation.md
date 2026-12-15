@@ -6,7 +6,24 @@
 
 [Project home](../README.md#english) · [Compare runtime sources](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [Next checks](../CONTRIBUTING.md#english)
 
-**v0.4.1 remains a development candidate.** The checks below separate useful advice from a correct prediction of the next review. The current build still sometimes recommends optional work too early.
+**v0.4.2 is a development candidate.** The [decision guide](../academic-response/references/decision.md#english) asks what a further analysis could change. These checks have yet to establish that the new version makes better decisions than v0.4.1.
+
+### Phase 6.10 · When is the evidence enough?
+
+We wrote eight pairs of fictional requests and fixed the criteria before revising the guide. Within each pair one line changed. A pair passed only if both answers used the decisive evidence and recommended a suitable action. We scored each answer separately for action, evidence, when to stop and accuracy about what was done or known. Each item was worth one point. We also flagged unnecessary work presented as mandatory and advice to stop despite an unresolved requirement or conflict.
+
+Eight fresh sessions each answered four unrelated requests. The two versions received the same tasks with the two halves of a pair in separate sessions. Two further sessions scored the 32 answers with version labels hidden. Both used the same model and agreed on 125 of 128 judgments.
+
+| Version | First reading, pairs | First reading, points | Second reading, pairs | Second reading, points |
+|---|---|---|---|---|
+| v0.4.1 | 7/8 | 63/64 | 8/8 | 63/64 |
+| v0.4.2 | 7/8 | 63/64 | 8/8 | 64/64 |
+
+The readings differed over whether descriptive means should be retained when the requested comparison could not be recovered, and whether one answer explained how far to trace a conflicting result. Neither reading flagged either kind of serious error. After seeing these scores, we tried four additional pairs with evidence spread across files. A single masked reading gave each version 4/4 pairs and 32/32 points. We checked the underlying calculations and record versions separately.
+
+We also replayed all eight Phase 6.6 requests with each version. One masked reading found the same pattern for both. Seven predictions matched the direction of the next review. Three met the full historical criterion, four were partial and one missed. All eight answers per version gave a reason and a specific record to check. A useful check can accompany a wrong prediction. We had seen the histories before and kept this exercise separate from the fictional pairs.
+
+The developer designed the fictional tasks and revised the guide. Near-perfect scores leave little room to detect improvements. The sessions may share errors. We did not measure author time, acceptance rates or performance on new manuscripts.
 
 ### Phase 6.9 · Decisions after a first reply
 
@@ -112,7 +129,24 @@ Only aggregate results and limitations are included. Raw submissions, individual
 
 [项目首页](../README.md#中文) · [比较运行源码](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [下一步检查](../CONTRIBUTING.md#中文)
 
-**v0.4.1 仍为开发候选版。** 本轮分别评估给作者的建议是否有用、对下一轮意见的预测是否准确。新版有时仍会过早建议可选的工作。
+**v0.4.2 为开发候选版。** [决策指南](../academic-response/references/decision.md#中文)要求先判断补分析可能改变什么。现有检查尚不能证明新版的判断优于 v0.4.1。
+
+### 第 6.10 阶段 · 证据到哪里就够了
+
+修订指南前，先写好八对虚构问题并固定判据。每对只改一行。两道题都用对关键证据、给出恰当行动，才算这对通过。每份答卷分四项评分，每项 1 分，分别看行动、证据、停止条件和对已做或已知事项的准确表述。另记两类严重错误，分别是将多余工作列为必做，或在仍有要求未满足、实质矛盾未解决时建议收尾。
+
+八个新会话各回答四个不相关的请求。两版题目相同，同一对中的两题分在不同会话。另用两个会话分别评阅隐去版本的 32 份答卷。两次使用同一模型，128 项判断中有 125 项一致。
+
+| 版本 | 第一次通过对数 | 第一次得分 | 第二次通过对数 | 第二次得分 |
+|---|---|---|---|---|
+| v0.4.1 | 7/8 | 63/64 | 8/8 | 63/64 |
+| v0.4.2 | 7/8 | 63/64 | 8/8 | 64/64 |
+
+分歧涉及两点。一是无法恢复所求的比较时是否仍须保留描述性均值，二是一份答卷是否交代了矛盾结果的影响要追查到哪里。两次均未标记上述两类严重错误。看到分数后，另用四对证据分散在多个文件中的问题补查。一次匿名评阅中，两版均通过 4/4 对，得分均为 32/32。另行复核了原始材料中的计算与记录版本。
+
+两版还分别重做了第 6.6 阶段全部八道旧题。一次匿名评阅下，两版结果相同。七题判断对了下一轮是否追问的方向。按历史判据，三题完全命中，四题部分命中，一题未命中。两版各八份答卷都给出了理由和具体核查位置。核查建议可以有用，预判仍可能出错。开发者已见过这些历史结果，故单列此次回归。
+
+虚构题和指南由同一开发者编写。两版得分都接近满分，难以区分改进。不同会话可能犯相同的错误。未测量真实作者的耗时、论文接收率或新来稿上的表现。
 
 ### 第 6.9 阶段 · 首轮回复后如何决定下一步
 
