@@ -1,5 +1,7 @@
 # This project shares a directory with local PDFs, holdout cases and private notes.
+# 本项目目录还包含本地 PDF、留出案例与私人笔记。
 # Track only the paths below. Add new paths deliberately and review the staged diff.
+# 仅跟踪以下路径。审慎添加新路径，并检查暂存差异。
 *
 !/.gitignore
 !/.gitattributes

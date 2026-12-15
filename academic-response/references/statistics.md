@@ -1,4 +1,29 @@
-# 统计推断与不确定性
+# Statistical inference and uncertainty / 统计推断与不确定性
+
+[English](#english) · [中文](#中文)
+
+## English
+
+Find the words that make a claim, then identify the corresponding estimate, comparator, unit, sample and interval. Decide what quantity is compared before considering another test.
+
+| Claim | Checks that could change the conclusion |
+|---|---|
+| Larger, more precise or significantly better | Examine magnitude, precision and tests of differences separately. Compare widths on a common scale at the same interval level. A smaller P value cannot establish greater precision (D14.1). Overlap of separate intervals cannot replace a direct difference and its uncertainty. Measurements on the same subjects are paired. |
+| Leading or ranked first | Distinguish individual results, averages and populations. Average improvement across traits cannot establish improvement for every trait (D10.2). If uncertainty changes ranks, report the order of point estimates and its uncertainty (D05.1). |
+| Clearly better prediction | Check the likelihood ratio test’s reference model and nesting. Improved fit or separate intervals cannot substitute for a test of the C-index difference (D14.3). Compare coverage and width together at matched sizes for interval prediction (D06.1). |
+| Adequate validation or reliable slopes | Inspect validation events and intervals for threshold performance alongside total enrollment (D11.1). Individual slopes require measurement counts and spacing per person. Total follow-up gives only the first-to-last span (D12.3). |
+| Equal effects or a stronger effect in one group | Adjustment, the main age effect, subgroup estimates and interactions answer different questions. A question about age alone need not trigger an interaction analysis (D07.3). Check direct contrasts and intervals for group differences. Significance in only one group cannot establish a difference. Nonsignificance cannot establish equivalence (D08.4). |
+| Benefit changes over time | Identify the risk set, time origin, denominator and effect scale for each period. A cumulative absolute difference at a fixed time in the original population can coexist with a period-specific relative effect among those still at risk (D08.2). |
+
+Check the table headings and formula. An unweighted mean of unit-specific proportions weights units equally, which can give people unequal weights. Before reporting an overall individual proportion, establish the basis for pooling counts or verify the weights and target population. Keep the reported unit when only a mean is available. For changes in a gap, check direction, reference and observation period. A moving reference can mimic real change.
+
+Verify the unit and construction of error bars. The range across random runs, a sampling confidence interval and an individual prediction interval answer different questions. Adding an interval in the text leaves the original figure’s error bars to be defined.
+
+After an additional analysis, put both estimates on the same scale. Check the sign, magnitude, interval, sample and target. Null values are usually 0 for differences and 1 for ratios. Check for log scales. If the interval contains the null, describe directions compatible with the data and leave the possibility of an effect open. Separate intervals alone cannot establish statistically significant attenuation.
+
+When a figure indicates significance but the table interval crosses zero, match the dataset, worksheet and color rules (D16.2) before inferring a calculation error. Explaining a change requires a separate contrast. For a single factor or alternative estimator, see D10.3 and D13.3 in [controls and sensitivity analyses](comparison.md#english). Thirteen issues from ten papers in total.
+
+## 中文
 
 找出稿件里的判断词，再找它对应的估计量、对照、单位、样本和区间。先判断比较的是哪个量，再决定是否有必要追加检验。
 
@@ -17,4 +42,4 @@
 
 补分析回报后，把原估计与新估计放在同一尺度上核对符号、幅度、区间、样本与目标是否变化。差值类无效值一般为 0，比值类一般为 1。核对是否在对数尺度。区间涵盖无效值时，说明数据允许哪些方向，不据此断言没有作用。若只比较两个估计各自的区间，不能断言衰减本身具有统计显著性。
 
-图中标为显著而表内区间跨零时，先查数据集、工作表和标色规则是否对应（D16.2），再判断是否有计算错误。解释估计变化的原因需另有对照。要研究单个条件的贡献或替代估计模型时，参考[对照与敏感性分析](comparison.md)中的 D10.3 和 D13.3。以上合计 13 条、10 篇。
+图中标为显著而表内区间跨零时，先查数据集、工作表和标色规则是否对应（D16.2），再判断是否有计算错误。解释估计变化的原因需另有对照。要研究单个条件的贡献或替代估计模型时，参考[对照与敏感性分析](comparison.md#中文)中的 D10.3 和 D13.3。以上合计 13 条、10 篇。

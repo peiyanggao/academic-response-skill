@@ -1,4 +1,29 @@
-# 测量、标签与终点
+# Measurement, labels and endpoints / 测量、标签与终点
+
+[English](#english) · [中文](#中文)
+
+## English
+
+Find the step in the Methods that turns a raw record into a measure, then the conclusion that depends most on that measure. If the comment only says “reliable” or “valid,” identify the question at stake.
+
+| Question | What to check first | How it changes the advice |
+|---|---|---|
+| Are repeated measurements stable for the same subject? | Distinguish independent acquisitions, relabeling and rerunning the same input. Identify what each metric compares. | Stable reruns establish repeatability of that step alone. Systematic error may recur. Variation between people in a group may include genuine individual differences. |
+| Are boundaries or labels accurate? | Check the reference, annotator independence, adjudication and where failures cluster. | Dice measures overlap with a specified reference. Agreement with a biased reference offers limited evidence of accuracy. Label errors may affect algorithms differently even with shared labels (D09.2). |
+| Does error threaten the main finding? | Trace affected regions into variables, denominators, group assignments and filters. Does error vary by group or exposure? | Map the path from error to result. Local simulations cannot guarantee preservation of sharp regions in real full images (D02.2). Limit stability claims to tested motion magnitudes (D04.3). |
+| Can a negative control or ratio represent the original measure? | Inspect stratified results for the numerator, denominator and ratio separately. | Smaller differences in the ratio cannot establish that original concentrations are unaffected (D03.4). |
+
+**Before excluding low-quality measurements, compare the units analyzed.** In separate regional models, dropping other regions may leave a coefficient unchanged by design. For a total or proportion across all regions, removing a region changes the outcome or denominator. For participant exclusions, examine sample composition. State the original question, what the rerun answers and how they differ before comparing estimates and uncertainty.
+
+### Disputed definitions
+
+- For unclear diagnoses or events, request the rules and fields for each cohort. A citation cannot establish whether original records distinguish subtypes (D12.1). Check double counting across components of a composite outcome. Component proportions cannot establish component-specific predictive performance (D11.2).
+- For competing events such as death, distinguish the probability of a specific event before death from the probability of either event. State the handling in the main and supplementary analyses (D15.4).
+- Reconstruct transformations of a composite score in their actual order. Averaging raw differences before standardization can leave high-variance components influential. Correlation with the total alone cannot demonstrate equal contributions (D14.2).
+
+These eight issues come from eight development papers. In a separate prototype case 001, reviewer 3 of Yu and colleagues first questioned subregional segmentation and subsequent inference, then low test-retest reliability in some subregions. The authors restricted the analysis and revised their interpretation of the SCN. Subregions were modeled independently, so unchanged coefficients for retained regions cannot establish the accuracy of excluded regions. See the [paper](https://doi.org/10.1038/s41586-026-11305-w) and [public review](https://media.springernature.com/full/springer-static/esm/art%3A10.1038%2Fs41586-026-11305-w/MediaObjects/41586_2026_11305_MOESM3_ESM.pdf), PDF pp. 4–5, 55–57 and 82–84.
+
+## 中文
 
 先找方法中从原始记录得到指标的那一步，以及最依赖该指标的一句结论。评论只说 “reliable” 或 “valid” 时，先分辨下面哪项判断受到质疑。
 
@@ -11,7 +36,7 @@
 
 **排除低质量测量前，先比较分析对象。** 各区域分别建模时，去掉别的区域后相同模型得出相同系数可能是必然的。若原结局是所有区域的总量或比例，删除一个区域会改变结局或分母。若剔除的是受试者，要检查样本构成。说明原问题、复算实际回答的问题及二者的差别，再比较估计和不确定性。
 
-## 定义争议
+### 定义争议
 
 - 诊断或事件定义不清时，索取各队列的判定规则和字段。引文无法解决原记录能否区分不同类型的问题（D12.1）。复合结局分项先核对重复计数，构成占比也不能说明分项预测性能（D11.2）。
 - 讨论死亡等竞争事件时，先确定目标是某类事件在死亡前发生的概率，还是死亡与该事件任一出现的概率。两者对应不同结局。写明主分析、补分析各自如何处理（D15.4）。

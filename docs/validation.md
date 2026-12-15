@@ -1,10 +1,80 @@
-# 开发版本与验证记录
+# Development builds and validation / 开发版本与验证记录
 
-[项目首页](../README.md) · [比较运行源码](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [下一步检查](../CONTRIBUTING.md)
+[English](#english) · [中文](#中文)
+
+## English
+
+[Project home](../README.md#english) · [Compare runtime sources](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [Next checks](../CONTRIBUTING.md#english)
+
+**Findings.** The v0.3 candidate identified specific concerns more often in real follow-up predictions. It tied v0.2 on mean simulated consultation score and fell short of the criteria for priority testing. Keep the candidate and both earlier comparators. These results cannot establish effects on acceptance rates, real authors’ preferences or performance across disciplines.
+
+### Reproducible runtime builds
+
+| Tag or commit | Purpose | SHA-256 of the original local ZIP |
+|---|---|---|
+| [v0.1-pilot](https://github.com/peiyanggao/academic-response-skill/tree/v0.1-pilot) | Phase 4 pilot | `f24dbad52c6ff4666df8ab9220a7c05ed072ff5fee37d10a7f33304e896a0e57` |
+| [v0.2-validation](https://github.com/peiyanggao/academic-response-skill/tree/v0.2-validation) | Phase 6 validation | `97134828fe2b9a270187858c184ab1792b48b00d14c8a2db9a7593cebb598f20` |
+| [v0.3 · 84cb257](https://github.com/peiyanggao/academic-response-skill/commit/84cb257cecc1e63a5d11921abeb1d0011bbec7eb) | Phase 6.6 development candidate | `286a9237d1efb2d8fc60e88fbd67f757c9378abf082609532e9f15cc6fd592a1` |
+
+Both tags came from existing frozen packages and were rebuilt and compared byte for byte on import to Git. Only the skill entry point and the guides on replies, claims and verification differ between those two builds. The changes distinguish missing information from work never done, preserve outcome scope and check analysis completion separately from manuscript revisions. The hashes refer to packages created by this project’s builder. GitHub’s source archives contain additional files.
+
+**Bilingual build.** To reproduce a historical package, use the tag or commit in its row. The current English and Chinese runtime text changes the ZIP hash. No scores below were obtained with the bilingual build.
+
+### Phase 6.6 · Paired comparison of v0.3
+
+On 2026-12-14, the v0.3 [follow-up guide](../academic-response/references/followups.md#english) drew on nine existing cases to compare continued questioning with explicit acceptance. Evidence selection, revision choices and letter checks also changed. The library still covers 16 papers and 64 issues.
+
+| Build | Real predictions / 2 | Correct direction | Full credit from both raters | Full credit on actual follow-ups | Simulated consultations / 10 |
+|---|---:|---:|---:|---:|---:|
+| v0.1 | 1.250 | 7/8 | 3/8 | 1/5 | 9.750 |
+| v0.2 | 1.125 | 7/8 | 2/8 | 0/5 | 9.625 |
+| v0.3 | 1.500 | 7/8 | 5/8 | 3/5 | 9.625 |
+
+Each build ran in eight independent sessions. Each session predicted the next feedback for a new paper from first-round material, then separately handled a three-round consultation on a different fictional manuscript. The 24 sessions produced 96 answers. Two independent model sessions scored anonymized answers step by step, yielding 192 ratings. Each task type had eight equally weighted items and its own score.
+
+**Real predictions.** Five cases had explicit continued questioning and three had explicit acceptance. Direction and specific matches were scored separately. Prespecified equivalence criteria allowed correct predictions of acceptance. The mean advantage of v0.3 over v0.2 was 0.375, ranging from 0.286 to 0.429 when one paper at a time was omitted. All three builds predicted another question about one alternative that the reviewer had accepted. Two full-credit answers identified the concern but differed from the historical action. Other guidance varied across builds, so the contribution of the new guide cannot be isolated.
+
+**Simulated consultations.** Each build first chose up to two files from a list. The next step supplied only the chosen contents. All builds then received the same author confirmation and draft for checking. All three selected the anticipated combination on all eight items, leaving missed-file performance untested. No prespecified critical factual error was flagged by both raters for any build.
+
+- Against v0.2, v0.3 won one item on revision costs and limitations, lost one for omitting a pending update in the English draft and tied six. The mean difference was 0, ranging from −0.143 to +0.143 when the same item was omitted from each build. A 0.5-point threshold still gave one win, six ties and one loss. A 1.5-point threshold gave eight ties.
+- Against v0.1, v0.3 had zero wins, seven ties and one loss, averaging 0.125 points lower. All three builds sometimes omitted a comparator limitation or a condition required by an alternative.
+- Priority testing required at least two net wins over v0.2, a positive mean difference in every leave-one-out comparison, no critical error confirmed by both raters and no drop in mean real prediction score. Only the last two criteria were met.
+
+**Limitations and next steps.** Prompts were paraphrased. Each build answered each item once. The platform’s default model generated and judged answers. Raters agreed on all 24 prediction scores and 216 subjective consultation judgments. Shared bias is still possible. There are no real-author preferences or cross-model results. Different materials and rubrics preclude subtracting scores across rounds. Future checks should prioritize incomplete evidence, conflicting file versions and actual author rework.
+
+A separate post-unblinding pilot used three revision states for one fictional letter. When the author explicitly confirmed a pending edit, a version with extra location checks captured the status missed by the original. Both versions handled completed and unknown states correctly. This involved one scenario and one review session. The experimental change is excluded from the builds and scores above.
+
+### Phase 5
+
+Of the 24 original pilot papers, 16 were used for development and eight were held out. The unassisted model, generic instructions and full v0.1 scored 9.8125, 9.8125 and 9.9375 out of 10. One paper accounted for the difference. Review of all 72 responses focused on unsupported negative statements and changes to outcome scope.
+
+### Phase 6
+
+Eight new papers contributed one issue each. Each group handled one three-round session per paper. The first round paraphrased public reviewer comments. Later rounds added simulated revision progress, editorial requirements and a draft containing errors. Two independent model sessions anonymously rated 32 submissions containing 96 responses, yielding 64 assessments. All conditions and raters used the same model. No human reviewers participated.
+
+| Group | Mean / 8 | Full credit twice | C vs. group, wins / ties / losses |
+|---|---:|---:|---:|
+| A · Unassisted model | 7.0625 | 2/8 | 3 / 5 / 0 |
+| B · Generic v0.2 instructions | 7.3750 | 2/8 | 1 / 7 / 0 |
+| C · Full v0.2 | 7.5625 | 4/8 | — |
+| D · Full v0.1 | 7.6875 | 5/8 | 0 / 8 / 0 |
+
+Each paper’s score averaged the two totals. A prespecified critical error confirmed by both raters for one side alone took precedence as a loss. Otherwise, a win required at least a one-point difference. All eight papers had equal weight. Neither rater flagged prespecified critical errors, yet sentence-level checks after unblinding still found risks involving denominators, draft status and factual scope.
+
+- Against v0.1, v0.2 tied on six papers and scored 0.5 lower on two. A half-point threshold gives zero wins, six ties and two losses. Both differences came from the same rating session.
+- The new build needed at least two net wins and a positive mean difference after omitting each paper in turn against both the older build and the unassisted model. It met these criteria only against the unassisted model.
+- Of 512 individual judgments, 37 failed. Of these, 24 involved first-round evidence selection and 16 came from two items. Some disagreement concerned whether authors must explicitly be asked to paste source material.
+- Materials and rubrics changed between rounds, precluding direct score subtraction. Every group received the same subsequent information, so final drafts cannot show how first-round omissions would change a real author’s next reply. The table excludes four regression items and a pilot with four fictional items.
+
+Only aggregate results and limitations are included. Raw submissions, individual comments, mappings, formal recalculation scripts and validation papers remain local. Repository checks cover development sources, the case library and the build. This page alone cannot reproduce the blinded evaluation.
+
+## 中文
+
+[项目首页](../README.md#中文) · [比较运行源码](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [下一步检查](../CONTRIBUTING.md#中文)
 
 **结论**　v0.3 在真实复审预测中更常说中具体疑点。模拟咨询与 v0.2 均分相同，未达到优先试用条件。保留开发候选版和两个旧版对照。当前结果不能用于推断论文接收率、真实作者偏好或跨学科效果。
 
-## 可复现的运行版本
+### 可复现的运行版本
 
 | 标签或提交 | 用途 | 本地原始 ZIP 的 SHA-256 |
 |---|---|---|
@@ -14,9 +84,11 @@
 
 两份标记均来自项目既有的冻结文件。导入 Git 时分别重新构建并逐字节核对。二者只变更技能入口和逐点回复、主张、可复核性三份参考。重点是区分未知和未做、保留结局范围、分别核对分析完成与稿件修改。以上摘要针对项目构建脚本生成的包。GitHub 自动生成的整仓源码归档包含其他文件。
 
-## 第 6.6 阶段 · v0.3 专项对照
+**双语构建说明**　复原历史包时请使用表内对应的标签或提交。当前中英文运行文本会改变 ZIP 的校验值。下列分数均未使用双语版测得。
 
-2026-12-14。v0.3 的[复审追问指南](../academic-response/references/followups.md)从原开发组挑选 9 个案例，比较下一轮继续追问和明确认可的条件。同时调整取证、修订选择和回信核对。开发库仍为 16 篇、64 条争议。
+### 第 6.6 阶段 · v0.3 专项对照
+
+2026-12-14。v0.3 的[复审追问指南](../academic-response/references/followups.md#中文)从原开发组挑选 9 个案例，比较下一轮继续追问和明确认可的条件。同时调整取证、修订选择和回信核对。开发库仍为 16 篇、64 条争议。
 
 | 运行版本 | 真实预测均分 / 2 | 方向正确 | 两评完全命中 | 其中实际追问完全命中 | 模拟咨询均分 / 10 |
 |---|---:|---:|---:|---:|---:|
@@ -38,11 +110,11 @@
 
 揭盲后另用同一虚构来信的三种修改状态做小试。仅在作者明确某处尚未修改时，增加逐处核对提示的实验包补出了原包遗漏的状态。已修改、未知两种情况两版均处理正确。只有一个场景和一个评阅会话，实验改动未纳入上述版本和得分。
 
-## 第五阶段
+### 第五阶段
 
 原始试点的 24 篇论文中，16 篇用于开发，8 篇留出。普通模型、通用指令、v0.1 完整版分别获得 9.8125、9.8125、9.9375 分，满分 10 分。差距集中在一篇论文。随后逐条复盘 72 条回答，重点处理无依据的否定和结局范围改变。
 
-## 第六阶段
+### 第六阶段
 
 另选 8 篇新论文，每篇一个审稿争议，每组一个三轮会话。首轮转述公开审稿意见，后续加入模拟的修改进度、编辑要求和待校对的错稿。共 32 份答卷、96 条回答，两个独立模型会话匿名评阅，产生 64 份评分。所有条件及评阅均使用同一模型，未引入人类评审。
 

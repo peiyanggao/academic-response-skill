@@ -1,4 +1,22 @@
-# 混杂、选择与因果解释
+# Confounding, selection and causal interpretation / 混杂、选择与因果解释
+
+[English](#english) · [中文](#中文)
+
+## English
+
+Ask which groups are being compared, at what time and who can enter the comparison. Find the outcome-specific model and the flow into analysis in the Methods. Describe a possible bias pathway. A characteristic may affect both enrollment and outcome, or health may affect both dropout and later observation.
+
+- **Named factors.** For each outcome, identify which requested variables were unmeasured, measured but excluded, included or used only for stratification. Give coding, rationale, effective sample size and any changes. Adjustment for other variables cannot answer a question about an omitted one (D03.1). Check measurement time and causal role before adding any suggested variable.
+- **Reference period.** An unusual year may shift the expected baseline. Distinguish a changed period, a sensitivity check, recognition of a limitation and plans for later work. A plan cannot count as a correction in this round (D05.2).
+- **Who left the risk set?** Censoring weights rely on observable information. Unmeasured reasons for exit may remain (D08.1). Distinguish onset before enrollment, loss during follow-up, earlier death and absence of an event during observation. Explain eligibility and actual sensitivity-analysis coverage for each (D12.2).
+- **Bias after changing controls.** If source, eligibility and matched populations all change, selection could explain a larger association. Give baseline composition and the likely direction of bias. Say when direction is uncertain (D15.2).
+- **Sensitivity assumptions.** Verify the effect measure, approximations and plausible strength of unmeasured factors. A single E-value has no universal safe threshold across designs and cannot establish that confounding has disappeared (D15.3).
+
+After explaining the response, state which other explanation still fits. If bias could still produce the difference, check causal verbs, captions and implications for readers. For between-group effect differences, see [statistical inference](statistics.md#english).
+
+Six issues from five papers.
+
+## 中文
 
 先问“哪两组、哪个时点、谁能进入这次比较”。在方法中找到该结局的具体模型和进入分析的流程。把可能偏倚写成路径，例如某种特征同时影响入组和结局，或者健康状态同时影响失访和后续观察。
 
@@ -8,6 +26,6 @@
 - **新增对照会不会改变偏倚**　对照来源、进入条件和匹配后人群都变了时，更大的关联也可能来自选择过程。先给基线构成与偏倚可能方向。方向不确定时直说（D15.2）。
 - **敏感性指标用了什么假设**　核对效应量、近似条件和未测因素的合理强度。单个 E 值没有为所有设计通用的安全阈值，不能证明混杂已消失（D15.3）。
 
-解释完对策后，写明哪一种其他解释仍然成立。若偏倚仍可产生观察到的差异，检查因果动词、图注及面向读者的推论是否过强。若真正的问题是组间效应是否不同，转到[统计推断](statistics.md)。
+解释完对策后，写明哪一种其他解释仍然成立。若偏倚仍可产生观察到的差异，检查因果动词、图注及面向读者的推论是否过强。若真正的问题是组间效应是否不同，转到[统计推断](statistics.md#中文)。
 
 本页 6 条、5 篇。

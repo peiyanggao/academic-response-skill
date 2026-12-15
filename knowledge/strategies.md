@@ -1,10 +1,119 @@
-# 九种处理情境
+# Nine response scenarios / 九种处理情境
 
-[知识库首页](README.md) · [64 条争议](index.md) · [15 条多轮记录](followups.md)
+[English](#english) · [中文](#中文)
+
+## English
+
+[Library](README.md#english) · [64 issues](index.md#english) · [15 follow-ups](followups.md#english)
+
+Choose a scenario by the scientific judgment the comment could change. Each section counts only distinct linked papers. The closing questions are prompts for your own review. Open each case for what reviewers actually said.
+
+### 1. Three kinds of evidence behind “Please define this”
+
+**Ask the author** for the first sentence using the disputed term and the data field or formula used to determine it.
+
+- For an event, follow original records, codes and inclusion rules to the model outcome. In [D12.1](cases/D12.md#issue-1-en), a clinical definition and citation still drew a terminology question. The authors later supplied diagnostic tables for both cohorts. If older records lack detail, specify which types were pooled and which interpretations this limits.
+- For a calculation, give the order and consequences. In [D14.2](cases/D14.md#issue-2-en), explaining that averaging preceded standardization led to questions about high-variance components. Repeating the formula alone would leave component contributions unclear.
+- When a definition changes the question, write each question in one sentence. In [D15.4](cases/D15.md#issue-4-en), including death in the endpoint and treating it as a competing event target different quantities. Identify which analysis remains primary when reporting additional work.
+
+**Final check**　Could another researcher reach the same classification from the same person or row using the paper? Three papers.
+
+### 2. What explanation should an extra control rule out?
+
+**Ask the author** whether the comparison should guide tool selection or identify the design factor responsible for improvement. Request data sources, inputs, controls and evaluation methods by group.
+
+| Condition | Possible response | Limit to retain |
+|---|---|---|
+| Methods can be swapped within one framework | [D09.3](cases/D09.md#issue-3-en) added four strategies under the same evaluation question. | Limit conclusions to the methods and tasks compared. |
+| One input can change for the same subjects | [D06.2](cases/D06.md#issue-2-en) compared coverage and width for traits with both inputs. | Avoid extrapolation to all external data. |
+| Two technologies use different validation data | [D16.3](cases/D16.md#issue-3-en) showed separate results and plots with training and validation sources. | Plots help verification. A common validation set is still missing. |
+| A completed trial cannot add a randomized arm | [D07.1](cases/D07.md#issue-1-en) described the original design and rationale for the control. | Limit the contrast to actual groups and acknowledge that another control might change interpretation. |
+| A numerical advantage relies on an unsupported premise | [D04.1](cases/D04.md#issue-1-en) dropped a fixed twofold claim and retained the supported direction. | Revise every passage using the factor, including the manuscript. |
+
+**Final check**　Does the disputed difference still coexist with the added control? Five papers.
+
+### 3. “Better,” “more precise” and “significantly improved” require different checks
+
+**Ask the author** to mark the comparison in the abstract and share the estimate, interval, comparator and test behind it.
+
+- **Strength and precision.** In [D14.1](cases/D14.md#issue-1-en) the authors acknowledged inferring higher precision from a smaller P value. Check estimate magnitude, interval widths on a common scale and evidence for a direct difference separately.
+- **Fit and discrimination.** [D14.3](cases/D14.md#issue-3-en) identified the reference model for a likelihood ratio test and separately reported C-index intervals. Significant improvement in discrimination requires a comparison targeting that difference.
+- **Average or item-by-item advantage.** [D10.2](cases/D10.md#issue-2-en) described averages across traits by population and cohort. [D05.1](cases/D05.md#issue-1-en) illustrates how uncertainty can limit interpretation of ranks.
+- **Imprecise validation.** [D11.1](cases/D11.md#issue-1-en) looked beyond enrollment to actual validation events. With sparse events, report intervals and identify unstable estimates.
+
+**Final check**　Replace comparative wording with facts visible in the table. Does the original conclusion still hold? Four papers.
+
+### 4. What should vary in a sensitivity analysis?
+
+**Ask the author** which metric should change, in which direction and under which altered condition if their explanation holds.
+
+For a sample size explanation in [D10.3](cases/D10.md#issue-3-en), the key comparison varies size within one population. [D06.1](cases/D06.md#issue-1-en) showed how the width ratio varied with training size. Coverage costs still matter. For both, inspect the settings table first for a useful contrast.
+
+Two outcomes are easy to misstate.
+
+1. Under another model in [D13.3](cases/D13.md#issue-3-en), raw estimates changed slightly while relative attenuation was fairly consistent. Name the quantity that agreed.
+2. In [D14.4](cases/D14.md#issue-4-en), enrichment weakened with a platform-measurable background. Explain the question each background addresses, report the direction or size of weakening and discuss platform limits. Justify keeping the original analysis if retained.
+
+**Final check**　If the alternative weakened the central finding, is the change visible in both the letter and the paper? Four papers.
+
+### 5. Where does a result generalize by task, population and use?
+
+**Ask the author** for the proposed claim and the source of each task’s training, tuning and validation data.
+
+Tasks in [D09.1](cases/D09.md#issue-1-en) covered different regions. State each scope at first mention. Multinational evidence for one task cannot validate another. In [D10.4](cases/D10.md#issue-4-en), limited target samples prompted a different training source. Explain which step the alternative configuration actually validated.
+
+Two other shifts deserve attention. In [D16.1](cases/D16.md#issue-1-en), separating age groups still left individual error and age coverage to check. For real use in [D11.3](cases/D11.md#issue-3-en), ask whether a facility can act after the model identifies risk.
+
+**Final check**　Which words should remain in the abstract if it covers only tested subjects, settings, tasks and uses? Four papers.
+
+### 6. What did adjustment address?
+
+**Ask the author** for the outcome-specific model formula and participant flow. Determine whether the reviewer is asking about confounding, selection or varying effects between groups.
+
+- **Omitted covariate.** [D03.1](cases/D03.md#issue-1-en) initially missed APOE. Describe measurement, coding, model inclusion and sample changes for each named variable. Explain the impact of unavailable variables and omit unsupported claims of adjustment.
+- **Effect heterogeneity.** In [D08.4](cases/D08.md#issue-4-en) the reviewer requested stratified results despite sex adjustment. Age coding and a post hoc subgroup in [D07.3](cases/D07.md#issue-3-en) answer different questions. Check direct contrasts for claims of different effects.
+- **Selection and attrition.** Weighting in [D08.1](cases/D08.md#issue-1-en) could use only measured information. The reviewer acknowledged the revision and retained concern about survivor bias. [D12.2](cases/D12.md#issue-2-en) also required accounting for death and withdrawal before onset.
+- **A change in population with the comparator.** In [D15.2](cases/D15.md#issue-2-en), a larger association may suggest selection bias. Show whom each match retained before drawing causal conclusions.
+
+**Final check**　Which unmeasured or unobserved explanation still fits? Five papers.
+
+### 7. How far should a claim change when extra work is infeasible?
+
+**Ask the author** whether historical data, observation time or revision resources are missing. Locate the abstract sentence most dependent on that evidence.
+
+In [D03.3](cases/D03.md#issue-3-en), short prospective follow-up shifted the discussion to the abstract and discussion. The authors said space permitted expansion only in the limitations. For a new author, try replacing the sentence with a narrower claim. Check the abstract even if another paragraph cannot fit.
+
+[D05.2](cases/D05.md#issue-2-en) deferred a longer historical series to the next estimate. Baseline uncertainty still belongs in the current paper. In [D13.4](cases/D13.md#issue-4-en), the authors restricted a recommendation to phenotypes more likely to be affected. In [D15.1](cases/D15.md#issue-1-en), the authors maintained a design term and explained additional assumptions needed for causal inference. No later judgment on that reply was found.
+
+**Final check**　Remove the promise of future work. Does the reply still explain what the current evidence supports? Four papers.
+
+### 8. A request for code may mean rebuilding a specific figure
+
+**Ask the author** which version, inputs and execution order would let a reader reproduce the result from an empty directory today.
+
+After a repository link in [D05.3](cases/D05.md#issue-3-en), the reviewer asked about release tags, input dates, paths and dependencies. [D06.3](cases/D06.md#issue-3-en) required finding control and benchmarking scripts. [D12.4](cases/D12.md#issue-4-en) required distinguishing the implementation actually run from another released later.
+
+[D16.4](cases/D16.md#issue-4-en) ended differently. After the authors reorganized paths, scripts and instructions, the reviewer explicitly accepted the arrangement despite the absence of the suggested workflow tool. Check whether a tool is mandatory before describing alternatives and actual execution status.
+
+**Final check**　Which steps can records verify among providing an entry point, checking dependencies and completing a successful run? Four papers.
+
+### 9. Verify “we revised the text” in the submission version
+
+**Ask the author** for the editor’s or reviewer’s exact wording and the corresponding figure, caption or passage in the submission file.
+
+The editor in [D11.4](cases/D11.md#issue-4-en) required a display count change and suggested Fig. 4. In [D09.4](cases/D09.md#issue-4-en), a reviewer explicitly made the move to a main figure optional. Assess each letter on its own wording.
+
+Match figures by content and comparator. [D04.2](cases/D04.md#issue-2-en) reused a number for different content. [D09.4](cases/D09.md#issue-4-en) renumbered the same comparison. A default worksheet caused an apparent inconsistency in [D16.2](cases/D16.md#issue-2-en). Check panel labels and the caption separately in [D02.4](cases/D02.md#issue-4-en).
+
+**Final check**　Can another reader locate the result using the filename, page, figure and worksheet in the reply? Five papers.
+
+## 中文
+
+[知识库首页](README.md#中文) · [64 条争议](index.md#中文) · [15 条多轮记录](followups.md#中文)
 
 按意见会改变的科学判断选择情境。以下每节的篇数仅计本节链接的不同论文。每节最后的问题用于自查，由本库推演。要查审稿人实际说过什么，请打开对应的案例。
 
-## 1　“请明确定义”可能要求三种不同的材料
+### 1　“请明确定义”可能要求三种不同的材料
 
 **先问作者**　请贴出被质疑的术语第一次出现的句子，再给出数据表里用来判断它的字段或计算式。
 
@@ -14,7 +123,7 @@
 
 **提交前自查**　另一位研究者能否根据文稿从同一个人或同一行数据得到同一判定？以上对照涉及 3 篇。
 
-## 2　“加一个对照”要先看希望排除的解释
+### 2　“加一个对照”要先看希望排除的解释
 
 **先问作者**　这组比较想告诉读者实际用哪一个工具，还是哪一个设计因素带来了提升？请给现有各组的数据来源、输入、对照和评价方式。
 
@@ -28,7 +137,7 @@
 
 **提交前自查**　即使对照增加了，审稿人最担心的那个差异还同时存在吗？以上对照涉及 5 篇。
 
-## 3　“更好”“更精确”“有显著改善”各需要对应证据
+### 3　“更好”“更精确”“有显著改善”各需要对应证据
 
 **先问作者**　请圈出摘要里的比较词，贴出它所依据的估计、区间、比较对象和检验名称。
 
@@ -39,7 +148,7 @@
 
 **提交前自查**　把比较词换成读者实际能从表里读出的事实，原结论还成立吗？以上对照涉及 4 篇。
 
-## 4　“再做敏感性分析”先找出要改变的因素
+### 4　“再做敏感性分析”先找出要改变的因素
 
 **先问作者**　如果稿件里的解释成立，在哪个条件变化后，哪个指标应该出现怎样的变化？
 
@@ -52,7 +161,7 @@
 
 **提交前自查**　如果替代分析削弱了核心结果，回复信和文稿中是否都看得到这项变化？以上对照涉及 4 篇。
 
-## 5　“可以推广吗”要按任务、对象和用途分别回答
+### 5　“可以推广吗”要按任务、对象和用途分别回答
 
 **先问作者**　请给出拟推广的那一句，以及每个任务的训练、调参、验证数据来自哪里。
 
@@ -62,7 +171,7 @@
 
 **提交前自查**　如果只保留已验证的对象、地点、任务和用途，摘要还应留下哪些词？以上对照涉及 4 篇。
 
-## 6　“调整过了”还要看调整解决的是哪一个问题
+### 6　“调整过了”还要看调整解决的是哪一个问题
 
 **先问作者**　请给受影响结局的模型公式和样本筛选流程。先确认审稿人在问混杂、选择，还是组间效应是否有别。
 
@@ -73,7 +182,7 @@
 
 **提交前自查**　做完这些分析后，哪一种未测或未观察的解释仍然存在？以上对照涉及 5 篇。
 
-## 7　“无法补做”之后，如何决定结论改到哪里
+### 7　“无法补做”之后，如何决定结论改到哪里
 
 **先问作者**　缺的是历史数据、观察时间，还是完成这轮修订的资源？请找出最依赖这项证据的摘要句。
 
@@ -83,7 +192,7 @@
 
 **提交前自查**　删去“未来会做”后，当前回复还能解释现有证据支持到哪里吗？以上对照涉及 4 篇。
 
-## 8　“给出代码”可能意味着要重建某一张图
+### 8　“给出代码”可能意味着要重建某一张图
 
 **先问作者**　如果外部读者今天从空目录开始，要用哪个版本、哪份输入、按什么顺序运行，才能得到这项结果？
 
@@ -93,7 +202,7 @@
 
 **提交前自查**　已提供入口、已检查依赖、已成功运行，哪些状态有记录可以证明？以上对照涉及 4 篇。
 
-## 9　“正文已改”要回到这一版文件里核实
+### 9　“正文已改”要回到这一版文件里核实
 
 **先问作者**　请贴出编辑或审稿人原话，以及准备提交版本中对应的图、图注或段落。
 

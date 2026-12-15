@@ -1,5 +1,14 @@
 {
-  "schema": 1,
+  "schema": 2,
+  "topics_en": {
+    "A": "Measurement, labels and endpoint definitions",
+    "B": "Choice of controls and fair comparisons",
+    "C": "Statistics and uncertainty",
+    "D": "External validation and generalizability",
+    "E": "Confounding, selection and causal interpretation",
+    "F": "Scope and wording of claims",
+    "G": "Verification, presentation and editorial requirements"
+  },
   "topics": {
     "A": "测量、标签与终点定义",
     "B": "对照选择与比较公平性",
@@ -8,6 +17,14 @@
     "E": "混杂、选择与因果解释",
     "F": "主张边界与措辞",
     "G": "可复核性、呈现与编辑要求"
+  },
+  "feedback_types_en": {
+    "followup": "Same issue pursued",
+    "specific": "Item-specific assessment",
+    "general": "Overall assessment only",
+    "related": "Related issue from the same reviewer",
+    "cross_reviewer": "Related issue from another reviewer",
+    "unknown": "Outcome unknown"
   },
   "feedback_types": {
     "followup": "同一争议继续追问",
@@ -25,7 +42,9 @@
       "journal": "Nature Methods",
       "date": "2024-10-17",
       "article_type": "Brief Communication",
+      "study_en": "Ultra-high-field MRI and cross-scanner comparisons",
       "study": "超高场 MRI 的成像展示与跨设备比较",
+      "history_en": "Presubmission inquiry and revisions before external review, pp. 1–2. Review and replies, pp. 2–10. Re-review and replies, pp. 10–12. Final letter, pp. 12–13. The file notes redactions.",
       "history": "投稿前咨询、送外审前改写 1–2。外审及答复 2–10。复审与答复 10–12。终信 12–13。文件注明有删节。",
       "sources": {
         "peer_review": {
@@ -44,24 +63,34 @@
       "issues": [
         {
           "id": "D01.1",
+          "title_en": "Which panels have public image data?",
           "title": "公开图像对应哪些图版",
           "topic": "G",
+          "round_en": "Version 2",
           "round": "版本 2",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "5",
             "phrase": "open access",
+            "text_en": "The reviewer requested the raw imaging data for Fig. 2.",
             "text": "希望公开图 2 的原始成像数据。"
           },
+          "claim_en": "Readers can verify the images shown",
           "claim": "图中的成像展示可由读者核查",
+          "possible_concern_en": "Can readers locate the images and check the details in the figure?",
           "possible_concern": "读者能否找到图像，复查图示的细节？",
+          "first_check_en": "Match each figure number to an image file, its access permissions and the repository version.",
           "first_check": "把图号、图像文件名、访问权限和仓库版本逐项对上。",
           "response": {
             "pages": "6",
             "phrase": "Figshare",
+            "text_en": "The authors provided a Figshare location.",
             "text": "作者给出 Figshare 存储位置。"
           },
+          "strategies_en": [
+            "Identify the source"
+          ],
           "strategies": [
             "定位"
           ],
@@ -69,36 +98,51 @@
           "feedback": {
             "pages": "11",
             "phrase": "no further comments",
+            "text_en": "R1 had no further comments overall. The record contains no file-by-file check.",
             "text": "R1 总体无进一步意见。这里没有逐文件核验记录。",
             "speaker": "R1"
           },
           "publication": {
             "pages": "6",
             "phrase": "figshare",
+            "text_en": "The paper lists the image data location.",
             "text": "发表版列出图像数据地址。"
           },
+          "remaining_en": "Check which figures the repository covers. A link alone cannot establish completeness.",
           "remaining": "核对仓库覆盖哪些图，不能只凭一个地址保证所有数据齐全。"
         },
         {
           "id": "D01.2",
+          "title_en": "Fixed scan parameters or matched contrast?",
           "title": "固定扫描参数还是匹配对比度",
           "topic": "B",
+          "round_en": "Version 2",
           "round": "版本 2",
           "speaker": "R3",
+          "point_en": "Point 3",
           "point": "第 3 点",
           "comment": {
             "pages": "6",
             "phrase": "Fig 2",
+            "text_en": "The reviewer asked about acquisition conditions at each field strength and exactly what changed.",
             "text": "要求明确各场强采集条件以及究竟改变了什么。"
           },
+          "claim_en": "Higher field strength improves resolution",
           "claim": "更高场强下的分辨率收益",
+          "possible_concern_en": "Does the figure compare signal at fixed settings or achievable resolution at similar contrast?",
           "possible_concern": "图示比较的是同参数下的信号，还是相近对比度下可达到的分辨率？",
+          "first_check_en": "Get the acquisition settings for each group, participant matches and the exact caption. Mark the parameters varied to achieve the goal.",
           "first_check": "先要各组采集参数、参与者对应关系和图注原句，圈出为实现目标而改变的参数。",
           "response": {
             "pages": "10",
             "phrase": "same set-up",
+            "text_en": "The authors explained which parameters were fixed, revised the main figure to compare resolution at similar contrast-to-noise ratios and retained the other comparison.",
             "text": "解释原比较固定的参数，调整主图以比较相近对比噪声比下的分辨率，保留另一种比较。"
           },
+          "strategies_en": [
+            "Revise figures",
+            "Clarify"
+          ],
           "strategies": [
             "改图",
             "澄清"
@@ -107,36 +151,50 @@
           "feedback": {
             "pages": "11",
             "phrase": "nothing further",
+            "text_en": "R3 had nothing to add in this round.",
             "text": "R3 对本轮无补充。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "2",
             "phrase": "similar acquisition times",
+            "text_en": "The caption describes changes in settings and similar acquisition times. The text mentions different participants.",
             "text": "图注列出参数变化和相近采集时间，正文说明涉及不同参与者。"
           },
+          "remaining_en": "State what stayed fixed and what varied. Images from different participants cannot establish a within-person causal effect.",
           "remaining": "先写清固定量和变化量，不能把不同参与者的展示解读成个体内因果比较。"
         },
         {
           "id": "D01.3",
+          "title_en": "Imaging sequences missing from the demonstration",
           "title": "未展示的成像序列",
           "topic": "F",
+          "round_en": "Version 2",
           "round": "版本 2",
           "speaker": "R2",
+          "point_en": "Point 3",
           "point": "第 3 点",
           "comment": {
             "pages": "5",
             "phrase": "other relevant contrasts",
+            "text_en": "The reviewer requested more contrast sequences or at least a discussion of the difficulties.",
             "text": "希望展示更多对比序列，或至少讨论其难点。"
           },
+          "claim_en": "The demonstrated imaging performance extends to other sequences",
           "claim": "已展示的成像能力可推广到其他序列",
+          "possible_concern_en": "Do the results for two contrasts extend to other sequences?",
           "possible_concern": "现有两种对比的表现能否推广到其他序列？",
+          "first_check_en": "Check which other sequences were acquired, where attempts failed and which alternatives the reviewer allowed.",
           "first_check": "核对是否真的采集过其他序列、失败在哪里，以及审稿人允许的替代方式。",
           "response": {
             "pages": "8",
             "phrase": "T1-weighted",
+            "text_en": "The authors explained the limited number of scans and the inversion pulse problem encountered with T1 weighting.",
             "text": "解释检查次数有限，并交代尝试 T1 加权时的反转脉冲难题。"
           },
+          "strategies_en": [
+            "Explain limits"
+          ],
           "strategies": [
             "解释限制"
           ],
@@ -144,36 +202,50 @@
           "feedback": {
             "pages": "11",
             "phrase": "major points",
+            "text_en": "R2 broadly endorsed the main replies.",
             "text": "R2 总体认可主要回复。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "5",
             "phrase": "inversion pulses",
+            "text_en": "The paper discusses difficulties designing inversion pulses.",
             "text": "发表版讨论反转脉冲设计困难。"
           },
+          "remaining_en": "The reviewer allowed an alternative. Discussing limitations leaves performance on unshown sequences unverified.",
           "remaining": "审稿人给了替代选项。讨论限制不能证明尚未展示的序列表现。"
         },
         {
           "id": "D01.4",
+          "title_en": "Conference abstracts with limited access",
           "title": "难以获得的会议摘要",
           "topic": "G",
+          "round_en": "Version 2",
           "round": "版本 2",
           "speaker": "R2",
+          "point_en": "Point 8",
           "point": "第 8 点",
           "comment": {
             "pages": "5",
             "phrase": "ISMRM",
+            "text_en": "The reviewer noted that readers might have trouble obtaining some conference abstracts.",
             "text": "指出部分会议摘要对普通读者不易获取。"
           },
+          "claim_en": "Readers can trace the technical background to its sources",
           "claim": "关键技术背景有可供追查的依据",
+          "possible_concern_en": "Do key arguments rely exclusively on hard-to-find abstracts?",
           "possible_concern": "关键论据是否只能通过难获取的摘要查证？",
+          "first_check_en": "List claims supported only by conference abstracts and look for substitute sources or public versions.",
           "first_check": "列出哪些判断仅依赖会议摘要，有无可替换来源或可公开版本。",
           "response": {
             "pages": "9",
             "phrase": "Editor’s decision",
+            "text_en": "The authors explained that some studies existed only in this form and asked the editor whether to keep the citations.",
             "text": "作者说明部分研究仅有该版本，请编辑判断是否保留。"
           },
+          "strategies_en": [
+            "Seek an editorial decision"
+          ],
           "strategies": [
             "请编辑裁量"
           ],
@@ -181,10 +253,12 @@
           "feedback": {
             "pages": "11",
             "phrase": "references to the ISMRM proceedings",
+            "text_en": "R2 explicitly recommended keeping the conference citations.",
             "text": "R2 明确建议保留会议引文。",
             "reply": {
               "pages": "11",
               "phrase": "kept those references",
+              "text_en": "The authors reported keeping the citations.",
               "text": "作者报告保留这些引文。"
             },
             "speaker": "R2"
@@ -192,8 +266,10 @@
           "publication": {
             "pages": "3",
             "phrase": "ISMRM",
+            "text_en": "The reference list still contains conference citations.",
             "text": "文末仍见会议引文。"
           },
+          "remaining_en": "A relevant citation can remain in the paper even when readers cannot access it.",
           "remaining": "保留一条相关引用与读者能够实际取得该文献是两件事。"
         }
       ]
@@ -205,7 +281,9 @@
       "journal": "Nature Methods",
       "date": "2025-02-12",
       "article_type": "Article",
+      "study_en": "Evaluating image restoration and cell segmentation algorithms",
       "study": "图像修复和细胞分割算法评估",
+      "history_en": "Decision and review, pp. 1–8. First point-by-point reply, pp. 10–19. Re-review reply, pp. 20–22. Check the version heading before locating the answer.",
       "history": "决定及外审 1–8，首轮逐点回复 10–19，复审回复 20–22。先看版本标题再定位答复。",
       "sources": {
         "peer_review": {
@@ -224,24 +302,35 @@
       "issues": [
         {
           "id": "D02.1",
+          "title_en": "A new question about supervision after adding comparators",
           "title": "增加对照后又被质疑监督信息",
           "topic": "B",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "6",
             "phrase": "segmentation methods",
+            "text_en": "The reviewer requested comparisons with other segmentation methods.",
             "text": "希望增加其他分割方法作比较。"
           },
+          "claim_en": "Restoration accounts for the performance gain",
           "claim": "性能增益来自修复方法",
+          "possible_concern_en": "Does the gain come from preprocessing, the segmenter or differences in available supervision?",
           "possible_concern": "性能差异来自前置修复、分割器，还是可用监督信息不同？",
+          "first_check_en": "Tabulate images, labels and training procedures for each tool. Clarify whether the aim is practical tool selection or algorithm comparison.",
           "first_check": "把每种工具能用的图像、标签和训练方式列成表，同时明确论文要比较工具实用性还是算法。",
           "response": {
             "pages": "18-19",
             "phrase": "StarDist",
+            "text_en": "The authors added comparisons of other segmenters before and after restoration.",
             "text": "作者补充了其他分割器在修复前后的比较。"
           },
+          "strategies_en": [
+            "Add a comparison",
+            "Explain limits"
+          ],
           "strategies": [
             "补比较",
             "解释限制"
@@ -250,10 +339,12 @@
           "feedback": {
             "pages": "8",
             "phrase": "unfair",
+            "text_en": "R3 then asked whether the restoration methods had equivalent supervision, changing the focus of comparison.",
             "text": "R3 后来转向修复方法可用的监督信息是否对等，比较对象有变。",
             "reply": {
               "pages": "21-22",
               "phrase": "different from the reviewer",
+              "text_en": "The authors described the difficulty of matching training information exactly and justified their choice of tools.",
               "text": "作者说明难以找到训练信息完全相同的替代方法，解释选择这些工具的理由。"
             },
             "speaker": "R3"
@@ -261,30 +352,44 @@
           "publication": {
             "pages": "4",
             "phrase": "Stardist",
+            "text_en": "The text reports that restoration also improves another segmenter.",
             "text": "正文报告修复也能改善另一种分割器的表现。"
           },
+          "remaining_en": "Practical tool selection and attribution under controlled training conditions require different controls. Adding methods alone is insufficient.",
           "remaining": "实际选型和控制训练条件的算法归因需要不同对照。不能只增加方法数量。"
         },
         {
           "id": "D02.2",
+          "title_en": "Local blur and uneven illumination",
           "title": "局部模糊和照明不均",
           "topic": "A",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R1",
+          "point_en": "Point 7",
           "point": "第 7 点",
           "comment": {
             "pages": "4",
             "phrase": "non-uniform",
+            "text_en": "The reviewer asked about motion blur, uneven lighting and potential failure modes.",
             "text": "询问运动模糊、照明不均和方法可能失效的情形。"
           },
+          "claim_en": "Restoration is safe to apply across an entire image",
           "claim": "整幅图各区域均可安全使用修复方法",
+          "possible_concern_en": "Does simulated degradation represent errors across regions of a full image?",
           "possible_concern": "模拟退化能否代表整幅图中不同区域的误差？",
+          "first_check_en": "Find real full images, local simulations, evaluations of unaffected regions and the description of illumination correction separately.",
           "first_check": "分别找出真实整图、局部模拟、未受损区域评价和照明校正说明。",
           "response": {
             "pages": "13",
             "phrase": "S6",
+            "text_en": "The authors distinguished tiled normalization from experiments with spatially varying blur.",
             "text": "作者区分分块归一化和非均匀模糊试验。"
           },
+          "strategies_en": [
+            "Clarify",
+            "Add analysis"
+          ],
           "strategies": [
             "澄清",
             "补分析"
@@ -293,10 +398,12 @@
           "feedback": {
             "pages": "8",
             "phrase": "localized",
+            "text_en": "A different reviewer, R3, asked about full images and effects on sharp regions.",
             "text": "另一位 R3 追问完整图及清晰区域的影响。",
             "reply": {
               "pages": "22",
               "phrase": "partial blurring experiments",
+              "text_en": "The authors cited the earlier local blur experiment.",
               "text": "作者援引先前的局部模糊试验。"
             },
             "speaker": "R3"
@@ -304,30 +411,43 @@
           "publication": {
             "pages": "9",
             "phrase": "partial blurring",
+            "text_en": "The Methods describe how local blur was simulated.",
             "text": "方法说明怎样模拟局部模糊。"
           },
+          "remaining_en": "A local simulation leaves open whether restoration changes real full images or undamaged areas. The questions came from different reviewers.",
           "remaining": "模拟局部模糊不能自动回答真实完整图、未受损区域是否被改变。此处为跨审稿人关联。"
         },
         {
           "id": "D02.3",
+          "title_en": "How far can a result for one stain generalize?",
           "title": "特定染色能支持多宽的外推",
           "topic": "D",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R2",
+          "point_en": "Point 11",
           "point": "第 11 点",
           "comment": {
             "pages": "6",
             "phrase": "brightfield",
+            "text_en": "The reviewer asked about bright-field images and cited a staining example.",
             "text": "询问明场图像能否使用，举出染色示例。"
           },
+          "claim_en": "The method works on the intended bright-field images",
           "claim": "方法适用于目标明场图像",
+          "possible_concern_en": "Do the training or evaluation modalities cover the target application?",
           "possible_concern": "训练或评测中的模态范围与目标应用是否一致？",
+          "first_check_en": "Request training and validation samples and performance by imaging modality and stain.",
           "first_check": "请提供按成像方式和染色分组的训练、验证样本及分项表现。",
           "response": {
             "pages": "17",
             "phrase": "MoNuSeg",
+            "text_en": "The authors pointed to dataset-specific results and identified H&E images.",
             "text": "作者指向按数据集分解的结果并注明其中的 H&E 图像。"
           },
+          "strategies_en": [
+            "Identify the source"
+          ],
           "strategies": [
             "定位"
           ],
@@ -335,37 +455,51 @@
           "feedback": {
             "pages": "8",
             "phrase": "all my prior",
+            "text_en": "R2 broadly considered the comments addressed.",
             "text": "R2 总体表示已回应。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "12",
             "phrase": "bright-field images",
+            "text_en": "The Methods list bright-field yeast and bacterial images. The cited MoNuSeg H&E results are in a separate supplementary figure that could not be checked locally.",
             "text": "方法列出明场酵母和细菌图像。回复所指 MoNuSeg 的 H&E 分项结果在独立补图中，本地材料不能核验该项。",
             "partial": true
           },
+          "remaining_en": "Name the stains covered by a cited dataset. Avoid promising performance in every bright-field setting.",
           "remaining": "引用一个已有数据集时写明覆盖的染色方式，避免承诺所有明场场景。"
         },
         {
           "id": "D02.4",
+          "title_en": "What does the black line represent?",
           "title": "图中黑线代表什么",
           "topic": "G",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R1",
+          "point_en": "Point 1",
           "point": "第 1 点",
           "comment": {
             "pages": "7",
             "phrase": "black line",
+            "text_en": "The reviewer wanted the figure and caption to explain the baseline shown in black.",
             "text": "要求在图和图注中解释黑线所代表的基准。"
           },
+          "claim_en": "Readers can identify the unrestored baseline",
           "claim": "读者可以识别未经修复的比较基准",
+          "possible_concern_en": "Can readers recognize the control curve?",
           "possible_concern": "读者能否辨认对照曲线？",
+          "first_check_en": "Inspect the final Fig. 6b and caption separately for the black line label and baseline model description.",
           "first_check": "打开最终图 6b 和图注，分别找黑线标记与基线模型说明。",
           "response": {
             "pages": "20",
             "phrase": "added labeling",
+            "text_en": "The authors reported adding labels to both figure and caption.",
             "text": "作者称已在图及图注加标记。"
           },
+          "strategies_en": [
+            "Revise figures"
+          ],
           "strategies": [
             "改图"
           ],
@@ -374,8 +508,10 @@
           "publication": {
             "pages": "7",
             "phrase": "Fig. 6",
+            "text_en": "Panels in Fig. 6b identify noisy, blurred or bilinearly upsampled images. The caption describes the model and task. No separate sentence explaining the black color was found.",
             "text": "图 6b 各面板已标示噪声图、模糊图或双线性上采样图，图注解释模型与任务，未见单独说明黑线颜色的句子。"
           },
+          "remaining_en": "Check the final layout, especially line styles, colors and the meaning of the control.",
           "remaining": "提交前要在最终排版中复查，尤其是线型、颜色和对照含义。"
         }
       ]
@@ -387,7 +523,9 @@
       "journal": "Nature Aging",
       "date": "2025-08-22",
       "article_type": "Article",
+      "study_en": "Plasma tau staging and cohort validation",
       "study": "血浆 tau 分期与队列验证",
+      "history_en": "Review versions 0–2, pp. 1–3. First point-by-point reply, pp. 5–18. Second reply, pp. 19–22. Page 4 contains licensing information.",
       "history": "外审版本 0–2 见 1–3。首轮逐点回复 5–18，第二轮回复 19–22。第 4 页为许可信息。",
       "sources": {
         "peer_review": {
@@ -406,24 +544,35 @@
       "issues": [
         {
           "id": "D03.1",
+          "title_en": "One covariate missing from the list",
           "title": "协变量清单漏掉一项",
           "topic": "E",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "1-2",
             "phrase": "APOE",
+            "text_en": "The reviewer asked whether group comparisons and correlations accounted for age, sex, education and APOE.",
             "text": "要求说明组间比较和相关分析是否处理年龄、性别、教育及 APOE。"
           },
+          "claim_en": "Group differences and correlations persist after adjustment for relevant factors",
           "claim": "组间差异与相关性在相关因素调整后仍成立",
+          "possible_concern_en": "Could population composition explain the stage differences?",
           "possible_concern": "分期差异是否能由人群构成解释？",
+          "first_check_en": "Obtain the model formula and sample size for each outcome. Check availability of age, sex, education and genotype separately.",
           "first_check": "拿到每个结局的模型公式和样本数，逐项核对年龄、性别、教育及分型是否可用。",
           "response": {
             "pages": "7",
             "phrase": "key covariates",
+            "text_en": "The initial reply reported adjustment for age and sex, with education added for cognitive outcomes.",
             "text": "首答报告调整年龄、性别，认知结局另加教育。"
           },
+          "strategies_en": [
+            "Add analysis",
+            "Revise figures"
+          ],
           "strategies": [
             "补分析",
             "改图"
@@ -432,15 +581,18 @@
           "feedback": {
             "pages": "3",
             "phrase": "genotyping",
+            "text_en": "R2 flagged the missing APOE term and asked about genotyping and presentation in the main figures.",
             "text": "R2 指出漏掉 APOE，要求说明分型及主图呈现。",
             "reply": {
               "pages": "19-20",
               "phrase": "APOE status has",
+              "text_en": "The authors reported adding APOE status to the main analyses and updating the text, figures, tables and methods.",
               "text": "作者称已将 APOE 状态纳入主要分析，并更新正文、图表和方法。"
             },
             "last": {
               "pages": "3",
               "phrase": "specific locations",
+              "text_en": "R2 broadly endorsed the revisions and pointers in version 2.",
               "text": "R2 在版本 2 总体肯定修订和定位。",
               "type": "general"
             },
@@ -449,30 +601,43 @@
           "publication": {
             "pages": "9",
             "phrase": "ANCOVA",
+            "text_en": "The paper includes analyses adjusted for APOE ε4 carrier status.",
             "text": "发表版有调整 APOE ε4 携带状态的分析。"
           },
+          "remaining_en": "Check covariates for each outcome. Adjustment in one model cannot establish coverage across analyses.",
           "remaining": "逐个结局核对协变量表，不能把一个模型的调整范围写成所有分析都已覆盖。"
         },
         {
           "id": "D03.2",
+          "title_en": "Is a pointer to a supplementary table enough?",
           "title": "只指向补表是否足够",
           "topic": "G",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R2",
+          "point_en": "Point 1",
           "point": "第 1 点",
           "comment": {
             "pages": "2-3",
             "phrase": "Extended Data Figures",
+            "text_en": "The reviewer wanted the main text to convey the key findings of existing supplementary analyses on its own.",
             "text": "补充分析已有，但希望正文能独立说明其关键结果。"
           },
+          "claim_en": "The main text conveys the adjusted findings independently",
           "claim": "正文能独立交代调整后结论",
+          "possible_concern_en": "Readers may miss a change in conclusions if given only a table number.",
           "possible_concern": "只给补表编号会让读者看不到结论是否变化。",
+          "first_check_en": "Compare the original and adjusted results with the corresponding sentence. Can readers see what changed?",
           "first_check": "把原结果、调整后结果与正文对应句放在一起，检查读者能否看出变化。",
           "response": {
             "pages": "19-20",
             "phrase": "primary figures",
+            "text_en": "The authors reported expanding the text and adding adjusted results to the main figures, leaving detailed numbers in supplementary tables.",
             "text": "作者称扩写正文并将调整结果放入主图，详细数字留在补表。"
           },
+          "strategies_en": [
+            "Revise presentation"
+          ],
           "strategies": [
             "调整呈现"
           ],
@@ -480,36 +645,50 @@
           "feedback": {
             "pages": "3",
             "phrase": "specific locations",
+            "text_en": "R2 broadly endorsed the revisions and pointers in the final round.",
             "text": "R2 末轮总体认可修改及定位。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "3",
             "phrase": "Extended Data Fig. 4",
+            "text_en": "The text summarizes correlations across stages and cites Extended Data.",
             "text": "正文概述各阶段相关性并指向扩展数据。"
           },
+          "remaining_en": "Restate at least the finding and direction that affect the claim. Checking individual figures gives no assurance about the whole paper.",
           "remaining": "至少复述影响主张的结果及方向。不可把个别图核对扩大为全稿核实。"
         },
         {
           "id": "D03.3",
+          "title_en": "A prediction request with limited follow-up",
           "title": "随访不足的预测请求",
           "topic": "F",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "2",
             "phrase": "time-to-cognitive",
+            "text_en": "The reviewer proposed a time-to-cognitive-decline analysis with hazard ratios.",
             "text": "提出按认知下降时间做预测分析并给出风险比。"
           },
+          "claim_en": "Staging biomarkers prospectively predict cognitive decline",
           "claim": "分期标志物能够前瞻预测认知下降",
+          "possible_concern_en": "Is there enough follow-up after blood collection to support prospective prediction?",
           "possible_concern": "已有随访能否支撑从采血时点向前预测？",
+          "first_check_en": "Check blood collection and visit dates, post-collection event counts and available follow-up time.",
           "first_check": "先查采血与访视的时间线、采血后事件数及可随访时长。",
           "response": {
             "pages": "16",
             "phrase": "prospective",
+            "text_en": "The authors reported insufficient prospective follow-up for the proposed analysis.",
             "text": "作者说明可用的前瞻随访不足，无法完成所提分析。"
           },
+          "strategies_en": [
+            "Explain limits",
+            "Narrow conclusions"
+          ],
           "strategies": [
             "解释限制",
             "收窄结论"
@@ -518,15 +697,18 @@
           "feedback": {
             "pages": "3",
             "phrase": "prognostic utility",
+            "text_en": "R3 asked for the limitation to be prominent in the abstract and discussion.",
             "text": "R3 要求摘要及讨论突出限制。",
             "reply": {
               "pages": "20",
               "phrase": "expanded further",
+              "text_en": "The authors expanded the limitations and explained that space constraints prevented an addition to the abstract.",
               "text": "作者扩写局限，说明篇幅限制下未在摘要补入。"
             },
             "last": {
               "pages": "3",
               "phrase": "all of the issues",
+              "text_en": "R3 broadly endorsed the response in version 2.",
               "text": "R3 在版本 2 总体肯定答复。",
               "type": "general"
             },
@@ -535,30 +717,43 @@
           "publication": {
             "pages": "8",
             "phrase": "retrospective",
+            "text_en": "The paper specifies blood collection timing and identifies some retrospective data.",
             "text": "发表版写明采血时点和部分回顾性数据。"
           },
+          "remaining_en": "Disclose both the outstanding analysis and the unchanged abstract. A staging association cannot validate prospective prediction.",
           "remaining": "没有完成的分析和没有修改的摘要都要如实说明。分期关联不能代替前瞻性预测验证。"
         },
         {
           "id": "D03.4",
+          "title_en": "Renal function and different measures",
           "title": "肾功能与不同指标",
           "topic": "A",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R3",
+          "point_en": "Point 3",
           "point": "第 3 点",
           "comment": {
             "pages": "3",
             "phrase": "renal dysfunction",
+            "text_en": "The reviewer asked whether peripheral comorbidities such as renal impairment could affect PNS-tau and suggested stratification.",
             "text": "询问肾功能等外周合并症能否影响 PNS-tau 水平，并建议分层。"
           },
+          "claim_en": "A candidate measure can serve as a negative control",
           "claim": "候选指标可起到阴性对照的作用",
+          "possible_concern_en": "Could other factors also affect the proposed negative control?",
           "possible_concern": "候选阴性对照是否也会受其他因素影响？",
+          "first_check_en": "Check the stratification threshold and inspect sample sizes, concentrations and ratios by stratum.",
           "first_check": "逐项查看分层样本量、浓度和比值结果，确认分层阈值。",
           "response": {
             "pages": "21-22",
             "phrase": "kidney dysfunction",
+            "text_en": "The authors stratified by renal function. Several tau concentrations differed, with smaller differences for ratios of phosphorylated to nonphosphorylated tau.",
             "text": "作者按肾功能分层，报告多种 tau 浓度有差别，使用磷酸化与非磷酸化 tau 的比值时差异减弱。"
           },
+          "strategies_en": [
+            "Add analysis"
+          ],
           "strategies": [
             "补分析"
           ],
@@ -566,14 +761,17 @@
           "feedback": {
             "pages": "3",
             "phrase": "all of the issues",
+            "text_en": "R3 gave a favorable overall assessment without addressing this item separately.",
             "text": "R3 整体认可，未单独评价该项。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "3",
             "phrase": "kidney dysfunction",
+            "text_en": "The text describes stratification by estimated glomerular filtration rate.",
             "text": "正文写明基于估算肾小球滤过率的分层。"
           },
+          "remaining_en": "Report each measure separately. The behavior of a ratio cannot establish that absolute concentrations are unaffected.",
           "remaining": "分别报告各指标，不能从比值的表现推断绝对浓度不受影响。"
         }
       ]
@@ -585,7 +783,9 @@
       "journal": "Nature Biomedical Engineering",
       "date": "2023-06-26",
       "article_type": "Article",
+      "study_en": "Optical performance in ocular imaging and a marker of myopia",
       "study": "眼部成像的物理性能及近视标志物研究",
+      "history_en": "Four sets of letters and reports, pp. 1–20. Three sets of replies, pp. 21–62, 63–72 and 73–77. Pages 21, 63 and 73 are dividers. These cases focus on re-review.",
       "history": "四组来信和报告 1–20，三组答复 21–62、63–72、73–77。第 21、63、73 页为答复分隔页。以下聚焦复审。",
       "sources": {
         "peer_review": {
@@ -604,24 +804,35 @@
       "issues": [
         {
           "id": "D04.1",
+          "title_en": "A fold increase at equal acquisition time",
           "title": "相同采集时间下的倍数主张",
           "topic": "B",
+          "round_en": "Round 2",
           "round": "第 2 轮",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "15",
             "phrase": "sampling time",
+            "text_en": "The reviewer questioned whether noise was fairly matched between two- and three-input systems.",
             "text": "质疑双输入与三输入的噪声比较是否真正匹配。"
           },
+          "claim_en": "The three-input design increases sensitivity by a fixed factor",
           "claim": "三输入方案将灵敏度提高固定倍数",
+          "possible_concern_en": "Acquisition time, averaging and signal-to-noise ratio could affect the claimed factor.",
           "possible_concern": "采集时间、平均方式与信噪比会影响所谓的倍数提升。",
+          "first_check_en": "Request calculations of signal, noise and averaging counts at equal acquisition times. Trace the factor to its derivation.",
           "first_check": "请作者给出等时采集下信号、噪声和平均次数的计算，追溯倍数来自哪一步。",
           "response": {
             "pages": "65-66",
             "phrase": "intensity SNRs",
+            "text_en": "The authors described checks of frame averaging and the intensity signal-to-noise ratio.",
             "text": "作者说明帧平均及强度信噪比的检查。"
           },
+          "strategies_en": [
+            "Clarify",
+            "Withdraw a claim"
+          ],
           "strategies": [
             "澄清",
             "撤回主张"
@@ -630,15 +841,18 @@
           "feedback": {
             "pages": "18",
             "phrase": "acquisition time",
+            "text_en": "R2 still questioned the equal-time comparison and the gain from averaging.",
             "text": "R2 仍质疑等时比较和平均增益。",
             "reply": {
               "pages": "74-76",
               "phrase": "removed the statement of 2-fold",
+              "text_en": "The authors withdrew the claim of a twofold sensitivity increase.",
               "text": "作者撤去固定两倍的灵敏度提升声明。"
             },
             "last": {
               "pages": "20",
               "phrase": "pleased with the latest revision",
+              "text_en": "R2 gave a favorable overall assessment in the final round.",
               "text": "R2 末轮总体认可。",
               "type": "general"
             },
@@ -647,30 +861,43 @@
           "publication": {
             "pages": "2",
             "phrase": "improved birefringence sensitivity",
+            "text_en": "The introduction retains the direction of improvement without a fixed factor. Page 75 of the exchange gives both versions of the sentence.",
             "text": "引言保留灵敏度提高的方向，该句未写固定倍数。回复第 75 页提供该句的前后文本。"
           },
+          "remaining_en": "Equal averaging counts can yield different noise levels. Check the derivation before keeping the factor.",
           "remaining": "同一平均次数和同一噪声水平并不等价。先检查推导前提再决定能否保留倍数。"
         },
         {
           "id": "D04.2",
+          "title_en": "Are the control parameters realistic?",
           "title": "对照参数是否现实",
           "topic": "B",
+          "round_en": "Round 2",
           "round": "第 2 轮",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "14-16",
             "phrase": "jitter",
+            "text_en": "The reviewer considered the laser jitter model unrealistic and suggested removing it.",
             "text": "认为用于比较的激光抖动模型不现实，建议移除。"
           },
+          "claim_en": "The proposed design outperforms the control under realistic jitter",
           "claim": "所提设计在实际抖动下优于对照",
+          "possible_concern_en": "Does the control lag only under extremely unfavorable settings?",
           "possible_concern": "对照是否只在极端不利的参数下才落后？",
+          "first_check_en": "Check the source of jitter parameters, device configuration, best attainable conditions and corresponding simulation settings.",
           "first_check": "核对抖动参数来源、设备配置、可达到的最佳条件及对应模拟设置。",
           "response": {
             "pages": "70-71",
             "phrase": "proper k-clock",
+            "text_en": "The authors discussed jitter with and without a clock.",
             "text": "作者讨论带与不带时钟条件下的抖动。"
           },
+          "strategies_en": [
+            "Clarify",
+            "Withdraw a claim"
+          ],
           "strategies": [
             "澄清",
             "撤回主张"
@@ -679,15 +906,18 @@
           "feedback": {
             "pages": "19",
             "phrase": "phase jitter",
+            "text_en": "R2 requested comparison under better conditions and flagged insufficient information to reproduce the simulation.",
             "text": "R2 要求与更好条件比较，并指出已有信息不足以复现模拟。",
             "reply": {
               "pages": "76",
               "phrase": "removed Ext",
+              "text_en": "The authors reported removing Extended Data Fig. 3e and the jitter claim.",
               "text": "作者报告删除扩展图 3e 及抖动表述。"
             },
             "last": {
               "pages": "20",
               "phrase": "pleased with the latest revision",
+              "text_en": "R2 gave a favorable overall assessment in the final round.",
               "text": "R2 末轮总体认可。",
               "type": "general"
             },
@@ -696,30 +926,42 @@
           "publication": {
             "pages": "18",
             "phrase": "axial motion",
+            "text_en": "Published Extended Data Fig. 3e concerns axial motion. The laser jitter simulation previously had that number. Matching by number alone would mislead.",
             "text": "发表版扩展图 3e 描述轴向运动，已非回复所指的激光抖动模拟。只比对编号会误判。"
           },
+          "remaining_en": "Parameter provenance leaves representativeness open. Add a fair comparison or withdraw the overstatement.",
           "remaining": "解释参数来源仍不能解决对照代表性。可补公平比较或撤回过强主张。"
         },
         {
           "id": "D04.3",
+          "title_en": "How much motion can be ignored?",
           "title": "能忽略多大幅度的运动",
           "topic": "A",
+          "round_en": "Round 2",
           "round": "第 2 轮",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "16",
             "phrase": "sample motion",
+            "text_en": "The reviewer cited axial motion of tens of micrometers and questioned a broad claim of motion insensitivity.",
             "text": "审稿人举出几十微米的轴向移动，质疑笼统的运动不敏感声明。"
           },
+          "claim_en": "The measurement is insensitive to motion",
           "claim": "测量对运动不敏感",
+          "possible_concern_en": "Is stability limited to a particular range of motion?",
           "possible_concern": "测量稳定性是否只在一定运动范围内成立？",
+          "first_check_en": "Request motion magnitude, acquisition intervals and registration assumptions. Look for an upper bound in the claim.",
           "first_check": "索取运动量级、采集间隔和配准假设，查找主张中是否有量级上限。",
           "response": {
             "pages": "70",
             "phrase": "within a few micrometers",
+            "text_en": "The authors limited the claim to motion within a few micrometers.",
             "text": "作者把不敏感的范围限为几微米之内。"
           },
+          "strategies_en": [
+            "Narrow conclusions"
+          ],
           "strategies": [
             "收窄结论"
           ],
@@ -728,30 +970,43 @@
           "publication": {
             "pages": "10",
             "phrase": "few micrometres",
+            "text_en": "The paper limits insensitivity to a few micrometers.",
             "text": "发表版将不敏感的范围限定在几微米。"
           },
+          "remaining_en": "Keep the scale explicit and avoid extrapolation to larger movements.",
           "remaining": "限定适用尺度，不能将此限定外推到更大运动。"
         },
         {
           "id": "D04.4",
+          "title_en": "Do older hardware limits apply to current methods?",
           "title": "旧设备限制能否代表当前方法",
           "topic": "F",
+          "round_en": "Round 3",
           "round": "第 3 轮",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "19",
             "phrase": "sensitivity window",
+            "text_en": "The reviewer suggested revising the claim that depth encoding sacrifices the sensitivity window.",
             "text": "建议修改深度编码牺牲灵敏度窗口的说法。"
           },
+          "claim_en": "A documented performance trade-off justifies the design",
           "claim": "选择该设计有明确的性能取舍依据",
+          "possible_concern_en": "Have technical advances changed the comparator’s limitations?",
           "possible_concern": "既有技术的发展是否已改变对照方法的局限？",
+          "first_check_en": "Find the sentence describing the competing approach. Check hardware assumptions and reference dates.",
           "first_check": "找出描述竞争方案限制的原句，核对其依赖的硬件条件与引用年代。",
           "response": {
             "pages": "77",
             "phrase": "narrower linewidth",
+            "text_en": "The authors acknowledged that newer light sources and digitization can mitigate the limitation and restated their rationale.",
             "text": "作者承认较新光源和数字化条件可缓解限制，重述选择该设计的理由。"
           },
+          "strategies_en": [
+            "Clarify",
+            "Narrow conclusions"
+          ],
           "strategies": [
             "澄清",
             "收窄结论"
@@ -760,14 +1015,17 @@
           "feedback": {
             "pages": "20",
             "phrase": "pleased with the latest revision",
+            "text_en": "R2 broadly endorsed the response, highlighting suppression of edge artifacts.",
             "text": "R2 总体认可，特别指出边缘伪影抑制。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "2",
             "phrase": "imaging range",
+            "text_en": "The text discusses how depth multiplexing affects imaging range.",
             "text": "正文比较深度复用对成像范围的影响。"
           },
+          "remaining_en": "Separate engineering constraints that can be mitigated from inherent trade-offs. Avoid claims of superiority over every implementation.",
           "remaining": "区分可缓解的工程限制和设计本身的取舍，不声称胜过所有实现。"
         }
       ]
@@ -779,7 +1037,9 @@
       "journal": "Nature",
       "date": "2022-12-14",
       "article_type": "Analysis",
+      "study_en": "Modeling global excess mortality and comparing countries",
       "study": "全球超额死亡的模型估计与跨国比较",
+      "history_en": "First review, pp. 1–10. Replies, pp. 11–33. Re-review, pp. 34–35. Reply, p. 36. No item-specific assessment was found after that reply.",
       "history": "首轮意见 1–10、答复 11–33。复审 34–35、答复 36。未见该次答复之后的逐项评价。",
       "sources": {
         "peer_review": {
@@ -798,24 +1058,34 @@
       "issues": [
         {
           "id": "D05.1",
+          "title_en": "Can point estimates support a ranking?",
           "title": "点估计能否用于排名",
           "topic": "C",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "2",
             "phrase": "ranking",
+            "text_en": "The reviewer asked why uncertainty makes simple rankings difficult.",
             "text": "希望解释不确定性下为什么很难给出简单的排名。"
           },
+          "claim_en": "Differences between countries support a clear ranking",
           "claim": "国家间差异足以支持明确排名",
+          "possible_concern_en": "Readers may take the order of point estimates as evidence of clear differences.",
           "possible_concern": "读者可能把点估计的顺序误当作可明确区分的差异。",
+          "first_check_en": "Check the ranking metric, intervals for each estimate and examples of how ranks vary with uncertainty.",
           "first_check": "先看排名所用指标、各估计区间及名次随不确定性变化的示例。",
           "response": {
             "pages": "17",
             "phrase": "rankings work",
+            "text_en": "The authors summarized the issue in the text and provided examples in the Methods and supplement.",
             "text": "作者在正文概括排名问题，方法与补充材料分别提供例子。"
           },
+          "strategies_en": [
+            "Revise presentation"
+          ],
           "strategies": [
             "调整呈现"
           ],
@@ -823,36 +1093,50 @@
           "feedback": {
             "pages": "34",
             "phrase": "ranking",
+            "text_en": "R1 endorsed using the supplement for the more complex discussion of rankings.",
             "text": "R1 肯定补充材料承担较复杂的排名讨论。",
             "speaker": "R1"
           },
           "publication": {
             "pages": "1",
             "phrase": "ranking",
+            "text_en": "The abstract explicitly warns about ranking countries.",
             "text": "摘要直接提示国家排名的风险。"
           },
+          "remaining_en": "Specify what is ranked and how uncertain it is. Point estimates alone cannot establish superiority.",
           "remaining": "不能仅凭点估计的先后断言优劣。还要说明排名对象与不确定性。"
         },
         {
           "id": "D05.2",
+          "title_en": "An unusual year in the reference period",
           "title": "异常年份影响参照基线",
           "topic": "E",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "6",
             "phrase": "low influenza",
+            "text_en": "The reviewer suggested considering an adjustment for unusually low influenza mortality in the reference period.",
             "text": "指出异常偏低的流感死亡可能影响参照，建议考虑校正。"
           },
+          "claim_en": "The excess mortality baseline represents a typical year",
           "claim": "超额死亡参照能代表正常年份",
+          "possible_concern_en": "A shift in expected mortality would change the interpretation of excess deaths.",
           "possible_concern": "预期死亡基线若偏移，超额死亡的解释也会变。",
+          "first_check_en": "Check the length of the historical series, how unusual seasons entered the baseline and whether alternative windows exist.",
           "first_check": "确认历史序列长度和异常季节如何进入基线，有无替代时间窗。",
           "response": {
             "pages": "27",
             "phrase": "next iteration",
+            "text_en": "The authors acknowledged the limited history and deferred extending the series and evaluating atypical fluctuations.",
             "text": "作者承认历史序列受限，把延长序列和评估非典型波动列为后续工作。"
           },
+          "strategies_en": [
+            "Explain limits",
+            "Defer further work"
+          ],
           "strategies": [
             "解释限制",
             "留待后续"
@@ -861,36 +1145,49 @@
           "feedback": {
             "pages": "34-35",
             "phrase": "recommend accepting",
+            "text_en": "R2 recommended acceptance overall without confirming any specific adjustment.",
             "text": "R2 总体建议接收，未单独确认完成校正。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "7",
             "phrase": "influenza seasons",
+            "text_en": "The discussion mentions a mild flu season. This cannot verify an adjustment.",
             "text": "讨论提及较弱流感季，并不能据此验证已校正。"
           },
+          "remaining_en": "If the bias cannot be quantified, explain its possible influence and identify corrections still planned.",
           "remaining": "如无法估计偏差大小，就交代可能的影响，不把未来工作写成已完成的校正。"
         },
         {
           "id": "D05.3",
+          "title_en": "Can evolving code reproduce a specific estimate?",
           "title": "动态代码能否重建当次结果",
           "topic": "G",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "8",
             "phrase": "codebase",
+            "text_en": "The reviewer requested verifiable analysis code despite data-sharing constraints.",
             "text": "即使有数据共享限制，也希望有可复查的分析代码。"
           },
+          "claim_en": "An external analyst can reproduce estimates from a given release",
           "claim": "外部人员能复现某次发布的估计",
+          "possible_concern_en": "Can a continually updated codebase reproduce the published estimates?",
           "possible_concern": "动态更新的代码能否复现发表时的那次估计？",
+          "first_check_en": "Locate the corresponding code version and input snapshot, then inspect dependencies and execution paths as needed.",
           "first_check": "先找本次结果对应的代码版本和输入快照，再按需要核对依赖及执行路径。",
           "response": {
             "pages": "30",
             "phrase": "github.com",
+            "text_en": "The authors provided a GitHub repository.",
             "text": "作者给出 GitHub 仓库。"
           },
+          "strategies_en": [
+            "Add reproducibility materials"
+          ],
           "strategies": [
             "补复现材料"
           ],
@@ -898,10 +1195,12 @@
           "feedback": {
             "pages": "35",
             "phrase": "tagged release",
+            "text_en": "After inspecting it, R3 requested a version tag, corrections to local and external paths, input dates and dependency details.",
             "text": "R3 实际查看后要求版本标签、修正本地和外部路径、记录输入日期和依赖。",
             "reply": {
               "pages": "36",
               "phrase": "tagged for this release",
+              "text_en": "The authors reported tagging the version, switching to local inputs and documenting the data date and INLA version.",
               "text": "作者报告已标记版本、改用本地输入、注明数据日期及 INLA 版本。"
             },
             "speaker": "R3"
@@ -909,30 +1208,42 @@
           "publication": {
             "pages": "7",
             "phrase": "Codebase",
+            "text_en": "The text gives a code link and says the model will be updated.",
             "text": "正文可见代码地址并说明模型会更新。"
           },
+          "remaining_en": "Repository availability, usable dependencies and a successful external rerun are separate checks. The code was not independently run.",
           "remaining": "仓库存在、依赖可用、外部人能重跑是三种不同状态。未独立执行代码。"
         },
         {
           "id": "D05.4",
+          "title_en": "Regional coverage without a denominator",
           "title": "区域覆盖缺分母",
           "topic": "G",
+          "round_en": "Round 2",
           "round": "第 2 轮",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "34",
             "phrase": "total number",
+            "text_en": "The reviewer wanted the total number of regions alongside the number with data.",
             "text": "给出可用地区数量时也要交代总数。"
           },
+          "claim_en": "Local observations support a national estimate",
           "claim": "局部观测可支持全国推算",
+          "possible_concern_en": "Without a denominator, readers cannot see the coverage gap in national extrapolation.",
           "possible_concern": "没有分母就看不出由局部数据推算全国的覆盖缺口。",
+          "first_check_en": "Give observed and target region counts, the coverage period and the assumptions needed to extrapolate nationally.",
           "first_check": "先给出观测和目标地区数量、覆盖时段及从局部推及全国所需假设。",
           "response": {
             "pages": "36",
             "phrase": "number of states",
+            "text_en": "The authors reported adding region counts and revising the text.",
             "text": "作者报告已补充地区数量并修订文字。"
           },
+          "strategies_en": [
+            "Add details"
+          ],
           "strategies": [
             "补描述"
           ],
@@ -941,8 +1252,10 @@
           "publication": {
             "pages": "3",
             "phrase": "out of 36",
+            "text_en": "The paper reports data for 17 of 36 states and union territories and describes extrapolation assumptions.",
             "text": "正文报告 36 个邦和中央直辖区中有 17 个可用，并说明推算假设。"
           },
+          "remaining_en": "The denominator makes coverage assessable. Missing regions may still differ from observed regions.",
           "remaining": "分母让覆盖率可判断，不能排除缺失地区与已观察地区存在差异。"
         }
       ]
@@ -954,7 +1267,9 @@
       "journal": "Nature Genetics",
       "date": "2025-10-13",
       "article_type": "Technical Report",
+      "study_en": "Calibration, width and implementations of polygenic prediction intervals",
       "study": "多基因预测区间的校准、宽度与实现比较",
+      "history_en": "Editorial records and reports, pp. 1–8, versions 0–4. Replies, pp. 10–30, 31–43 and 44. Version numbers include editorial processing. Most cases concern re-review.",
       "history": "编辑记录及报告 1–8，版本 0–4。答复在 10–30、31–43、44。版本数包含编辑处理。以下以复审为主。",
       "sources": {
         "peer_review": {
@@ -973,24 +1288,35 @@
       "issues": [
         {
           "id": "D06.1",
+          "title_en": "The width cost of interval coverage",
           "title": "区间覆盖背后的宽度代价",
           "topic": "C",
+          "round_en": "Version 3",
           "round": "版本 3",
           "speaker": "R3",
+          "point_en": "Point 3",
           "point": "第 3 点",
           "comment": {
             "pages": "7",
             "phrase": "300%",
+            "text_en": "The reviewer asked why the width penalty differed so much between simulations and real data.",
             "text": "请解释模拟中区间宽度代价与真实数据为何相差较大。"
           },
+          "claim_en": "Prediction intervals remain useful in width at the intended coverage",
           "claim": "预测区间在目标覆盖率下仍有实用宽度",
+          "possible_concern_en": "Does high coverage require overly wide intervals? Could training size explain the difference between datasets?",
           "possible_concern": "高覆盖率是否依赖过宽的区间？两套数据的训练规模能否解释差异？",
+          "first_check_en": "Compare training size, observed coverage, mean width and reference method results side by side.",
           "first_check": "并列整理训练规模、实际覆盖率、区间平均宽度与参照方法的结果。",
           "response": {
             "pages": "39-40",
             "phrase": "decreasing trend",
+            "text_en": "The authors ran simulations varying training size. The ratio of the methods’ mean widths tended to fall as size increased.",
             "text": "作者改变训练样本量追加模拟，报告两法平均宽度之比随规模增加呈下降趋势。"
           },
+          "strategies_en": [
+            "Add analysis"
+          ],
           "strategies": [
             "补分析"
           ],
@@ -998,36 +1324,50 @@
           "feedback": {
             "pages": "8",
             "phrase": "addressed all my comments",
+            "text_en": "R3 broadly endorsed the response and raised separate presentation issues.",
             "text": "R3 整体认可，另提图文问题。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "4",
             "phrase": "varying sample sizes",
+            "text_en": "The text contains comparisons across training sample sizes.",
             "text": "正文可定位到训练样本量变化下的比较。"
           },
+          "remaining_en": "Report coverage alongside width. A size gradient tests one explanation without excluding others.",
           "remaining": "同时列覆盖率与宽度，样本量梯度能检验一种解释，不能证明它是唯一原因。"
         },
         {
           "id": "D06.2",
+          "title_en": "Comparing two inputs on the same traits",
           "title": "同一批性状比较两种输入",
           "topic": "B",
+          "round_en": "Version 3",
           "round": "版本 3",
           "speaker": "R3",
+          "point_en": "Point 4",
           "point": "第 4 点",
           "comment": {
             "pages": "7-8",
             "phrase": "individual-level data",
+            "text_en": "The reviewer requested interval widths for the summary and individual data versions.",
             "text": "要求比较汇总和个体数据版本的区间宽度。"
           },
+          "claim_en": "The two versions perform similarly",
           "claim": "汇总数据版与个体数据版的表现接近",
+          "possible_concern_en": "Population differences may confound the input comparison across separate sources.",
           "possible_concern": "输入方式与人群差异可能混杂，不能只看两个数据源各自的表现。",
+          "first_check_en": "Find traits and cohorts with both inputs. Compare paired results by outcome type.",
           "first_check": "找出两种输入同时可得的性状和队列，按结局类型成对比较。",
           "response": {
             "pages": "40-41",
             "phrase": "3.922",
+            "text_en": "For 12 traits with both inputs the authors compared coverage and width, reporting mean widths of 3.922 and 3.991 for quantitative traits.",
             "text": "在两种输入都可用的 12 个性状上比较覆盖和宽度，报告定量性状的平均宽度 3.922 与 3.991。"
           },
+          "strategies_en": [
+            "Add a comparison"
+          ],
           "strategies": [
             "补比较"
           ],
@@ -1035,36 +1375,50 @@
           "feedback": {
             "pages": "8",
             "phrase": "addressed all my comments",
+            "text_en": "R3 gave a favorable overall assessment in the next round.",
             "text": "R3 下一轮总体认可。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "5",
             "phrase": "12 traits",
+            "text_en": "The text verifies the scope of UKB traits. The exact widths come from the reply.",
             "text": "正文能核对 UKB 性状范围，具体宽度值取自回复。"
           },
+          "remaining_en": "Pairing helps isolate the input version. Equivalence with external summary data in every population remains untested.",
           "remaining": "同组配对有助于隔离输入版本的影响，不代表外部汇总数据在所有人群等价。"
         },
         {
           "id": "D06.3",
+          "title_en": "Tool source code and benchmarking scripts",
           "title": "工具源码与论文比较脚本",
           "topic": "G",
+          "round_en": "Version 3",
           "round": "版本 3",
           "speaker": "R3",
+          "point_en": "Code",
           "point": "代码",
           "comment": {
             "pages": "8",
             "phrase": "benchmark codes",
+            "text_en": "The reviewer had access to the code and requested the benchmark scripts for the proposed method and comparators.",
             "text": "代码可访问，但希望取得本方法和对照方法的基准测试代码。"
           },
+          "claim_en": "Readers can reproduce the benchmark",
           "claim": "读者可以重建基准比较",
+          "possible_concern_en": "Can a reader who runs the tool also reproduce the published comparison?",
           "possible_concern": "工具能够运行，读者能否进一步复现论文中的比较？",
+          "first_check_en": "Work backward from a comparison figure to the method, control and plotting scripts and their dependencies.",
           "first_check": "从一张比较图反查本方法、对照及生成图的各段脚本与依赖。",
           "response": {
             "pages": "42",
             "phrase": "main analysis codes",
+            "text_en": "The authors gave the repository’s Manuscript path and reported uploading the main analysis code.",
             "text": "作者提供仓库的 Manuscript 路径，称已上传主要分析代码。"
           },
+          "strategies_en": [
+            "Add reproducibility materials"
+          ],
           "strategies": [
             "补复现材料"
           ],
@@ -1072,36 +1426,49 @@
           "feedback": {
             "pages": "8",
             "phrase": "addressed all my comments",
+            "text_en": "The final round still raised caption issues. No script-by-script rerun was documented.",
             "text": "末轮仍有图注问题，未见逐脚本复跑反馈。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "13",
             "phrase": "Code availability",
+            "text_en": "The paper links to GitHub and Zenodo.",
             "text": "发表版有 GitHub 与 Zenodo 入口。"
           },
+          "remaining_en": "Check availability of comparator scripts, inputs and versions. The main code may omit some benchmarks.",
           "remaining": "需要核对对照脚本、输入及版本是否齐全，主要代码并不当然覆盖每个基准。"
         },
         {
           "id": "D06.4",
+          "title_en": "Outcomes by panel and the definition of R²",
           "title": "分图结局与 R² 定义",
           "topic": "G",
+          "round_en": "Version 4",
           "round": "版本 4",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "8",
             "phrase": "Figure S16",
+            "text_en": "The reviewer requested a distinction between binary and quantitative traits in the figure and a definition of R².",
             "text": "要求区分图中二分类与定量性状，并澄清 R² 的定义。"
           },
+          "claim_en": "The prediction metric is clear in each panel",
           "claim": "每个分图中的预测指标均有明确含义",
+          "possible_concern_en": "Readers may mix up outcomes and metrics across panels.",
           "possible_concern": "不同分图的结局和评价指标可能被混读。",
+          "first_check_en": "Map old figure numbers to new ones. Check trait type, metric definition and citation in each panel.",
           "first_check": "确认旧图和新图编号，按分图逐一核对性状类型、指标定义与引用。",
           "response": {
             "pages": "44",
             "phrase": "Figure 17a",
+            "text_en": "The authors explained each panel. S16a became Supplementary Fig. 17a, with predictive R² plotted only for quantitative traits. They identified the clarification in the text.",
             "text": "作者按分图解释，原 S16a 改为补图 17a，仅对定量性状画预测 R²，并指明正文澄清位置。"
           },
+          "strategies_en": [
+            "Clarify"
+          ],
           "strategies": [
             "澄清"
           ],
@@ -1110,9 +1477,11 @@
           "publication": {
             "pages": "4",
             "phrase": "absolute prediction accuracy",
+            "text_en": "The text links quantitative-trait R² to Supplementary Fig. 17a. The separate figure was unavailable for checking its labels.",
             "text": "正文将定量性状的 R² 对应到补图 17a。未收录该独立补图，不能核对图内标记。",
             "partial": true
           },
+          "remaining_en": "Keep the figure crosswalk. The main text alone cannot verify changes inside a supplementary figure.",
           "remaining": "保留新旧图号对应关系。只拿到主文时不能声称补图本身已改。"
         }
       ]
@@ -1124,7 +1493,9 @@
       "journal": "Nature Medicine",
       "date": "2026-01-16",
       "article_type": "Article",
+      "study_en": "A randomized trial with a sham control",
       "study": "假刺激对照随机试验",
+      "history_en": "First review and re-review, pp. 1–2. Author and editorial correspondence, pp. 4–12. The reviewers on p. 2 assessed the round as a whole.",
       "history": "首轮和复审意见 1–2，作者及编辑往来答复 4–12。第 2 页各审稿人为整轮评价。",
       "sources": {
         "peer_review": {
@@ -1143,24 +1514,35 @@
       "issues": [
         {
           "id": "D07.1",
+          "title_en": "A new control arm after a trial has ended",
           "title": "已结束试验无法再加对照",
           "topic": "B",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R2",
+          "point_en": "Point 1",
           "point": "第 1 点",
           "comment": {
             "pages": "1",
             "phrase": "another control",
+            "text_en": "The reviewer suggested adding an arm with electrodes but no stimulation.",
             "text": "考虑再增加只贴电极、不刺激的对照组。"
           },
+          "claim_en": "The trial difference reflects the intended stimulation contrast",
           "claim": "试验差异可归因于预期的刺激对比",
+          "possible_concern_en": "Could minimal stimulation in the control arm have an effect and change the observable contrast?",
           "possible_concern": "极低刺激的对照是否仍有作用，影响可识别的组间差异？",
+          "first_check_en": "Request the prespecified arms, actual stimulation conditions, blinding checks and the discussion sentence about the control.",
           "first_check": "请提供预设组别、实际刺激条件、盲法检查及讨论中解释对照的原句。",
           "response": {
             "pages": "6",
             "phrase": "prespecified",
+            "text_en": "The authors explained the prespecified design, why a completed trial could not add that arm and why they used the existing control.",
             "text": "作者说明设计已预设，完结的试验无法新增该组，解释采用既有对照的依据。"
           },
+          "strategies_en": [
+            "Explain limits"
+          ],
           "strategies": [
             "解释限制"
           ],
@@ -1168,36 +1550,50 @@
           "feedback": {
             "pages": "2",
             "phrase": "thoughtful responses",
+            "text_en": "R2 expressed general thanks.",
             "text": "R2 总体致谢。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "6",
             "phrase": "low frequency",
+            "text_en": "The discussion addresses how low-frequency stimulation may affect interpretation.",
             "text": "讨论回应低频刺激可能影响解释的问题。"
           },
+          "remaining_en": "The comparison covers only the randomized arms. Prespecification leaves the effect of an alternative control open.",
           "remaining": "现有比较只针对实际随机组。不能以设计预设为由宣称另一对照已被排除。"
         },
         {
           "id": "D07.2",
+          "title_en": "Why does the baseline table include age 19?",
           "title": "为何基线表出现 19 岁",
           "topic": "G",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R2",
+          "point_en": "Point 2",
           "point": "第 2 点",
           "comment": {
             "pages": "1",
             "phrase": "19 years",
+            "text_en": "The reviewer requested clarification of age discrepancies across eligibility, randomization and the baseline table.",
             "text": "澄清纳入范围、随机化和基线表中的年龄不一致。"
           },
+          "claim_en": "Participants met the age criterion",
           "claim": "参与者符合规定的年龄条件",
+          "possible_concern_en": "Eligibility and baseline characteristics might refer to different dates.",
           "possible_concern": "资格判断和入组特征可能来自不同时间点。",
+          "first_check_en": "Match age calculation rules and counts to consent, enrollment and randomization.",
           "first_check": "把同意、纳入和随机化三个时间点与年龄计算规则、人数逐项匹配。",
           "response": {
             "pages": "6-7",
             "phrase": "four children",
+            "text_en": "The authors explained that eligibility was 8–18 years at consent and 4 participants turned 19 before randomization. They reported adding the explanation.",
             "text": "作者解释入组年龄按知情同意时的 8–18 岁判断，其中 4 人在随机化前满 19 岁，称已补写。"
           },
+          "strategies_en": [
+            "Clarify"
+          ],
           "strategies": [
             "澄清"
           ],
@@ -1205,36 +1601,51 @@
           "feedback": {
             "pages": "2",
             "phrase": "thoughtful responses",
+            "text_en": "Only general thanks were recorded.",
             "text": "只见整体致谢。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "4",
             "phrase": "19 years",
+            "text_en": "The baseline table does have an upper age of 19.",
             "text": "基线表上界确为 19 岁。"
           },
+          "remaining_en": "Align dates, denominators and actual counts before deciding which numbers should agree.",
           "remaining": "先核对时间点、分母和实际人数，再决定哪些数字应当一致。"
         },
         {
           "id": "D07.3",
+          "title_en": "Age adjustment and variation in effects by age",
           "title": "调整年龄与年龄异质性",
           "topic": "C",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R2",
+          "point_en": "Point 4",
           "point": "第 4 点",
           "comment": {
             "pages": "2",
             "phrase": "covariates",
+            "text_en": "The reviewer asked about covariate selection and coding and suggested checking the significance of age.",
             "text": "询问协变量选择与编码，并建议检查年龄因素是否显著。"
           },
+          "claim_en": "The model accounts for age appropriately and explains its relationship with the outcome",
           "claim": "模型已恰当处理年龄，年龄与结局的关系得到说明",
+          "possible_concern_en": "Adjustment, the main effect of age and variation in treatment effect by age are distinct questions.",
           "possible_concern": "模型调整、年龄主效应和治疗效应随年龄变化是不同问题。",
+          "first_check_en": "Check age coding and the age coefficient first. For effect modification, also look for the interaction and prespecified subgroups.",
           "first_check": "先查模型里的年龄编码和年龄项估计。若还要判断治疗效果是否随年龄变化，再找交互项与预设亚组。",
           "response": {
             "pages": "7",
             "phrase": "binary factor",
+            "text_en": "The authors described adjustment for randomization strata, binary age coding and a post hoc analysis of the younger subgroup.",
             "text": "作者说明按随机化分层变量调整，年龄二分，另报告较低年龄段事后分析。"
           },
+          "strategies_en": [
+            "Clarify",
+            "Add analysis"
+          ],
           "strategies": [
             "澄清",
             "补分析"
@@ -1243,36 +1654,50 @@
           "feedback": {
             "pages": "2",
             "phrase": "thoughtful responses",
+            "text_en": "There was no separate assessment of the age question.",
             "text": "未逐项评价年龄问题。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "11",
             "phrase": "age category",
+            "text_en": "The text lists age categories and other adjustment terms.",
             "text": "正文列出年龄分类及其他调整项。"
           },
+          "remaining_en": "A nonsignificant subgroup result cannot resolve either the main age effect or the interaction.",
           "remaining": "亚组内未显著不能回答年龄主效应或交互作用是否存在。"
         },
         {
           "id": "D07.4",
+          "title_en": "Medication patterns and doses",
           "title": "用药构成和剂量",
           "topic": "G",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
+          "point_en": "Point 1",
           "point": "第 1 点",
           "comment": {
             "pages": "2",
             "phrase": "dose ranges",
+            "text_en": "The reviewer asked for baseline medications and dose ranges.",
             "text": "希望明确基线用药及剂量范围。"
           },
+          "claim_en": "Baseline concomitant medication is adequately described",
           "claim": "基线合并用药得到充分描述",
+          "possible_concern_en": "Can readers assess medication patterns in both groups?",
           "possible_concern": "合并用药是否透明到足以判断两组构成？",
+          "first_check_en": "List counts, dose ranges, units, missing values and supplementary table locations by arm and drug.",
           "first_check": "按随机组和药物列人数、剂量范围、单位、缺失及补表位置。",
           "response": {
             "pages": "8",
             "phrase": "mean dose",
+            "text_en": "The authors listed counts, mean doses and ranges by arm and drug in their reply and cited a supplementary table.",
             "text": "作者在回复中列出按组和药物区分的人数、平均剂量及范围，指向补表。"
           },
+          "strategies_en": [
+            "Add details"
+          ],
           "strategies": [
             "补描述"
           ],
@@ -1280,14 +1705,17 @@
           "feedback": {
             "pages": "2",
             "phrase": "no further questions",
+            "text_en": "R3 had no further questions overall.",
             "text": "R3 整体无进一步问题。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "2",
             "phrase": "medication information",
+            "text_en": "The text points to the supplementary medication table.",
             "text": "正文指向用药补表。"
           },
+          "remaining_en": "A distribution table describes group composition. Medication may still modify the effect.",
           "remaining": "分布表可解释构成，不能断言药物不会修饰效应。"
         }
       ]
@@ -1299,7 +1727,9 @@
       "journal": "Nature Medicine",
       "date": "2026-07-01",
       "article_type": "Analysis",
+      "study_en": "Individual-level data from 51 randomized trials and follow-up over time",
       "study": "51 项随机试验的个体数据汇总与随访时间分析",
+      "history_en": "Review and re-review, pp. 1–3. Editorial replies, pp. 6–9. Point-by-point replies, pp. 10–50. Re-review replies, pp. 51–52. Page 41 rendered blank.",
       "history": "首轮及复审 1–3，编辑相关回复见 6–9，逐点答复 10–50、复审答复 51–52。第 41 页渲染后为空白。",
       "sources": {
         "peer_review": {
@@ -1318,24 +1748,35 @@
       "issues": [
         {
           "id": "D08.1",
+          "title_en": "Whom can censoring weights miss?",
           "title": "删失加权未覆盖哪些人",
           "topic": "E",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "1",
             "phrase": "IPCW",
+            "text_en": "The reviewer noted that censoring weights may miss frailty, intolerance or changes in health.",
             "text": "指出删失加权可能遗漏虚弱、不能耐受或动态健康变化。"
           },
+          "claim_en": "The time pattern reflects a changing treatment effect",
           "claim": "时间模式反映治疗作用的变化",
+          "possible_concern_en": "Those still at risk later differ from the population at randomization.",
           "possible_concern": "后期仍处于风险集的人与随机化时的人不同。",
+          "first_check_en": "Check each risk set, the weighting variables and missing time-varying information. Separate time trends from changes in composition.",
           "first_check": "查每段风险集、权重模型变量及缺失的时变信息，把时间趋势与人群变化分开。",
           "response": {
             "pages": "12-16",
             "phrase": "unmeasured",
+            "text_en": "The authors acknowledged adjustment only for measured factors and limited causal interpretations of change over time.",
             "text": "作者承认仅能调整已测因素，限制对时间变化的因果解释。"
           },
+          "strategies_en": [
+            "Explain limits",
+            "Narrow conclusions"
+          ],
           "strategies": [
             "解释限制",
             "收窄结论"
@@ -1344,36 +1785,49 @@
           "feedback": {
             "pages": "3",
             "phrase": "residual survivor",
+            "text_en": "R1 expressly welcomed the revision and said survivor bias could still play a role.",
             "text": "R1 特别认可修订，并明确幸存者偏倚仍无法完全排除。",
             "speaker": "R1"
           },
           "publication": {
             "pages": "10",
             "phrase": "unmeasured",
+            "text_en": "The limitations acknowledge that unmeasured factors may still affect censoring.",
             "text": "局限部分说明未测因素仍会影响删失。"
           },
+          "remaining_en": "Balance on measured variables cannot rule out all selection bias.",
           "remaining": "不能从已测量变量平衡推出所有选择偏倚都已消除。"
         },
         {
           "id": "D08.2",
+          "title_en": "Absolute benefit and conditional relative effects",
           "title": "绝对获益与条件相对效应",
           "topic": "C",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "1",
             "phrase": "absolute event",
+            "text_en": "The reviewer suggested describing absolute event accumulation in the original randomized population, giving count analysis as an example.",
             "text": "建议从原随机人群出发描述绝对事件累积情况，举例可用计数分析。"
           },
+          "claim_en": "Treatment benefits accumulate over time",
           "claim": "治疗获益如何随时间累积",
+          "possible_concern_en": "Period-specific relative effects and cumulative absolute benefit since randomization answer different questions.",
           "possible_concern": "分时段相对效应与从随机化起累计的绝对获益回答不同问题。",
+          "first_check_en": "Identify the origin, window, denominator and scale for each measure. Check which calculations start from the original groups.",
           "first_check": "分别标记各指标的起点、时间窗、分母和尺度，确认是否都从原随机组计算。",
           "response": {
             "pages": "20-24",
             "phrase": "absolute risk reduction",
+            "text_en": "The authors added cumulative absolute risk differences at fixed times and interpreted them alongside relative measures.",
             "text": "作者补固定时点的累计绝对风险差，并与相对尺度并列解释。"
           },
+          "strategies_en": [
+            "Add analysis"
+          ],
           "strategies": [
             "补分析"
           ],
@@ -1381,36 +1835,49 @@
           "feedback": {
             "pages": "3",
             "phrase": "absolute risk",
+            "text_en": "R1 explicitly welcomed the additional perspective while retaining concerns about selection bias.",
             "text": "R1 明确肯定补充视角，同时保留选择偏倚疑虑。",
             "speaker": "R1"
           },
           "publication": {
             "pages": "6",
             "phrase": "fixed-horizon",
+            "text_en": "The text describes fixed-time analyses from randomization.",
             "text": "正文说明从随机化起计算的固定时点分析。"
           },
+          "remaining_en": "Explain the choice of fixed-time risk differences and denominators. Keep causal interpretations of later conditional effects limited.",
           "remaining": "交代为何采用固定时点风险差、分母如何确定。补充另一视角后，仍要限制对后期条件效应的因果解读。"
         },
         {
           "id": "D08.3",
+          "title_en": "An analogy beyond follow-up",
           "title": "随访外的类比",
           "topic": "F",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R2",
           "point": "Q9",
           "comment": {
             "pages": "2",
             "phrase": "vaccine-like",
+            "text_en": "The reviewer questioned whether follow-up supported a long-term analogy and strong claims about accumulated benefit.",
             "text": "指出随访范围不足以支持长期类比及对累积获益的强断言。"
           },
+          "claim_en": "The observation period supports a claim of sustained benefit",
           "claim": "有限观察期足以支持持久获益的断言",
+          "possible_concern_en": "Effects beyond the observation window lack direct evidence.",
           "possible_concern": "观察窗口以外的效果缺少直接支持。",
+          "first_check_en": "Request the follow-up distribution, numbers remaining at each time and the sentence with the analogy.",
           "first_check": "要求提供随访分布、各时间点剩余人数和使用长期类比的原句。",
           "response": {
             "pages": "31",
             "phrase": "removed the term",
+            "text_en": "The authors reported removing the analogy from the discussion and explained its original purpose.",
             "text": "作者说明删去讨论中的类比，交代原来使用该说法的理由。"
           },
+          "strategies_en": [
+            "Withdraw a claim"
+          ],
           "strategies": [
             "撤回主张"
           ],
@@ -1418,36 +1885,49 @@
           "feedback": {
             "pages": "3",
             "phrase": "no further comment",
+            "text_en": "R2 had no further comments.",
             "text": "R2 无进一步意见。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "3",
             "phrase": "4.2 years",
+            "text_en": "The median follow-up can be checked.",
             "text": "可核对实际随访中位时长。"
           },
+          "remaining_en": "Check the abstract and conclusions for lifetime extrapolations from observed patterns.",
           "remaining": "仍需检查摘要与结论是否把观察期内的模式外推到终生。"
         },
         {
           "id": "D08.4",
+          "title_en": "Does sex adjustment answer a stratification question?",
           "title": "调整性别能否回答分层问题",
           "topic": "C",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
           "point": "Q12",
           "comment": {
             "pages": "2",
             "phrase": "males and females",
+            "text_en": "The reviewer asked why results were not examined separately by sex despite adjustment.",
             "text": "调整了性别，为什么没有分别查看两组结果？"
           },
+          "claim_en": "Time patterns are similar across sexes",
           "claim": "不同性别的时间模式相似",
+          "possible_concern_en": "Controlling confounding and examining effect heterogeneity require different evidence.",
           "possible_concern": "调整混杂与考察效应异质性需要不同证据。",
+          "first_check_en": "Compare the original model with stratified estimates and intervals. Check for claims about a difference or its absence.",
           "first_check": "对照原模型、分层估计及区间，查明是否还声称组间差异或无差异。",
           "response": {
             "pages": "35",
             "phrase": "sex-stratified",
+            "text_en": "The authors added sex-stratified analyses in Supplementary Figs. 11–12.",
             "text": "作者追加性别分层，并把分层结果放入补图 11–12。"
           },
+          "strategies_en": [
+            "Add analysis"
+          ],
           "strategies": [
             "补分析"
           ],
@@ -1455,14 +1935,17 @@
           "feedback": {
             "pages": "3",
             "phrase": "no additional questions",
+            "text_en": "R3 gave a favorable overall assessment.",
             "text": "R3 总体认可。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "6",
             "phrase": "stratified by sex",
+            "text_en": "The text points to the relevant supplementary figures.",
             "text": "正文指向对应补图。"
           },
+          "remaining_en": "Similar stratum-specific estimates alone cannot prove equality. An interaction claim requires a direct contrast with uncertainty.",
           "remaining": "分层点估计相近不能独自证明无差异。若主张交互作用，还要看直接比较及不确定性。"
         }
       ]
@@ -1474,7 +1957,9 @@
       "journal": "Nature",
       "date": "2023-09-13",
       "article_type": "Article",
+      "study_en": "Evaluating a retinal foundation model across datasets",
       "study": "眼底影像基础模型的跨数据集评估",
+      "history_en": "First review, pp. 1–3, replies, pp. 3–15. Re-review, pp. 16–17, replies, pp. 18–33. Further review, p. 34, reply, p. 35. R4 appeared at re-review.",
       "history": "首轮意见 1–3、回复 3–15。复审 16–17、回复 18–33。再审 34、回复 35。R4 在复审出现。",
       "sources": {
         "peer_review": {
@@ -1493,24 +1978,35 @@
       "issues": [
         {
           "id": "D09.1",
+          "title_en": "Validation scope varies by task within one model",
           "title": "同一模型不同任务的验证范围",
           "topic": "D",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R1",
+          "point_en": "Point 2",
           "point": "第 2 点",
           "comment": {
             "pages": "1",
             "phrase": "data sets",
+            "text_en": "The reviewer suggested noting geographic limits wherever generalization is discussed.",
             "text": "建议在谈泛化能力的位置也说明地域局限。"
           },
+          "claim_en": "Multiple disease tasks have geographic validation",
           "claim": "不同疾病任务均有跨地域验证支持",
+          "possible_concern_en": "Do the eye disease and systemic disease validation sets cover the same regions?",
           "possible_concern": "眼病和系统性疾病的验证数据覆盖相同地域吗？",
+          "first_check_en": "List training and validation sites and independence separately by task. Check each statement about generalization in the Results.",
           "first_check": "为每个任务单列训练地、验证地与是否独立，逐条核对结果段的泛化描述。",
           "response": {
             "pages": "4",
             "phrase": "Results section",
+            "text_en": "The authors reported adding the caveat in the Results as well as at the end.",
             "text": "作者称在结果段增加说明，不只在文末提示。"
           },
+          "strategies_en": [
+            "Narrow conclusions"
+          ],
           "strategies": [
             "收窄结论"
           ],
@@ -1518,36 +2014,50 @@
           "feedback": {
             "pages": "16",
             "phrase": "fully addressed",
+            "text_en": "R1 considered all their questions addressed.",
             "text": "R1 表示其问题均已处理。",
             "speaker": "R1"
           },
           "publication": {
             "pages": "2",
             "phrase": "solely",
+            "text_en": "The paper distinguishes multinational eye disease data from UK-only validation for systemic diseases.",
             "text": "发表版分开描述多国眼病数据和仅英国的系统性疾病验证。"
           },
+          "remaining_en": "Limit extrapolation by task. Each task needs its own validation evidence.",
           "remaining": "按任务限定外推范围。不同任务的验证证据不能互借。"
         },
         {
           "id": "D09.2",
+          "title_en": "What comparison can imperfect labels support?",
           "title": "不完美标签能支持何种比较",
           "topic": "A",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "2",
             "phrase": "reference standards",
+            "text_en": "The reviewer questioned labels based on one physician or a weaker reference.",
             "text": "质疑部分标签依赖单名医生或较弱参照。"
           },
+          "claim_en": "The model achieves the reported accuracy for the intended diagnosis",
           "claim": "模型在目标诊断上达到报告的准确度",
+          "possible_concern_en": "Is the goal to estimate absolute diagnostic accuracy or compare learning methods against shared labels?",
           "possible_concern": "是要估计绝对诊断准确度，还是在同批标签下比较学习方法？",
+          "first_check_en": "Collect labeling procedures, annotator counts, dispute resolution and independent references for each dataset. Confirm the comparison target.",
           "first_check": "收集每套数据的标注流程、人数、争议处理及独立参照，确认比较目标。",
           "response": {
             "pages": "7-8",
             "phrase": "imperfect",
+            "text_en": "The authors explained their relative comparison objective, retained some data and expanded the reference description.",
             "text": "作者解释目标是相对比较，保留部分数据并补充参照描述。"
           },
+          "strategies_en": [
+            "Explain limits",
+            "Add details"
+          ],
           "strategies": [
             "解释限制",
             "补描述"
@@ -1557,30 +2067,42 @@
           "publication": {
             "pages": "9",
             "phrase": "labelled by",
+            "text_en": "The text describes annotators and disagreement resolution by dataset.",
             "text": "正文按数据集说明标注者与分歧处理。"
           },
+          "remaining_en": "Label noise may affect models differently even with shared labels. Address systematic misclassification before drawing conclusions about clinical accuracy.",
           "remaining": "共同标签不保证噪声对模型影响相同。仍需说明是否存在系统性误标，不能据此证明临床准确度。"
         },
         {
           "id": "D09.3",
+          "title_en": "Competing methods within a shared framework",
           "title": "新增同框架的竞争方法",
           "topic": "B",
+          "round_en": "Round 2",
           "round": "第 2 轮",
           "speaker": "R4",
           "point": "",
           "comment": {
             "pages": "16",
             "phrase": "imperative to include",
+            "text_en": "R4 emphasized comparing generative pretraining with contrastive learning and suggested 4 to 5 contrastive methods.",
             "text": "R4 强调比较生成式预训练与对比学习的重要性，建议纳入 4 至 5 种对比学习方法。"
           },
+          "claim_en": "The pretraining method outperforms competitive alternatives",
           "claim": "预训练方法优于有竞争力的替代策略",
+          "possible_concern_en": "Which strong alternatives does the method outperform?",
           "possible_concern": "优势究竟相对哪些有竞争力的替代方案成立？",
+          "first_check_en": "List existing strategies, shared training data, framework and evaluation tasks. Identify missing strong baselines.",
           "first_check": "列出已比较策略及共享的训练资料、框架和评估任务，确认缺少哪些强基线。",
           "response": {
             "pages": "18-20",
             "phrase": "SimCLR",
+            "text_en": "The authors varied the self-supervised strategy within the framework and reported four additional controls.",
             "text": "作者在框架内替换自监督策略，加入四种对照并提供结果。"
           },
+          "strategies_en": [
+            "Add a comparison"
+          ],
           "strategies": [
             "补比较"
           ],
@@ -1588,36 +2110,49 @@
           "feedback": {
             "pages": "34",
             "phrase": "four contrastive",
+            "text_en": "R4 explicitly endorsed the comparisons and separately suggested making them more visible.",
             "text": "R4 明确认可新增比较，另建议提高可见性。",
             "speaker": "R4"
           },
           "publication": {
             "pages": "2",
             "phrase": "SimCLR",
+            "text_en": "The text lists the four alternatives and evaluation design.",
             "text": "正文列出四种替代策略及评估安排。"
           },
+          "remaining_en": "Show differences by task and cohort. Limit claims of superiority to the comparisons made.",
           "remaining": "按任务和队列呈现差异，不把有限比较写成普遍最优。"
         },
         {
           "id": "D09.4",
+          "title_en": "An optional move to the main figures and renumbering",
           "title": "可选主图调整与图号重排",
           "topic": "G",
+          "round_en": "Round 3",
           "round": "第 3 轮",
           "speaker": "R4",
           "point": "",
           "comment": {
             "pages": "34",
             "phrase": "not a requirement",
+            "text_en": "The reviewer wanted at least one contrastive model in a main figure and explicitly made the change optional.",
             "text": "希望至少一种对比模型出现在主图，并明确表示非必需。"
           },
+          "claim_en": "Important comparisons are easy to locate",
           "claim": "重要的比较结果容易找到",
+          "possible_concern_en": "Can readers find the key comparator directly?",
           "possible_concern": "读者能否直接找到重要对照？",
+          "first_check_en": "Check for separate editorial requirements. Match the reply, main figures and Extended Data by content.",
           "first_check": "查明编辑是否另有强制要求，并按图内容对照回复版、主文和扩展图。",
           "response": {
             "pages": "35",
             "phrase": "Figure 6",
+            "text_en": "The authors reported moving the comparison to Figure 6.",
             "text": "作者称已将比较移到 Figure 6。"
           },
+          "strategies_en": [
+            "Revise presentation"
+          ],
           "strategies": [
             "调整呈现"
           ],
@@ -1626,12 +2161,14 @@
           "publication": {
             "pages": "16",
             "phrase": "Extended Data Fig. 5",
+            "text_en": "The published learning-strategy comparison appears in Extended Data Fig. 5. Extended Data Fig. 6 on p. 17 is qualitative.",
             "text": "发表版的学习策略比较在扩展数据图 5，第 17 页扩展数据图 6 是定性展示。",
             "also": {
               "pages": "17",
               "phrase": "Extended Data Fig. 6"
             }
           },
+          "remaining_en": "Check figure content, manuscript version and numbering. The final layout alone cannot verify whether the move had occurred when the reply was written.",
           "remaining": "核对图件内容、稿件版本和编号。公开终稿的编排无法单独证明回复时是否完成移图。"
         }
       ]
@@ -1643,7 +2180,9 @@
       "journal": "Nature Genetics",
       "date": "2023-12-20",
       "article_type": "Technical Report",
+      "study_en": "Comparing polygenic scores across ancestries",
       "study": "跨祖源多基因评分方法比较",
+      "history_en": "First review, pp. 1–6, replies, pp. 6–12. Re-review, pp. 12–14, replies, pp. 15–17. Further review and final letter, pp. 17–20.",
       "history": "初审 1–6、答复 6–12。复审 12–14、答复 15–17。再审及终信 17–20。",
       "sources": {
         "peer_review": {
@@ -1662,24 +2201,35 @@
       "issues": [
         {
           "id": "D10.1",
+          "title_en": "Method constraint or implementation limit?",
           "title": "方法约束还是实现限制",
           "topic": "B",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "3",
             "phrase": "HapMap SNPs",
+            "text_en": "The reviewer asked whether limiting a competitor to certain loci was an implementation choice.",
             "text": "追问对手被限制在特定位点集是否属于实现选择。"
           },
+          "claim_en": "The algorithm explains performance differences between methods",
           "claim": "跨方法性能差异可归因于算法",
+          "possible_concern_en": "Do differences in available variants affect the comparison?",
           "possible_concern": "比较是否混入了可用变异集合不同的影响？",
+          "first_check_en": "Check software versions, available variant sets and retained counts. Determine whether shared loci can be used for verification.",
           "first_check": "核对软件版本、可用变异集合与实际保留数，确认能否在共同位点上复核。",
           "response": {
             "pages": "8-9",
             "phrase": "only HapMap",
+            "text_en": "The authors described limits of the current implementation and reference panel and noted identical loci in the simulations.",
             "text": "作者说明当前实现和参考面板的限制，指出模拟使用相同的位点集。"
           },
+          "strategies_en": [
+            "Clarify",
+            "Identify the source"
+          ],
           "strategies": [
             "澄清",
             "定位"
@@ -1688,36 +2238,51 @@
           "feedback": {
             "pages": "14",
             "phrase": "no further comments",
+            "text_en": "R1 gave a favorable overall assessment.",
             "text": "R1 总体认可。",
             "speaker": "R1"
           },
           "publication": {
             "pages": "3",
             "phrase": "HAPMAP3",
+            "text_en": "The text describes variant coverage and filtering in the simulations.",
             "text": "正文列出模拟的变异范围及筛选。"
           },
+          "remaining_en": "Distinguish theory, software defaults and practical costs. An implementation constraint does not imply theoretical impossibility.",
           "remaining": "理论方法、软件默认实现及使用成本应分开，不把实现约束写成理论不可能。"
         },
         {
           "id": "D10.2",
+          "title_en": "Average advantage and trait-specific advantage",
           "title": "平均优势和逐性状优势",
           "topic": "C",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R2",
+          "point_en": "Point 1",
           "point": "第 1 点",
           "comment": {
             "pages": "4",
             "phrase": "overlapping confidence intervals",
+            "text_en": "The reviewer questioned universal superiority given overlapping intervals across traits.",
             "text": "质疑不同性状区间重叠时能否主张全面优势。"
           },
+          "claim_en": "Prediction improves for every trait",
           "claim": "所有性状均有预测优势",
+          "possible_concern_en": "Does the claim conflate an average across traits with individual trait comparisons?",
           "possible_concern": "单一性状的比较与跨性状平均差异是否被混写？",
+          "first_check_en": "Request paired results by population, trait and cohort, intervals for direct differences and the aggregation method.",
           "first_check": "请给分人群、性状、队列的配对结果及直接差异区间，并标明汇总方法。",
           "response": {
             "pages": "11",
             "phrase": "average R2",
+            "text_en": "The authors compared mean R² by cohort and population and explained how relative performance varied by population.",
             "text": "作者按队列、人群报告平均 R² 的比较，并说明不同人群的优劣有别。"
           },
+          "strategies_en": [
+            "Add a comparison",
+            "Narrow conclusions"
+          ],
           "strategies": [
             "补比较",
             "收窄结论"
@@ -1726,36 +2291,50 @@
           "feedback": {
             "pages": "14",
             "phrase": "clearer statement",
+            "text_en": "R2 accepted the clarification of when the advantage held and still questioned the simulation rationale.",
             "text": "R2 认可对优势条件的澄清，但继续质疑模拟依据。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "1",
             "phrase": "out-of-cohort",
+            "text_en": "The abstract reports out-of-cohort results for specific populations.",
             "text": "摘要给出特定人群的队列外结果。"
           },
+          "remaining_en": "An average cannot support a claim about every trait. Interval overlap cannot replace a direct comparison.",
           "remaining": "平均表现差异不能代替逐性状证据，也不能用区间是否重叠替代直接比较。"
         },
         {
           "id": "D10.3",
+          "title_en": "Did the simulations vary the factor in question?",
           "title": "模拟是否改变了被质疑的因素",
           "topic": "C",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R2",
+          "point_en": "Point 2",
           "point": "第 2 点",
           "comment": {
             "pages": "4",
             "phrase": "simulation analyses",
+            "text_en": "The reviewer requested simulations to examine how sample size, heritability and other conditions affect performance.",
             "text": "要求模拟数据以了解样本量、遗传力等条件如何影响表现。"
           },
+          "claim_en": "Sample size explains performance differences across populations",
           "claim": "人群间的表现差异源于样本量",
+          "possible_concern_en": "Can sample size alone explain those differences?",
           "possible_concern": "跨人群性能差异能否由样本量单独解释？",
+          "first_check_en": "Request the sentence explaining performance and the simulation settings for sample size. Mark what else varied.",
           "first_check": "请提供解释性能差异的原句，以及模拟设置中涉及样本量的几行，标明还变动了哪些条件。",
           "response": {
             "pages": "11",
             "phrase": "simulated data",
+            "text_en": "The initial reply reported adding simulations without specifying a within-population size comparison here.",
             "text": "首答报告纳入模拟，此处未指明同一人群内的规模对照。"
           },
+          "strategies_en": [
+            "Add analysis"
+          ],
           "strategies": [
             "补分析"
           ],
@@ -1763,15 +2342,18 @@
           "feedback": {
             "pages": "14",
             "phrase": "same target population",
+            "text_en": "The reviewer flagged the missing sample size contrast within one target population.",
             "text": "复审指出没有同一目标人群的样本量对照。",
             "reply": {
               "pages": "16",
               "phrase": "half the GWAS",
+              "text_en": "The authors reported halving the discovery sample size in the original setting and adding other scenarios.",
               "text": "作者报告在原情境基础上把发现样本量减半并补充其他情形。"
             },
             "last": {
               "pages": "18",
               "phrase": "no further comments",
+              "text_en": "R2 had no further comments.",
               "text": "R2 表示无进一步意见。",
               "type": "general"
             },
@@ -1780,30 +2362,43 @@
           "publication": {
             "pages": "3",
             "phrase": "halved",
+            "text_en": "The text includes the simulation with half the sample size.",
             "text": "正文可见样本量减半的模拟。"
           },
+          "remaining_en": "More scenarios cannot replace direct variation of the factor under scrutiny.",
           "remaining": "增加场景数不能替代直接改变被质疑的那个因素。"
         },
         {
           "id": "D10.4",
+          "title_en": "Population inclusion and independent splits",
           "title": "纳入人群与独立拆分",
           "topic": "D",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R2",
+          "point_en": "Point 3",
           "point": "第 3 点",
           "comment": {
             "pages": "4",
             "phrase": "East Asian individuals",
+            "text_en": "The reviewer asked why the UKB East Asian population was omitted.",
             "text": "询问为什么没有纳入 UKB 东亚人群。"
           },
+          "claim_en": "The method can be validated in another ancestry group",
           "claim": "方法在另一祖源人群可验证",
+          "possible_concern_en": "Are the available data sufficient for independent training and evaluation?",
           "possible_concern": "数据存在是否意味着足以独立训练和评估？",
+          "first_check_en": "Check the target population count. Map sources and possible overlap of discovery, tuning and testing samples.",
           "first_check": "先查目标人群可用人数，画出发现、调参和测试样本来源及可能重叠。",
           "response": {
             "pages": "11",
             "phrase": "2,500",
+            "text_en": "The authors described the difficulty of splitting about 2,500 participants. They combined BBJ and UKB European-ancestry summary statistics and validated in East Asian ancestry samples from UKB and BioMe.",
             "text": "作者指出约 2,500 人难以充分拆分，改用 BBJ 与 UKB 欧洲祖源的汇总统计组合，在 UKB 与 BioMe 的东亚祖源样本验证。"
           },
+          "strategies_en": [
+            "Use alternative validation"
+          ],
           "strategies": [
             "替代验证"
           ],
@@ -1811,14 +2406,17 @@
           "feedback": {
             "pages": "14",
             "phrase": "most of my concerns",
+            "text_en": "The re-review was broadly favorable with a separate concern about simulations.",
             "text": "复审总体肯定，保留另一项模拟疑虑。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "2",
             "phrase": "East Asian ancestry",
+            "text_en": "The text includes East Asian ancestry samples and lists validation sources.",
             "text": "正文纳入东亚祖源样本，列出验证来源。"
           },
+          "remaining_en": "External training with local validation evaluates a different configuration. Specify each cohort’s role.",
           "remaining": "外部训练和本地验证回答的是另一种数据配置，需列清每个队列承担的角色。"
         }
       ]
@@ -1830,7 +2428,9 @@
       "journal": "Nature Medicine",
       "date": "2026-04-29",
       "article_type": "Article",
+      "study_en": "Developing and validating a community referral model",
       "study": "社区转诊预测模型的开发与验证",
+      "history_en": "Reviews of versions 0–1, pp. 1–3. Main replies, pp. 5–20. Editorial requests and replies, pp. 23–26. Page 3 spans the end of the first review and re-review.",
       "history": "版本 0–1 的评议见 1–3，答复主体 5–20、编辑要求及答复 23–26。第 3 页同时包含首轮尾部与复审。",
       "sources": {
         "peer_review": {
@@ -1849,24 +2449,35 @@
       "issues": [
         {
           "id": "D11.1",
+          "title_en": "Fewer validation events than expected",
           "title": "验证事件数低于预期",
           "topic": "C",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "2",
             "phrase": "280 and 100",
+            "text_en": "The reviewer requested an explanation of how departures from expected event counts affect performance estimates.",
             "text": "解释实际事件数与设计预期不同时，性能估计会受什么影响。"
           },
+          "claim_en": "Validation performance is estimated precisely enough",
           "claim": "验证所得性能估计足够精确",
+          "possible_concern_en": "Total sample size can obscure sparse validation events.",
           "possible_concern": "总样本量可能掩盖验证集中事件很少的问题。",
+          "first_check_en": "Compare planned and observed event counts separately for development and validation. Check intervals at key thresholds.",
           "first_check": "将设计和实际的开发、验证事件数分别列出，再核对关键阈值的区间。",
           "response": {
             "pages": "10-11",
             "phrase": "imprecision",
+            "text_en": "The authors explained sample size calculations and validation events and acknowledged imprecision.",
             "text": "作者说明样本量计算和验证事件数，并承认估计不精确。"
           },
+          "strategies_en": [
+            "Explain limits",
+            "Add details"
+          ],
           "strategies": [
             "解释限制",
             "补描述"
@@ -1875,36 +2486,49 @@
           "feedback": {
             "pages": "3",
             "phrase": "small number of events",
+            "text_en": "R2 explicitly accepted the sample size explanation and the added limitation.",
             "text": "R2 明确认可样本量解释和局限补充。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "7",
             "phrase": "few events",
+            "text_en": "The text reports 36 validation events and the resulting imprecision.",
             "text": "正文注明验证集 36 个事件及由此造成的不精确性。"
           },
+          "remaining_en": "Interpret threshold performance using both event counts and intervals. Stating limits cannot supply missing information.",
           "remaining": "阈值性能应同时看事件数和区间。披露限制不能弥补缺失信息。"
         },
         {
           "id": "D11.2",
+          "title_en": "Components of the composite endpoint",
           "title": "复合终点由什么构成",
           "topic": "A",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R2",
           "point": "",
           "comment": {
             "pages": "2",
             "phrase": "organ support breakdown",
+            "text_en": "The reviewer wanted a breakdown of organ support types in the composite outcome.",
             "text": "希望拆开复合结局中不同的器官支持。"
           },
+          "claim_en": "Overall performance represents each type of organ support need",
           "claim": "总体表现可代表各类器官支持需求",
+          "possible_concern_en": "Does one event type drive predictive performance?",
           "possible_concern": "预测表现是否主要由某类事件驱动？",
+          "first_check_en": "Check definitions, counting units, overlap among support types and availability of component-specific model results.",
           "first_check": "查定义、计数对象、不同支持方式能否重叠，以及是否另有分结局的模型结果。",
           "response": {
             "pages": "13",
             "phrase": "survivors",
+            "text_en": "The authors described the distribution among survivors requiring organ support.",
             "text": "作者列出幸存且需器官支持者的构成。"
           },
+          "strategies_en": [
+            "Add details"
+          ],
           "strategies": [
             "补描述"
           ],
@@ -1912,36 +2536,49 @@
           "feedback": {
             "pages": "3",
             "phrase": "no further queries",
+            "text_en": "R2 had no further questions overall.",
             "text": "R2 总体无进一步提问。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "2",
             "phrase": "mechanical ventilation",
+            "text_en": "The text reports numbers by support type and the number of deaths.",
             "text": "正文按支持类别报告人数，并给出死亡人数。"
           },
+          "remaining_en": "Composition cannot establish predictive performance for each outcome. Check whether one person can enter multiple categories.",
           "remaining": "构成说明不能替代分结局的性能评估。核对同一人是否可能计入多个类别。"
         },
         {
           "id": "D11.3",
+          "title_en": "Can sites act on model predictions?",
           "title": "部署场景是否支持行动",
           "topic": "D",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "3",
             "phrase": "oxygen supply",
+            "text_en": "The reviewer asked the authors to consider oxygen supply and capacity to provide care across facilities.",
             "text": "请考虑不同机构的氧气供应及处置能力。"
           },
+          "claim_en": "Facilities at different levels can use the model directly",
           "claim": "模型可在不同层级机构直接应用",
+          "possible_concern_en": "Can local staff take the intended action after identifying risk?",
           "possible_concern": "识别风险后，当地是否有条件采取预想的行动？",
+          "first_check_en": "Request site-specific equipment, supplies, staff training and the actual pathway after risk identification.",
           "first_check": "索取各机构可用设备、供给条件、人员训练及识别风险后的实际路径。",
           "response": {
             "pages": "18-19",
             "phrase": "supplemental oxygen",
+            "text_en": "The authors distinguished settings by equipment storage, supply, treatment capacity and staff training.",
             "text": "作者按设备储存、供应、治疗条件与人员训练区分应用环境。"
           },
+          "strategies_en": [
+            "Explain limits"
+          ],
           "strategies": [
             "解释限制"
           ],
@@ -1949,36 +2586,51 @@
           "feedback": {
             "pages": "3",
             "phrase": "adequately addressed",
+            "text_en": "R3 broadly endorsed the response and separately suggested wording for the abstract.",
             "text": "R3 整体认可，另有摘要措辞建议。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "6",
             "phrase": "supplemental oxygen",
+            "text_en": "The discussion describes uses by facility and staffing conditions.",
             "text": "讨论按机构和人员条件描述应用场景。"
           },
+          "remaining_en": "Predictive performance alone cannot establish feasibility or improved outcomes.",
           "remaining": "预测性能不能单独证明实施可行或能改善结局。"
         },
         {
           "id": "D11.4",
+          "title_en": "A firm display limit and a suggested figure move",
           "title": "硬性展示限制与建议移图",
           "topic": "G",
+          "round_en": "Editorial letter",
           "round": "编辑来信",
+          "speaker_en": "Editor",
           "speaker": "编辑",
+          "point_en": "Display items",
           "point": "展示项目",
           "comment": {
             "pages": "23",
             "phrase": "suggest Figure 4",
+            "text_en": "The editor required removing one main display item, suggested Fig. 4 and required converting two supplementary figures to Extended Data.",
             "text": "要求移出一个主展示项，建议选图 4，并要求把两张补图转为扩展数据。"
           },
+          "claim_en": "The revision meets the display requirements in this letter",
           "claim": "修订稿符合这封编辑信的展示要求",
+          "possible_concern_en": "Counts and destinations are mandatory. The choice of which main item to move allows discretion.",
           "possible_concern": "数量和图件归属是要求，具体移哪一张有选择空间。",
+          "first_check_en": "Compare the letter with the main, supplementary and Extended Data figure lists. Mark counts, items and format constraints separately.",
           "first_check": "对照来信原句与现有主图、补图和扩展图清单，分别标记数量、移图对象和版式限制。",
           "response": {
             "pages": "23",
             "phrase": "converted Figure 4",
+            "text_en": "The authors reported moving Fig. 4 as suggested and converting two supplementary figures.",
             "text": "作者称按建议移出图 4，并转换两张补图。"
           },
+          "strategies_en": [
+            "Revise presentation"
+          ],
           "strategies": [
             "调整呈现"
           ],
@@ -1987,6 +2639,7 @@
           "publication": {
             "pages": "16-18",
             "phrase": "Extended Data Fig. 1",
+            "text_en": "Three Extended Data figures can be located. Without the display list from the matching manuscript version, individual correspondence to Fig. 4 and the two supplements cannot be confirmed.",
             "text": "可定位三幅扩展图。缺少同版本原稿展示清单，无法逐张确认与原图 4 及两幅补图的对应关系。",
             "also": {
               "pages": "18",
@@ -1994,6 +2647,7 @@
             },
             "partial": true
           },
+          "remaining_en": "This instruction applies to the manuscript. Avoid generalizing it into a standing journal policy. Check every cross-reference before submission.",
           "remaining": "这是该稿件的编辑指示。不得写成全刊长期政策，提交前检查所有交叉引用。"
         }
       ]
@@ -2005,7 +2659,9 @@
       "journal": "Nature Medicine",
       "date": "2026-02-19",
       "article_type": "Article",
+      "study_en": "Plasma biomarker clocks and time to symptom onset",
       "study": "血浆标志物时间模型及症状出现时间",
+      "history_en": "Reviews of versions 0–1, pp. 1–4. First reply, pp. 6–19. Second reply, pp. 20–23. R1 still disagreed during re-review. No later assessment of the second reply was found.",
       "history": "版本 0–1 评议见 1–4，首答 6–19，复答 20–23。R1 在复审仍有不同意见，未见此后对复答的评价。",
       "sources": {
         "peer_review": {
@@ -2024,24 +2680,36 @@
       "issues": [
         {
           "id": "D12.1",
+          "title_en": "Clinical terminology and cohort codes",
           "title": "临床术语与队列编码",
           "topic": "A",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R1",
+          "point_en": "Terminology",
           "point": "术语",
           "comment": {
             "pages": "1",
             "phrase": "AD syndrome",
+            "text_en": "The reviewer asked how the clinical syndrome relates to biological classification.",
             "text": "要求界定临床综合征和生物学判断的关系。"
           },
+          "claim_en": "Onset events mean the same thing in both cohorts",
           "claim": "两队列的发病事件含义一致",
+          "possible_concern_en": "Can both cohorts’ records consistently identify the clinical endpoint predicted by the model?",
           "possible_concern": "模型预测的临床终点能否由两个队列的记录一致识别？",
+          "first_check_en": "Inspect diagnostic fields and event rules in both cohorts. Mark types the records cannot distinguish.",
           "first_check": "先查两队列的诊断字段和事件判定规则，标记现有记录无法区分的类型。",
           "response": {
             "pages": "7",
             "phrase": "clinical features",
+            "text_en": "The authors first supplied a clinical definition and references.",
             "text": "作者先补充临床定义和引用。"
           },
+          "strategies_en": [
+            "Clarify",
+            "Add details"
+          ],
           "strategies": [
             "澄清",
             "补描述"
@@ -2050,10 +2718,12 @@
           "feedback": {
             "pages": "3-4",
             "phrase": "nonspecific",
+            "text_en": "R1 still found the terminology ambiguous.",
             "text": "R1 仍认为术语含混。",
             "reply": {
               "pages": "20-21",
               "phrase": "Supplementary Tables 8",
+              "text_en": "The authors explained coding granularity and added diagnostic tables for both cohorts and operational definitions.",
               "text": "作者说明编码粒度，增加两队列的诊断表和操作定义。"
             },
             "speaker": "R1"
@@ -2061,30 +2731,43 @@
           "publication": {
             "pages": "3",
             "phrase": "amnestic",
+            "text_en": "The paper lists several clinical presentations.",
             "text": "发表版列出多种临床表现。"
           },
+          "remaining_en": "Citations cannot replace event ascertainment rules. Acknowledge residual heterogeneity when records require categories to be combined.",
           "remaining": "引用不能替代事件判定流程。既有资料若不支持更细分型，应明说合并后仍有异质性。"
         },
         {
           "id": "D12.2",
+          "title_en": "What happened to people without observed onset?",
           "title": "未观察到发病的人去了哪里",
           "topic": "E",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R1",
+          "point_en": "Survival",
           "point": "生存",
           "comment": {
             "pages": "2",
             "phrase": "survivor bias",
+            "text_en": "The reviewer questioned selection from observing only progressors, including the role of death and unobserved onset.",
             "text": "质疑仅观察到进展者时，死亡和未观察到发病者的选择影响。"
           },
+          "claim_en": "Observed onset times represent all intended participants",
           "claim": "已观察到的发病时间能代表所有目标参与者",
+          "possible_concern_en": "Does the target population match those who can remain under observation?",
           "possible_concern": "模型适用人群与实际能持续随访的人是否相同？",
+          "first_check_en": "Specify the handling of onset before enrollment, death, loss to follow-up and absence of onset. Identify who enters each sensitivity analysis.",
           "first_check": "逐一列出入组前已发病、死亡、失访与未发病者如何处理，以及每项敏感性分析覆盖谁。",
           "response": {
             "pages": "16",
             "phrase": "Supplementary Figure 4",
+            "text_en": "The authors emphasized sensitivity analyses and model specification.",
             "text": "作者强调敏感性分析和模型设定。"
           },
+          "strategies_en": [
+            "Explain limits"
+          ],
           "strategies": [
             "解释限制"
           ],
@@ -2092,10 +2775,12 @@
           "feedback": {
             "pages": "4",
             "phrase": "survival bias",
+            "text_en": "R1 still requested a direct account of loss to follow-up and death.",
             "text": "R1 仍要求正面交代失访和死亡。",
             "reply": {
               "pages": "21-22",
               "phrase": "dropout and death",
+              "text_en": "The authors reported expanding the discussion.",
               "text": "作者称扩充讨论。"
             },
             "speaker": "R1"
@@ -2103,30 +2788,43 @@
           "publication": {
             "pages": "8",
             "phrase": "survival bias",
+            "text_en": "The discussion addresses withdrawal, death and selection related to the rate of cognitive decline.",
             "text": "讨论写到退出、死亡及与认知下降速度有关的选择。"
           },
+          "remaining_en": "Specify what the sensitivity analysis varied. It cannot rule out all attrition bias.",
           "remaining": "明确敏感性分析究竟改变了什么，不能据此宣称所有失访偏倚已消除。"
         },
         {
           "id": "D12.3",
+          "title_en": "Number and spacing of repeated measurements",
           "title": "重复测量的数量与间隔",
           "topic": "C",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R1",
+          "point_en": "Repeated observations",
           "point": "重复观测",
           "comment": {
             "pages": "2",
             "phrase": "three or more",
+            "text_en": "The reviewer requested the count of people with at least three measurements and the observation intervals.",
             "text": "希望报告至少三次测量的人数及观测间隔。"
           },
+          "claim_en": "Individual rates of change can be estimated reliably",
           "claim": "个体变化速度可以可靠估计",
+          "possible_concern_en": "Do minimum eligibility criteria ensure precise individual slopes?",
           "possible_concern": "符合最低入选条件是否足以精确估计个体斜率？",
+          "first_check_en": "Request the distribution of measurements per person, adjacent intervals, total duration and minimum criteria by cohort.",
           "first_check": "请给每人测量次数分布、相邻间隔与总时长，注明各队列最低入选条件。",
           "response": {
             "pages": "13",
             "phrase": "310 of 506",
+            "text_en": "The authors added observation duration and repeat sampling counts by cohort.",
             "text": "作者补充分队列的观察时长和重复采样人数。"
           },
+          "strategies_en": [
+            "Add details"
+          ],
           "strategies": [
             "补描述"
           ],
@@ -2135,30 +2833,43 @@
           "publication": {
             "pages": "2",
             "phrase": "310 of 506",
+            "text_en": "Counts and proportions for one cohort appear in the paper.",
             "text": "发表版列明其中一个队列的计数及比例。"
           },
+          "remaining_en": "Total follow-up span cannot fully describe adjacent sampling intervals or establish the precision of each slope.",
           "remaining": "总随访跨度不能完全描述相邻采样间隔，也不能单独验证每人的斜率精度。"
         },
         {
           "id": "D12.4",
+          "title_en": "Current code and the version actually run",
           "title": "最新代码与实际运行版本",
           "topic": "G",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
+          "point_en": "Point 6",
           "point": "第 6 点",
           "comment": {
             "pages": "3",
             "phrase": "documentation",
+            "text_en": "The reviewer flagged limited documentation, a missing model implementation and questions about the language version.",
             "text": "指出代码说明有限、缺少模型实现以及语言版本疑问。"
           },
+          "claim_en": "The linked implementation can recreate the study model",
           "claim": "所链接实现可以重建研究模型",
+          "possible_concern_en": "Can readers find the implementation that generated the results?",
           "possible_concern": "读者能否找到实际生成结果的那套实现？",
+          "first_check_en": "Distinguish the language, version and entry point used for the study from alternatives released later.",
           "first_check": "区分发表时运行的语言、版本、入口及后来公开的替代实现。",
           "response": {
             "pages": "19",
             "phrase": "not used in this study",
+            "text_en": "The authors added comments and code paths and distinguished the MATLAB implementation they ran from a later R version they did not use.",
             "text": "作者补注释及代码路径，区分使用的 MATLAB 实现与后来发布而未使用的 R 版本。"
           },
+          "strategies_en": [
+            "Add reproducibility materials"
+          ],
           "strategies": [
             "补复现材料"
           ],
@@ -2166,14 +2877,17 @@
           "feedback": {
             "pages": "4",
             "phrase": "code has been improved",
+            "text_en": "R3 explicitly acknowledged improvements to the code.",
             "text": "R3 明确认为代码有所改善。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "13",
             "phrase": "Code availability",
+            "text_en": "The paper provides an entry point to the study code.",
             "text": "发表版有研究代码入口。"
           },
+          "remaining_en": "The latest public implementation may differ from the one used. List versions and dependencies separately.",
           "remaining": "公开可用的最新实现未必是当时运行的实现。版本和依赖仍需单列。"
         }
       ]
@@ -2185,7 +2899,9 @@
       "journal": "Nature Genetics",
       "date": "2022-05-09",
       "article_type": "Articles",
+      "study_en": "Comparing within-sibship and population genetic associations",
       "study": "同胞内与群体遗传关联估计的比较",
+      "history_en": "First review, pp. 1–7, replies, pp. 7–35. Re-review, pp. 36–38, replies, pp. 39–46. Further review and final letter, pp. 46–50. The editor specifically requested more restrained claims on p. 36.",
       "history": "首轮意见 1–7、回复 7–35。复审 36–38、回复 39–46。再审及终信 46–50。复审编辑信第 36 页特别要求降低夸大表述。",
       "sources": {
         "peer_review": {
@@ -2204,24 +2920,34 @@
       "issues": [
         {
           "id": "D13.1",
+          "title_en": "Unbiased relative to which target?",
           "title": "无偏相对于什么目标",
           "topic": "F",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "4",
             "phrase": "guarded language",
+            "text_en": "The reviewer requested model assumptions and caution with terms such as direct effect and unbiased.",
             "text": "要求交代模型前提，谨慎使用直接效应和无偏之类的表述。"
           },
+          "claim_en": "Within-sibship associations yield unbiased estimates of direct genetic effects",
           "claim": "同胞内关联能够无偏估计直接遗传效应",
+          "possible_concern_en": "Under what conditions can a within-sibship association represent the target effect?",
           "possible_concern": "同胞内关联在什么条件下才可解释为目标效应？",
+          "first_check_en": "Define the target quantity, estimator and assumptions connecting them. Identify remaining within-family influences.",
           "first_check": "请先定义目标量、统计估计量和连接二者的假设，找出可能仍存在的家庭内影响。",
           "response": {
             "pages": "12",
             "phrase": "equating",
+            "text_en": "The authors linked bias to the target quantity and listed revisions.",
             "text": "作者将偏倚与估计目标联系起来，列出对原文的调整。"
           },
+          "strategies_en": [
+            "Narrow conclusions"
+          ],
           "strategies": [
             "收窄结论"
           ],
@@ -2229,36 +2955,51 @@
           "feedback": {
             "pages": "38",
             "phrase": "minor imprecisions",
+            "text_en": "R1 recognized some improvements but still found the overall wording imprecise, without assessing each sentence.",
             "text": "R1 认可部分改进，但仍认为整体表述欠精确，未逐句判定。",
             "speaker": "R1"
           },
           "publication": {
             "pages": "7",
             "phrase": "Sibling effects",
+            "text_en": "The discussion acknowledges that sibling effects could change the estimates.",
             "text": "讨论保留同胞间影响可能改变估计的限制。"
           },
+          "remaining_en": "Specify the target and direction of bias. Defining a statistic cannot establish that identifying assumptions hold.",
           "remaining": "说明偏倚相对哪个目标及方向，避免把统计量的定义当成识别假设已满足的证据。"
         },
         {
           "id": "D13.2",
+          "title_en": "What problem would the requested software solve?",
           "title": "指定软件想解决什么问题",
           "topic": "B",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R2",
+          "point_en": "Model",
           "point": "模型",
           "comment": {
             "pages": "6",
             "phrase": "SAIGE",
+            "text_en": "The reviewer asked about models and software and suggested comparing a method that better handles relatedness.",
             "text": "要求说明模型和软件，并询问能否与更好处理亲缘关系的方法比较。"
           },
+          "claim_en": "The model adequately handles correlation among participants",
           "claim": "模型已妥善处理样本间相关性",
+          "possible_concern_en": "Could correlations between relatives change the difference between designs?",
           "possible_concern": "亲属间相关性是否会改变两种设计之间的差异？",
+          "first_check_en": "Separate within-sibship and between-family correlations. Check implementation, standard errors and estimates before and after excluding relatives.",
           "first_check": "区分同胞内和家庭间相关，查实际实现、标准误和排除亲属前后的比较。",
           "response": {
             "pages": "24-28",
             "phrase": "linear regression in R",
+            "text_en": "The authors described covariates, clustering within sibships and software choices. They checked cross-family relatedness in the UK sample and showed estimates with and without exclusions.",
             "text": "作者解释协变量、同胞内聚类及软件选择，在英国样本排查跨家庭亲缘关系并展示排除前后估计。"
           },
+          "strategies_en": [
+            "Clarify",
+            "Use alternative validation"
+          ],
           "strategies": [
             "澄清",
             "替代验证"
@@ -2267,36 +3008,50 @@
           "feedback": {
             "pages": "38",
             "phrase": "largely been addressed",
+            "text_en": "R2 gave a favorable overall assessment and separately disputed the scope of generalization.",
             "text": "R2 总体肯定，另对外推范围提出异议。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "1",
             "phrase": "clustered by sibship",
+            "text_en": "The text gives the treatment of standard errors and software versions.",
             "text": "正文可查标准误处理和软件版本。"
           },
+          "remaining_en": "Clustered standard errors and cross-family relatedness are separate issues. An exclusion analysis cannot be reported as a comparison using the requested software.",
           "remaining": "聚类标准误与处理跨家庭亲缘关系是两个问题。排除分析不能写成完成了指定软件的直接对比。"
         },
         {
           "id": "D13.3",
+          "title_en": "Which quantity changed under a different model?",
           "title": "替代模型改变了哪个量",
           "topic": "C",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R2",
+          "point_en": "Heritability",
           "point": "遗传力",
           "comment": {
             "pages": "6",
             "phrase": "SumHer",
+            "text_en": "The reviewer suggested another heritability estimator to assess dependence on model assumptions.",
             "text": "建议用另一种遗传力估计方法检查对模型假设的依赖。"
           },
+          "claim_en": "Relative attenuation within sibships is robust to estimation assumptions",
           "claim": "同胞内相对衰减对估计假设稳健",
+          "possible_concern_en": "Did heritability itself change or did relative attenuation between within-sibship and population estimates change?",
           "possible_concern": "变动的是遗传力数值本身，还是同胞内与群体估计的相对衰减？",
+          "first_check_en": "Check original estimates, relative attenuation and uncertainty separately for both models.",
           "first_check": "把两种模型的原始估计、相对衰减和不确定性分开核对。",
           "response": {
             "pages": "29-30",
             "phrase": "SumHer SNP",
+            "text_en": "The authors added the analysis, reported small numerical differences and focused on relative attenuation.",
             "text": "作者加做分析，报告数值略有差异，重点比较相对衰减。"
           },
+          "strategies_en": [
+            "Add analysis"
+          ],
           "strategies": [
             "补分析"
           ],
@@ -2304,36 +3059,50 @@
           "feedback": {
             "pages": "38",
             "phrase": "largely been addressed",
+            "text_en": "R2 said generally that most earlier concerns were addressed.",
             "text": "R2 仅概括此前问题大多已处理。",
             "speaker": "R2"
           },
           "publication": {
             "pages": "3",
             "phrase": "LDAK-Thin",
+            "text_en": "The text describes the alternative model and compares attenuation.",
             "text": "正文交代替代模型及衰减比较。"
           },
+          "remaining_en": "Identify what changed and what remained consistent. Avoid blanket claims of agreement.",
           "remaining": "分别列出不同的量与保持一致的量，避免笼统说所有结果一致。"
         },
         {
           "id": "D13.4",
+          "title_en": "Do selected phenotypes support broad recommendations?",
           "title": "有限表型能支持普遍建议吗",
           "topic": "F",
+          "round_en": "Round 1",
           "round": "第 1 轮",
           "speaker": "R2",
+          "point_en": "Scope",
           "point": "适用范围",
           "comment": {
             "pages": "6-7",
             "phrase": "most phenotypes",
+            "text_en": "The reviewer questioned the need for within-sibship designs for most phenotypes.",
             "text": "质疑多数表型是否都需要同胞内设计。"
           },
+          "claim_en": "A within-sibship design merits consideration for most phenotypes",
           "claim": "大多数表型都应考虑同胞内设计",
+          "possible_concern_en": "Do the selected phenotypes represent the full range of applications?",
           "possible_concern": "被研究的表型是否代表领域内所有应用场景？",
+          "first_check_en": "List the phenotypes, examples with clear and limited effects and the scope qualifiers in the abstract and discussion.",
           "first_check": "请列研究表型构成、影响明显和不明显的例子，并找出摘要和讨论中的范围词。",
           "response": {
             "pages": "33-34",
             "phrase": "biomedical phenotypes",
+            "text_en": "The authors identified potentially affected phenotypes, acknowledged limited evidence for all phenotypes and suggested within-sibship sensitivity analyses.",
             "text": "作者说明哪些表型可能受到影响，解释现有证据不足以对所有表型下结论，建议将同胞内分析用作敏感性分析。"
           },
+          "strategies_en": [
+            "Narrow conclusions"
+          ],
           "strategies": [
             "收窄结论"
           ],
@@ -2341,15 +3110,18 @@
           "feedback": {
             "pages": "38",
             "phrase": "more nuance",
+            "text_en": "R2 again raised phenotype selection and overgeneralization, quoting specific sentences.",
             "text": "R2 再次指出表型选择和外推过宽，举出具体句子。",
             "reply": {
               "pages": "43-46",
               "phrase": "likely to be affected",
+              "text_en": "The authors narrowed the abstract and discussion, restricting the recommendation to particular phenotypes.",
               "text": "作者收窄摘要和讨论，将同胞内敏感性分析的建议限定到特定表型。"
             },
             "last": {
               "pages": "47",
               "phrase": "toned down",
+              "text_en": "R2 explicitly acknowledged the narrower conclusions.",
               "text": "R2 明确认可结论范围已收窄。",
               "type": "specific"
             },
@@ -2358,8 +3130,10 @@
           "publication": {
             "pages": "6",
             "phrase": "sensitivity analysis",
+            "text_en": "The text limits the recommendation to phenotypes potentially influenced by population structure or indirect genetic effects.",
             "text": "正文将建议限定于可能受人口结构或间接遗传效应影响的表型。"
           },
+          "remaining_en": "Avoid universal recommendations from a few affected settings. Other settings could also be affected.",
           "remaining": "不要从少数受影响的情境推广到所有应用，也不据此断言其他情境完全不受影响。"
         }
       ]
@@ -2371,7 +3145,9 @@
       "journal": "Nature Aging",
       "date": "2026-06-29",
       "article_type": "Article",
+      "study_en": "Cohort comparisons of proteomic age clocks and a composite measure",
       "study": "多种蛋白质年龄时钟及组合指标的队列比较",
+      "history_en": "Page 1 mentions earlier unpublished reviews. Only versions 0–2 in this file are used. Reviews, pp. 1–3. First replies, pp. 5–13. Second replies, pp. 14–22. Page 3 contains version 1 questions and brief version 2 feedback.",
       "history": "第 1 页注明此前另有未公开评议。仅按本文件版本 0–2 编排，评议在 1–3、首答 5–13、复答 14–22。第 3 页含版本 1 的问题和版本 2 的简短反馈。",
       "sources": {
         "peer_review": {
@@ -2390,24 +3166,34 @@
       "issues": [
         {
           "id": "D14.1",
+          "title_en": "Does a smaller P value mean greater precision?",
           "title": "较小的 P 值能否说明估计更精确",
           "topic": "C",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "3",
             "phrase": "Precision and strength of association",
+            "text_en": "The reviewer challenged claims of stronger, more precise associations for the composite and requested checks of the abstract and discussion.",
             "text": "质疑组合指标的关联更强、更精确，要求检查摘要和讨论。"
           },
+          "claim_en": "The composite gives stronger and more precise associations",
           "claim": "组合指标关联更强且更精确",
+          "possible_concern_en": "Is there separate evidence for the ordering of estimates, their precision and differences between models?",
           "possible_concern": "点估计的排序、估计精度和模型间差异是否分别有证据？",
+          "first_check_en": "Align point estimates and intervals. Look for direct contrasts on the same sample and ranking words in the abstract.",
           "first_check": "并列点估计和区间，查有无同样本上的直接差值比较，寻找摘要里的排序词。",
           "response": {
             "pages": "15-16",
             "phrase": "smaller p-values",
+            "text_en": "The authors acknowledged misinterpreting smaller P values as greater precision and listed revised passages.",
             "text": "作者承认误将较小的 P 值解释为更精确，列出修订段落。"
           },
+          "strategies_en": [
+            "Narrow conclusions"
+          ],
           "strategies": [
             "收窄结论"
           ],
@@ -2415,36 +3201,50 @@
           "feedback": {
             "pages": "3",
             "phrase": "no further comments",
+            "text_en": "R3 had nothing further overall in version 2.",
             "text": "R3 在版本 2 总体无补充。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "1",
             "phrase": "global age gap",
+            "text_en": "The abstract lists associations without calling them the strongest among the clocks.",
             "text": "摘要列出关联，未将其表述为各时钟中最强。"
           },
+          "remaining_en": "Inspect interval widths and direct contrasts. Tracked changes in a reply cannot establish which words survived publication.",
           "remaining": "要看区间宽度及直接比较。不要从带有修订痕迹的回复文本推断发表版保留了哪些词。"
         },
         {
           "id": "D14.2",
+          "title_en": "Order of operations for the composite score",
           "title": "组合分数的计算次序",
           "topic": "A",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "2",
             "phrase": "unstandardized",
+            "text_en": "The reviewer asked whether standardization preceded combination and what the consequences were.",
             "text": "要求说明组合之前是否标准化及影响。"
           },
+          "claim_en": "The composite clock provides a common summary of its components",
           "claim": "组合时钟可以作为各成分的统一概括",
+          "possible_concern_en": "Could variance differences give some clocks more influence on the arithmetic mean?",
           "possible_concern": "不同成分的方差会不会让算术平均数偏重部分时钟？",
+          "first_check_en": "Request the stepwise formula, units, dispersion of each component and final score entered into the model.",
           "first_check": "请给逐步公式、单位、每个成分的离散程度和最终用于模型的分数。",
           "response": {
             "pages": "13",
             "phrase": "unstandardized",
+            "text_en": "The authors averaged unstandardized age gaps, then standardized the individual and combined scores.",
             "text": "作者说明先平均未标准化年龄差，再对各项及组合分数标准化。"
           },
+          "strategies_en": [
+            "Add details",
+            "Revise figures"
+          ],
           "strategies": [
             "补描述",
             "改图"
@@ -2453,15 +3253,18 @@
           "feedback": {
             "pages": "3",
             "phrase": "larger variance",
+            "text_en": "R3 requested correlations between components and the composite and the calculation of predicted age.",
             "text": "R3 继续索要成分与组合的相关性以及预测年龄的算法。",
             "reply": {
               "pages": "17-18",
               "phrase": "updated Figure 2C",
+              "text_en": "The authors added figures and methods.",
               "text": "作者补图及方法。"
             },
             "last": {
               "pages": "3",
               "phrase": "no further comments",
+              "text_en": "R3 had no further comments in version 2.",
               "text": "R3 在版本 2 无进一步意见。",
               "type": "general"
             },
@@ -2470,30 +3273,43 @@
           "publication": {
             "pages": "12",
             "phrase": "unstandardized",
+            "text_en": "The Methods give the order of averaging and standardizing age gaps.",
             "text": "方法写明年龄差的平均及标准化顺序。"
           },
+          "remaining_en": "Explain the consequences as well as the order. Correlations describe structure without establishing equal contributions.",
           "remaining": "给出顺序后还要解释后果。相关性可描述结构，不能单独证明各项贡献相同。"
         },
         {
           "id": "D14.3",
+          "title_en": "Which claim does a likelihood ratio test support?",
           "title": "似然比检验能支持哪句话",
           "topic": "C",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "3",
             "phrase": "model fit",
+            "text_en": "The reviewer requested C-index intervals, the reference model and a distinction between improved fit and improved discrimination.",
             "text": "要求确认 C 指数区间、检验对照模型，并区分拟合改善和区分能力改善。"
           },
+          "claim_en": "Adding the measure significantly improves discrimination",
           "claim": "增加指标后模型区分能力显著改善",
+          "possible_concern_en": "Which claim in the text is actually tested?",
           "possible_concern": "显著性检验究竟对应文中的哪一句判断？",
+          "first_check_en": "Check both models, the test target, interval source, numbers in figures and text and whether the C-index difference was estimated.",
           "first_check": "核对两个比较模型、检验对象、区间来源及图文数值，确认是否估计了 C 指数差值。",
           "response": {
             "pages": "19-20",
             "phrase": "nested models",
+            "text_en": "The authors identified the reference for the nested models, reported recomputing intervals with 500 bootstrap samples and updated figures and wording.",
             "text": "作者说明嵌套模型的参照，报告用 500 次自助抽样重算区间，更新图件及措辞。"
           },
+          "strategies_en": [
+            "Add analysis",
+            "Narrow conclusions"
+          ],
           "strategies": [
             "补分析",
             "收窄结论"
@@ -2502,36 +3318,50 @@
           "feedback": {
             "pages": "3",
             "phrase": "no further comments",
+            "text_en": "R3 had nothing further overall in version 2.",
             "text": "R3 在版本 2 总体无补充。",
             "speaker": "R3"
           },
           "publication": {
             "pages": "7",
             "phrase": "model fit",
+            "text_en": "The text links the likelihood ratio test to improved fit over the risk-factor-only model.",
             "text": "正文将似然比检验与相对仅用风险因素模型的拟合改善对应。"
           },
+          "remaining_en": "Separate intervals for each model cannot substitute for a direct test of the C-index difference.",
           "remaining": "各模型分别有区间，仍不等于有 C 指数之差的直接检验。"
         },
         {
           "id": "D14.4",
+          "title_en": "How the background set changes enrichment",
           "title": "背景集合改变富集解释",
           "topic": "B",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "2",
             "phrase": "background gene set",
+            "text_en": "The reviewer requested the background set for enrichment analysis.",
             "text": "要求说明富集分析的背景集合。"
           },
+          "claim_en": "Enrichment reflects signals beyond platform coverage",
           "claim": "富集模式可以反映平台覆盖之外的信号",
+          "possible_concern_en": "Could the platform measure every candidate?",
           "possible_concern": "各候选项是否都有机会在平台上被测到？",
+          "first_check_en": "Request the background set in the Methods and a list of items actually measurable and eligible for analysis.",
           "first_check": "请先给出分析方法中的背景集合，以及实际能测到并进入分析的项目清单。",
           "response": {
             "pages": "12",
             "phrase": "whole gene sets",
+            "text_en": "The authors reported using the complete gene set from each database.",
             "text": "作者说明使用各数据库的完整基因集合。"
           },
+          "strategies_en": [
+            "Add analysis",
+            "Maintain disagreement"
+          ],
           "strategies": [
             "补分析",
             "保留异议"
@@ -2540,15 +3370,18 @@
           "feedback": {
             "pages": "3",
             "phrase": "platform composition",
+            "text_en": "Based on the reply, R3 requested a background restricted to what the platform could measure.",
             "text": "R3 根据回复要求换成平台可测背景。",
             "reply": {
               "pages": "21-22",
               "phrase": "weaker enrichment",
+              "text_en": "The authors showed weaker enrichment with the platform background, retained the original analysis and added a limitation.",
               "text": "作者报告改用平台背景后富集减弱，展示复算结果，保留原分析并补写限制。"
             },
             "last": {
               "pages": "3",
               "phrase": "no further comments",
+              "text_en": "R3 had no further comments in version 2.",
               "text": "R3 在版本 2 无进一步意见。",
               "type": "general"
             },
@@ -2557,12 +3390,14 @@
           "publication": {
             "pages": "9",
             "phrase": "partially driven",
+            "text_en": "The discussion acknowledges effects of platform coverage. Page 13 gives the main background.",
             "text": "讨论承认平台覆盖会影响富集，第 13 页可查主分析背景。",
             "also": {
               "pages": "13",
               "phrase": "whole gene sets"
             }
           },
+          "remaining_en": "Disclose any weakening in the alternative analysis. Explain which question each background addresses and justify the primary choice.",
           "remaining": "替代分析削弱结果时要如实写出。不同背景回答的问题不同，需为主分析选择给出理由。"
         }
       ]
@@ -2574,7 +3409,9 @@
       "journal": "Nature Medicine",
       "date": "2026-08-26",
       "article_type": "Brief Communication",
+      "study_en": "Matched observational cohorts from different vaccination periods",
       "study": "不同接种时期的匹配观察性队列比较",
+      "history_en": "Version 0 reviews, pp. 1–4, version 1 reviews, pp. 5–6. Corresponding replies, pp. 8–35 and 36–43. The file notes redactions of third-party material. No further assessment was found.",
       "history": "版本 0 评议在 1–4，版本 1 在 5–6。回复分别在 8–35、36–43。文件提示第三方材料有删节，未见下一轮评价。",
       "sources": {
         "peer_review": {
@@ -2593,24 +3430,35 @@
       "issues": [
         {
           "id": "D15.1",
+          "title_en": "Keeping a design term while limiting causal language",
           "title": "保留设计术语时如何限制因果措辞",
           "topic": "F",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "1-2",
             "phrase": "natural experiment",
+            "text_en": "The reviewer questioned the natural experiment label and causal wording and requested a direct account of residual confounding.",
             "text": "质疑自然实验定性和因果措辞，要求正面说明残余混杂。"
           },
+          "claim_en": "Associations across periods can be interpreted as vaccination effects",
           "claim": "不同时期的关联可以解释为接种带来的效果",
+          "possible_concern_en": "Does a change in vaccination period support an assumption of nearly random assignment?",
           "possible_concern": "接种时期的变化能否支持分配近似随机的假设？",
+          "first_check_en": "Request the assignment mechanism, unmeasured factors and sentences implying causation from title to discussion. Mark the evidence for each.",
           "first_check": "索取分配机制、未测因素及标题到讨论中暗示因果的原句，标记每一处依据。",
           "response": {
             "pages": "9-10",
             "phrase": "probabilistic assignment",
+            "text_en": "The authors justified the term under their definition and argued that the design reduces some biases.",
             "text": "作者按采用的定义说明为何使用该术语，论证设计可减轻部分偏倚。"
           },
+          "strategies_en": [
+            "Maintain disagreement",
+            "Narrow conclusions"
+          ],
           "strategies": [
             "保留异议",
             "收窄结论"
@@ -2619,10 +3467,12 @@
           "feedback": {
             "pages": "5-6",
             "phrase": "Causal language",
+            "text_en": "R1 still suggested removing the term and identified causal implications passage by passage.",
             "text": "R1 仍建议删词，并逐段指出因果暗示。",
             "reply": {
               "pages": "39-42",
               "phrase": "prefer to retain",
+              "text_en": "The authors explained why they wished to keep the term and further distinguished design from causal inference.",
               "text": "作者解释希望保留术语，进一步区分设计与因果推断。"
             },
             "speaker": "R1"
@@ -2630,34 +3480,46 @@
           "publication": {
             "pages": "4",
             "phrase": "does not imply",
+            "text_en": "The discussion spells out identifying assumptions and limits on causal interpretation. The abstract on p. 1 still uses the term.",
             "text": "讨论明确保留识别假设和非因果限制，摘要第 1 页仍使用该术语。",
             "also": {
               "pages": "1",
               "phrase": "natural experiment"
             }
           },
+          "remaining_en": "Disagreement about terminology can stand. Address assignment, unmeasured factors and each instance of causal wording directly.",
           "remaining": "可对术语持不同意见。仍要正面回答分配机制、未测因素和文中每处因果措辞。"
         },
         {
           "id": "D15.2",
+          "title_en": "A larger effect may indicate bias",
           "title": "更大的效应也可能提示偏倚",
           "topic": "E",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "5",
             "phrase": "signs of selection bias",
+            "text_en": "The reviewer asked why the effect was larger against a different vaccine given in the same period.",
             "text": "要求讨论为何同时期不同疫苗对照下的效应更大。"
           },
+          "claim_en": "The additional control supports the interpretation of the main comparison",
           "claim": "额外对照支持主要比较的解释",
+          "possible_concern_en": "Could the added analysis reveal selection bias? Were the matched samples the same?",
           "possible_concern": "新增分析会不会反而显示选择偏倚？匹配后的样本是否相同？",
+          "first_check_en": "Compare reasons for vaccination, matching, retained participants, baseline risks and possible selection pathways across groups.",
           "first_check": "并排列出各组为何接种、如何匹配、保留了哪些人、基线风险及可能的选择路径。",
           "response": {
             "pages": "37",
             "phrase": "greater effect sizes",
+            "text_en": "The authors acknowledged greater susceptibility to bias and differences in the matched populations.",
             "text": "作者承认这类比较更易受偏倚影响，指出匹配人群不同。"
           },
+          "strategies_en": [
+            "Explain limits"
+          ],
           "strategies": [
             "解释限制"
           ],
@@ -2666,30 +3528,43 @@
           "publication": {
             "pages": "4",
             "phrase": "greater effect sizes",
+            "text_en": "The discussion notes greater susceptibility to bias in the added comparison.",
             "text": "讨论注明额外比较更容易受偏倚影响。"
           },
+          "remaining_en": "Show changes in controls and population together. A larger association alone cannot strengthen causal attribution.",
           "remaining": "并列展示对照来源及人群变化，不能把更大的关联自动当成更强的因果支持。"
         },
         {
           "id": "D15.3",
+          "title_en": "Accepting the sensitivity analysis while disputing a threshold",
           "title": "接受敏感性分析，保留阈值异议",
           "topic": "E",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "5",
             "phrase": "E-value",
+            "text_en": "The reviewer suggested reporting E-values and questioned unmeasured confounding.",
             "text": "建议报告 E 值并质疑未测混杂的影响。"
           },
+          "claim_en": "The association is robust to unmeasured confounding",
           "claim": "观测关联对未测混杂稳健",
+          "possible_concern_en": "Which effect measure entered the calculation and do the assumptions apply?",
           "possible_concern": "用何种效应量计算，假设是否适用于本文指标？",
+          "first_check_en": "Confirm the effect measure, conversion assumptions, estimate and interval. Ask about threshold justification and plausible confounder strength.",
           "first_check": "先确认效应指标、换算假设、估计值及区间，询问阈值依据和合理混杂强度。",
           "response": {
             "pages": "38-39",
             "phrase": "1.42",
+            "text_en": "The authors reported an E-value of 1.42, described the approximation for the relative risk formula and disputed universal strength thresholds.",
             "text": "作者报告 E 值 1.42，说明所用相对风险公式的近似条件，对通用强弱阈值持异议。"
           },
+          "strategies_en": [
+            "Add analysis",
+            "Maintain disagreement"
+          ],
           "strategies": [
             "补分析",
             "保留异议"
@@ -2699,34 +3574,46 @@
           "publication": {
             "pages": "8",
             "phrase": "E value",
+            "text_en": "The Methods give the basis for the approximation. Page 3 reports 1.42.",
             "text": "方法列出近似依据，第 3 页报告 1.42。",
             "also": {
               "pages": "3",
               "phrase": "E value was 1.42"
             }
           },
+          "remaining_en": "The calculation relies on an approximation. A single value cannot rule out confounding. Avoid transferring a threshold from this example.",
           "remaining": "计算依赖近似。不能把单个数当成没有混杂的证明，亦不能照搬该例的阈值。"
         },
         {
           "id": "D15.4",
+          "title_en": "Death as a competing event or a composite component",
           "title": "死亡作为竞争事件还是复合终点",
           "topic": "A",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R1",
           "point": "",
           "comment": {
             "pages": "2",
             "phrase": "competing risks",
+            "text_en": "The reviewer requested accounting for competing death in the primary analysis and noted that including death in the endpoint changes the question.",
             "text": "要求主要分析考虑死亡这一竞争事件，指出把死亡并入复合终点会改变问题。"
           },
+          "claim_en": "The primary analysis estimates cumulative incidence of the target event",
           "claim": "主要分析估计的是目标事件的累积发生概率",
+          "possible_concern_en": "Is the target the probability of a cardiovascular event before death or the probability of either event?",
           "possible_concern": "目标是死亡前观察到心血管事件的概率，还是任意事件发生的概率？",
+          "first_check_en": "Find the treatment of death, record coverage and target quantity in each primary and supplementary analysis.",
           "first_check": "找出死亡在主要分析和补充分析中的处理规则、记录覆盖和各自估计目标。",
           "response": {
             "pages": "18-19",
             "phrase": "Aalen",
+            "text_en": "The authors reported additional analyses of cumulative incidence, subdistribution and restricted mean time lost in the same cohorts.",
             "text": "作者报告在相同队列补做累积发生率、亚分布及限制平均时间损失相关分析。"
           },
+          "strategies_en": [
+            "Add analysis"
+          ],
           "strategies": [
             "补分析"
           ],
@@ -2735,12 +3622,14 @@
           "publication": {
             "pages": "8",
             "phrase": "Aalen",
+            "text_en": "The Methods describe the competing risk approach. Page 3 presents it as a supplementary check.",
             "text": "方法可查竞争风险的具体处理，第 3 页列为补充检验情境。",
             "also": {
               "pages": "3",
               "phrase": "competing risk"
             }
           },
+          "remaining_en": "Clarify whether an analysis supplements or replaces the primary one. Explain possible limits from incomplete death records.",
           "remaining": "明确主次分析的关系。补充检验和替换主要分析应分别标记，解释死亡记录不全可能带来的限制。"
         }
       ]
@@ -2752,7 +3641,9 @@
       "journal": "Nature",
       "date": "2024-12-18",
       "article_type": "Article",
+      "study_en": "Spatial transcriptomic age prediction and cross-dataset validation",
       "study": "空间转录组年龄预测与跨数据集验证",
+      "history_en": "Reviews of versions 0–3, pp. 1–7. R5 appears in version 1. Replies follow. Relevant first replies to R3, pp. 86–90, and R5, pp. 114–129. Further replies, pp. 130–147. The file ends on p. 148. Page 7 ends with a partial heading. Page 148 contains the authors’ transcription and reply.",
       "history": "评议按版本 0–3 集中在 1–7，R5 在版本 1 出现。随后为回复，R3 首答相关页 86–90、R5 首答 114–129、再答 130–147、末页 148。第 7 页末只有部分标题，第 148 页为作者转录及答复。",
       "sources": {
         "peer_review": {
@@ -2771,24 +3662,35 @@
       "issues": [
         {
           "id": "D16.1",
+          "title_en": "Age groups and individual predictions",
           "title": "年龄分组与个体预测",
           "topic": "D",
+          "round_en": "Version 0",
           "round": "版本 0",
           "speaker": "R3",
           "point": "",
           "comment": {
             "pages": "4",
             "phrase": "systematic shift",
+            "text_en": "The reviewer flagged systematic prediction shifts and asked about limitations on external use.",
             "text": "指出预测值存在系统偏移，询问外部使用的限制。"
           },
+          "claim_en": "Individual ages can be predicted accurately across datasets",
           "claim": "跨数据集可以准确推断个体年龄",
+          "possible_concern_en": "Does distinguishing age groups elsewhere establish accuracy for individuals?",
           "possible_concern": "在其他数据中区分年龄段和准确预测个体年龄是否混在一起？",
+          "first_check_en": "By cell type, list distinct true ages in external data, sample counts per group, individual predictions and errors.",
           "first_check": "列出外部数据中真实年龄的取值数、每组样本、个体预测值和误差，按细胞类型核对。",
           "response": {
             "pages": "86-88",
             "phrase": "lower gene panel overlap",
+            "text_en": "The authors discussed cell type similarity and overlap in measurement panels across datasets.",
             "text": "作者讨论细胞类型相近和测量面板重叠程度对跨数据应用的影响。"
           },
+          "strategies_en": [
+            "Explain limits",
+            "Revise figures"
+          ],
           "strategies": [
             "解释限制",
             "改图"
@@ -2797,10 +3699,12 @@
           "feedback": {
             "pages": "6",
             "phrase": "predicted age of individuals",
+            "text_en": "R3 requested true versus predicted ages and queried poor performance for some cells.",
             "text": "R3 要求看真实年龄与预测值，追问部分细胞的低表现。",
             "reply": {
               "pages": "134-135",
               "phrase": "three age values",
+              "text_en": "The authors added plots and acknowledged only three age values and poorer performance for some cells.",
               "text": "作者补图，承认只有三个年龄取值且部分细胞表现较差。"
             },
             "speaker": "R3"
@@ -2808,30 +3712,44 @@
           "publication": {
             "pages": "5",
             "phrase": "separate young and old",
+            "text_en": "The text describes separation of young and old groups for most cell types.",
             "text": "正文给出多数细胞类型区分年轻和年老组的表述。"
           },
+          "remaining_en": "A positive correlation can accompany large absolute errors. Report group separation, error and systematic shifts separately.",
           "remaining": "相关为正不足以证明绝对误差小。要分开汇报分组区分、误差和系统偏移。"
         },
         {
           "id": "D16.2",
+          "title_en": "Check the worksheet when intervals and colors disagree",
           "title": "区间与颜色不一致时先查工作表",
           "topic": "C",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R5",
+          "point_en": "Point 1",
           "point": "第 1 点",
           "comment": {
             "pages": "4",
             "phrase": "credible intervals",
+            "text_en": "The reviewer suggested reporting intervals for correlations and interpreting their magnitude.",
             "text": "建议相关性报告区间并解释大小。"
           },
+          "claim_en": "Figures and tables agree on the same data",
           "claim": "图表对同一批数据给出了相符的结果",
+          "possible_concern_en": "Can readers interpret changes for each group in light of uncertainty?",
           "possible_concern": "读者能否结合不确定性读懂每组变化？",
+          "first_check_en": "Compare the figure with its numeric table. Match datasets, row labels, intervals and color rules.",
           "first_check": "请把相应图和所用数值表放在一起，对照数据集、行标签、区间和用色规则。",
           "response": {
             "pages": "114",
             "phrase": "Supplementary Table 6",
+            "text_en": "The authors added an interval table and removed P values from some figures.",
             "text": "作者补区间表，移除部分图上的 P 值。"
           },
+          "strategies_en": [
+            "Add details",
+            "Revise figures"
+          ],
           "strategies": [
             "补描述",
             "改图"
@@ -2840,15 +3758,18 @@
           "feedback": {
             "pages": "7",
             "phrase": "lines mixed up",
+            "text_en": "R5 identified an apparent conflict between figure and table.",
             "text": "R5 发现图表似乎冲突。",
             "reply": {
               "pages": "142",
               "phrase": "default sheet",
+              "text_en": "The authors explained that the default sheet held another dataset. They reported setting the index as the default and displaying intervals in the figure.",
               "text": "作者解释默认工作表对应另一数据集，称已设索引为默认页，并在图中显示区间。"
             },
             "last": {
               "pages": "148",
               "phrase": "all fine now",
+              "text_en": "The final page transcribes R5’s overall approval.",
               "text": "末页转录 R5 的总体认可。",
               "type": "general"
             },
@@ -2857,30 +3778,44 @@
           "publication": {
             "pages": "2",
             "phrase": "Pearson correlations",
+            "text_en": "The Fig. 1 caption describes correlation coefficients and confidence intervals.",
             "text": "图 1 图注注明相关系数及其置信区间。"
           },
+          "remaining_en": "Check datasets, worksheets, rows, columns and color rules before recalculating. State what remains unchecked if a separate supplementary table is unavailable.",
           "remaining": "先核对数据集、工作表、行列和颜色规则，再判断是否要重算。未取得独立补表时保留核查范围。"
         },
         {
           "id": "D16.3",
+          "title_en": "Separate cross-validation and a shared test set",
           "title": "各自交叉验证与共同测试集",
           "topic": "B",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R5",
+          "point_en": "Point 7",
           "point": "第 7 点",
           "comment": {
             "pages": "4",
             "phrase": "very same datasets",
+            "text_en": "The reviewer requested comparison with an existing clock on the same dataset and said the results were hard to find.",
             "text": "希望在相同数据集对照原有时钟，并指出没有找到比较结果。"
           },
+          "claim_en": "Performance of the two clocks can be ranked directly",
           "claim": "两种时钟的性能可以直接排序",
+          "possible_concern_en": "Can the comparison isolate algorithm differences and can readers check it?",
           "possible_concern": "比较能否隔离算法差异，结果能否被读者核查？",
+          "first_check_en": "Request training and validation sources for both methods, shared features and overlapping cell types.",
           "first_check": "请给两法的训练与验证来源，以及共同特征和重叠细胞类型清单。",
           "response": {
             "pages": "120",
             "phrase": "respective training datasets",
+            "text_en": "The authors showed six shared cell types, described cross-validation on each clock’s own training data and explained the difficulty of a common evaluation.",
             "text": "作者展示六种共有细胞类型的结果，说明两法在各自训练数据交叉验证及统一评估的困难。"
           },
+          "strategies_en": [
+            "Add a comparison",
+            "Revise figures"
+          ],
           "strategies": [
             "补比较",
             "改图"
@@ -2889,15 +3824,18 @@
           "feedback": {
             "pages": "7",
             "phrase": "underlying data points",
+            "text_en": "R5 requested scatterplots.",
             "text": "R5 要求补散点。",
             "reply": {
               "pages": "143-144",
               "phrase": "scatter plots",
+              "text_en": "The authors reported adding figures and intervals and pointed to other dot plots.",
               "text": "作者称补图、加区间并指出其他点图的位置。"
             },
             "last": {
               "pages": "148",
               "phrase": "all fine now",
+              "text_en": "The final page transcribes R5’s overall approval.",
               "text": "末页转录 R5 的总体认可。",
               "type": "general"
             },
@@ -2906,30 +3844,43 @@
           "publication": {
             "pages": "31",
             "phrase": "six shared",
+            "text_en": "The caption specifies cross-validation of each clock on its own data.",
             "text": "图注明确两种时钟在各自数据上交叉验证。"
           },
+          "remaining_en": "Plots improve readability. A direct comparison on one validation set remains missing. Disclose differences in modality, feature overlap and populations.",
           "remaining": "补图提高可读性，仍缺同一验证集上的直接对照。需披露模态、特征交集和人群差异。"
         },
         {
           "id": "D16.4",
+          "title_en": "Alternative ways to meet reproducibility requests",
           "title": "能否用其他方式满足复现要求",
           "topic": "G",
+          "round_en": "Version 1",
           "round": "版本 1",
           "speaker": "R5",
+          "point_en": "Point 14",
           "point": "第 14 点",
           "comment": {
             "pages": "5",
             "phrase": "hardcoded paths",
+            "text_en": "The reviewer flagged hard-coded local paths and suggested a workflow tool to rebuild figures from inputs.",
             "text": "指出本地路径写死，建议用工作流工具从输入重新生成各图。"
           },
+          "claim_en": "Readers can rebuild figures from public inputs",
           "claim": "读者可从公开输入重建图件",
+          "possible_concern_en": "Can external readers reproduce the results in a clear sequence?",
           "possible_concern": "外部人员能否按清晰顺序复现结果？",
+          "first_check_en": "Request input locations, path configuration, execution order, environment and independent run records for one figure.",
           "first_check": "请给一张图的输入位置、路径配置、执行顺序、环境及独立运行记录。",
           "response": {
             "pages": "128",
             "phrase": "relative paths",
+            "text_en": "The authors adopted relative paths, supplied download instructions and a startup script and reorganized notebooks.",
             "text": "作者改用相对路径，提供下载说明和启动脚本，整理笔记本。"
           },
+          "strategies_en": [
+            "Add reproducibility materials"
+          ],
           "strategies": [
             "补复现材料"
           ],
@@ -2937,14 +3888,17 @@
           "feedback": {
             "pages": "7",
             "phrase": "I accept",
+            "text_en": "R5 explicitly accepted the current organization even though the suggested workflow system was not adopted.",
             "text": "R5 明确认可当前整理程度，尽管建议的工作流系统未采用。",
             "speaker": "R5"
           },
           "publication": {
             "pages": "22",
             "phrase": "github.com",
+            "text_en": "The paper links to code and software.",
             "text": "发表版有代码及软件入口。"
           },
+          "remaining_en": "Alternative approaches can meet reproducibility goals. This assessment reflects one reviewer’s judgment. No independent rerun was performed.",
           "remaining": "可以用其他办法满足复现目标。评价限于这一位审稿人的判断，尚未独立复跑。"
         }
       ]
