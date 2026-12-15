@@ -1,4 +1,4 @@
 interface:
-  display_name: "Academic Response · 学术审稿回复"
+  display_name: "Academic Response · 回复学术审稿意见skill"
   short_description: "Verify revisions and draft replies / 核对科研证据与修订进度，起草逐点回复"
   default_prompt: "Use $academic-response to check the evidence and draft a reply to this comment. / 请用 $academic-response 核对这条意见的证据并起草回复。"
