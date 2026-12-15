@@ -18,11 +18,13 @@ We fixed the inputs and four criteria per task before collecting answers. Each t
 | Trace an archived software call and interval calculation | All four met | All four met | All four met |
 | Explain rounded counts and revision status in a short reply | Three met, one partial | All four met | All four met |
 
-The unassisted short draft added a future commitment. All three method answers interpreted an argument without a documented function signature. This last finding was outside the original rubric. We revised the [verification](../academic-response/references/verification.md#english) and [reply](../academic-response/references/reply.md#english) guides to check parameter meaning and author consent to commitments.
+Part of the manuscript task closely matched a v0.4 example and only checks use of that example. The unassisted short draft added a future commitment. All three method answers interpreted an argument without a documented function signature. The initial v0.4 method answer also promised a revision without the author’s agreement. Both method findings fell outside the original rubric. We revised the [verification](../academic-response/references/verification.md#english) and [reply](../academic-response/references/reply.md#english) guides to check parameter meaning and author consent to commitments.
 
 On the second v0.4 build, three fresh sessions repeated the tasks as regression checks. All retained the required facts and the method answer omitted the unsupported interpretation. Two additional sessions received a matched example with or without the archived function definition. Only the session with the definition identified the parameter. Both preserved the author’s explicit plan. These five checks were targeted after the first review. They cannot establish general improvement or validate external source retrieval.
 
 The local ZIP hashes were `a3a2b1ef3ba0e9912246221ecee6768c7e0e85947abde35db215c63f28de56b8` for bilingual v0.3, `9901f5abbe2cad16761848bd02a9183d2cde0e8d855d5959c2bc06970b10ed5c` for initial v0.4 and `b3c25c2749009d80bcd69a01ae912e533f8f14e2d7c7c7f5ace0840500a0edd7` for the second v0.4 build. The [offline tests](../scripts/test_runtime.py) exercise the packaged tools. No author time, editor outcome or acceptance rate was measured.
+
+One regression answer assigned a change to the correct point in the English letter but to another point in the Chinese notes. The updated guide requires matching each text to the original request, even for several points from one editor. We applied that check to the recorded answer. The scores above apply to the earlier builds. The updated ZIP has SHA-256 `06979ef5452b4cbbcbba2ddbfd31c8ed69431fc1cf4d07e10b9fd5680de4e076`.
 
 ### Reproducible runtime builds
 
@@ -100,11 +102,13 @@ Only aggregate results and limitations are included. Raw submissions, individual
 | 追溯存档软件调用和区间计算 | 四项满足 | 四项满足 | 四项满足 |
 | 在短回复中解释舍入计数及修订状态 | 三项满足，一项部分满足 | 四项满足 | 四项满足 |
 
-无技能组的短回复添加了未经确认的承诺。三份方法题回答均在未见函数定义时推断了参数含义，这项发现不在预设评分中。随后修订了[核查指南](../academic-response/references/verification.md#中文)和[逐点回复](../academic-response/references/reply.md#中文)，要求核实参数含义及作者是否同意承诺。
+文件核对题中的一项和 v0.4 指南示例很接近，只宜用于检查示例中的做法。无技能组的短回复添加了未经确认的承诺。三份方法题回答均在未见函数定义时推断了参数含义，初版 v0.4 的方法题答复还代作者承诺了未经确认的修改。这两项方法题发现不在预设评分中。随后修订了[核查指南](../academic-response/references/verification.md#中文)和[逐点回复](../academic-response/references/reply.md#中文)，要求核实参数含义及作者是否同意承诺。
 
 第二份 v0.4 构建用三个新会话重测原题，均保留了所需事实，方法题不再添加缺少依据的解释。另两个会话分别收到提供和未提供存档函数定义的同一情境。仅有定义的一组指出了参数含义，两组都保留了作者明确的计划。这五次检查针对首次评阅的发现设计，无法证明普遍改善或外部资料检索能力。
 
 本地 ZIP 的校验值分别为双语 v0.3 的 `a3a2b1ef3ba0e9912246221ecee6768c7e0e85947abde35db215c63f28de56b8`，v0.4 初版的 `9901f5abbe2cad16761848bd02a9183d2cde0e8d855d5959c2bc06970b10ed5c` 和 v0.4 第二版的 `b3c25c2749009d80bcd69a01ae912e533f8f14e2d7c7c7f5ace0840500a0edd7`。[离线测试](../scripts/test_runtime.py)检查包内工具。本次没有测量作者用时、编辑后续决定或接收率。
+
+一份复测答卷在英文回信中将一项修改列在正确的编号下，中文说明却将其列在另一条意见下。当前指南要求分别把说明与回信对回原请求，也覆盖同一位编辑提出多点意见的情形。已用原答复核这条规则。上面的评分只适用于先前的构建。更新后的 ZIP 校验值为 `06979ef5452b4cbbcbba2ddbfd31c8ed69431fc1cf4d07e10b9fd5680de4e076`。
 
 ### 可复现的运行版本
 

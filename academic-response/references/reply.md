@@ -7,7 +7,7 @@
 ### Choose the deliverable
 
 - If the author wants advice, start with the most important gap and why it matters. When the facts are available and a draft is requested, give the point-by-point reply directly. Omit Chinese commentary for an English-only request.
-- For multiple reviewers or rounds, map each speaker, original number, subquestion, evidence, action, location in the current manuscript and unresolved point. Show this table only if the author needs help coordinating the revision. Explain what shared analyses mean for each comment.
+- For multiple points, even from one editor, match each request to its round, speaker, original number and subquestion. Track the evidence, action, manuscript location and any open question for each. Show this table only if the author needs help coordinating the revision. Explain what shared analyses mean for each comment.
 - With a draft alone, check internal consistency. Identify statements that require the original comment, results table or manuscript for verification. A draft’s account of an edit cannot prove it occurred.
 
 ### Preserve the status of each action
@@ -70,6 +70,8 @@ Outside the letter, flag the sample change and the need to revise the abstract. 
 
 ### Check in both directions
 
+When giving both advice and a draft, compare each with the original comment. Check that the same request, status and qualification stay under the same point across languages. If a task serves several points, name each one. Clearly label text that applies only after a pending change.
+
 **Start with the letter and look for omissions.** If the reviewer asks whether something was done, who could see it or where it changed, discussing what the result cannot establish may leave the question unanswered. When confirmation is unavailable, state what the record supports in the draft for author review. If a final letter requires that fact, list the record to confirm separately. Avoid claiming that the whole team lacks information. Keep necessary qualifications in an English-only response.
 
 **Start with the reply and look for overstatement.** Check the subject, quantifier, action and tense of each statement against the same population and scope in the evidence. Correct an unsent draft directly without inventing earlier communications. If a sent letter was wrong and the cause remains unknown, give the verified correction and state what remains unexplained. Attribute a cause only with evidence.
@@ -81,7 +83,7 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 ### 选交付形式
 
 - 若作者只想知道怎么回复，先说最值得处理的缺口及原因。作者已提供事实并要成稿时，直接给逐点回复。只要求英文成稿时省略中文讲解。
-- 若有多位审稿人或多轮来信，先在工作中按“发言人、原编号、子问题、证据、行动、当前稿位置、遗留项”逐项对齐。只在作者需要统筹修回时展示表格。共用一个分析时，每处仍要说明它对这条意见意味着什么。
+- 有多条意见时，即使出自同一位编辑，也要按轮次、发言人、原编号和子问题逐一对应，分别记录证据、行动、当前稿位置和遗留项。只在作者需要统筹修回时展示表格。共用一个分析时，每处仍要说明它对这条意见意味着什么。
 - 若只收到拟回复，检查其内部一致性，并明确哪些声明还要对照原意见、结果表或修订稿才能核验。不要因为信里写了某项改动，就认定它已发生。
 
 ### 保留每项行动的真实进度
@@ -143,6 +145,8 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 > 我们保留了季度估计值，因为按年汇总会掩盖本研究关注的年内变化。我们已在方法部分明确时间尺度。观测较少的站点，其季度估计值的精度仍然较低。
 
 ### 两个方向核对
+
+同时提供说明和回信时，把两者分别对回来信原文。跨语言核对同一编号下的请求、进度与限定条件。一个待办涉及多条意见时，列出对应编号。需等修改完成才能用的句子，要明确标注使用条件。
 
 **从来信查漏答。** 对方若直接问“是否做过”“谁看得见”或“改在哪一处”，只说结果无法证明某种结论，仍可能回避了问题。确实无法确认时，在供作者审阅的回复中说清记录能支持到哪里。要交正式定稿且这项事实不可缺时，单列待确认的记录，不替作者断言整个团队缺少资料。只要求英文时，在英文里保留必要限定。
 
