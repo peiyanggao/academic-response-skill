@@ -1,9 +1,10 @@
-name: Check development build
+name: Check development build / 检查开发构建
 
 on:
   push:
     branches: [main]
   pull_request:
+    types: [opened, synchronize, reopened, edited]
     branches: [main]
   workflow_dispatch:
 
@@ -12,12 +13,13 @@ permissions:
 
 jobs:
   verify:
+    name: Verify repository / 核对仓库
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Check out sources
+      - name: Check out sources / 检出源码
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Validate the development cases and build an isolated skill package
+      - name: Validate the development cases and build an isolated skill package / 验证开发案例并隔离构建技能包
         run: python3 -B scripts/check_repo.py --staged

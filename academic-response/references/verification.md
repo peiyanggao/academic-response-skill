@@ -1,10 +1,38 @@
-# 可复核性、呈现与编辑要求
+# Verification, presentation and editorial requirements / 可复核性、呈现与编辑要求
 
-## 先区分要求的强弱
+[English](#english) · [中文](#中文)
+
+## English
+
+### How firm is the request?
+
+A letter can impose a firm display limit while suggesting one particular figure to move (D11.4). A reviewer’s explicitly optional main-figure change remains a suggestion (D09.4). Preserve qualifiers and assess each request separately. For a formatting issue, give the precise action.
+
+### Cross-check figures, tables and text
+
+- Compare the requested subject with the actual scope of the evidence. For two time intervals, verify both pairs of endpoints. Preserve a general label such as “time taken” unless more is established. Calling it a primary outcome requires author confirmation or a protocol or methods definition. An extra time measure in a table cannot rename the primary outcome.
+- Separate the current output, draft reply and revised manuscript. Confirm the same subject and version before correcting a draft from a results table. If versions or definitions are unclear, explain the discrepancy, keep undisputed material and name one primary source that can resolve it.
+- Track versions by comparator, outcome, sample and title. In D04.2 the earlier Extended Data Fig. 3e covered laser jitter, while the published panel with that number shows axial motion. In D09.4 the reply’s Figure 6 comparison appears in published Extended Data Fig. 5. Numbers alone cannot verify revisions.
+- For discrepancies, check the dataset, default worksheet, groups, denominators, units and color rules first (D16.2). Inspect labels inside the figure and its caption separately (D02.4). A main-text reference to a supplementary figure verifies only the description and pointer (D06.4).
+- For ages or counts, align dates and counting units first (D07.2). Give numerators and denominators for coverage (D05.4). Medication tables should show counts and dose ranges by group. Possible effect modification remains open (D07.4). If supplementary results affect the main judgment, give direction, magnitude and interpretation in the main text (D03.2).
+
+### Access, execution and reproduction
+
+Work backward from the figure to the minimum inputs and scripts. Even a public repository may lack the publication tag, input dates, relative paths or dependencies (D05.3). Source code for a tool may omit benchmark and control scripts (D06.3). Distinguish the implementation actually run from later releases (D12.4).
+
+For a suggested tool, identify the intended goal. If another approach achieves it, give the steps and limitations (D16.4). A link cannot establish access to every figure’s data (D01.1). A conference citation cannot guarantee reader access (D01.4). For restricted material, describe what permissions allow and how to obtain access. Make no promise to disclose unauthorized data.
+
+**Before submission**, follow every location in the current reply back to the submission files. Can readers find the stated material? Distinguish direct inspection, author report, pending verification and genuine conflicts.
+
+Fourteen presentation issues from ten papers, plus examples D04.2 and D16.2 on controls and statistics.
+
+## 中文
+
+### 先区分要求的强弱
 
 一封信里可以同时有必须遵守的展示项上限和建议移出的某张图（D11.4）。审稿人明确说可选的主图调整仍是建议（D09.4）。保留原文里的限定词，单独检查每项要求。若问题仅是编辑排版，给出精确动作即可。
 
-## 图表和正文怎样交叉核对
+### 图表和正文怎样交叉核对
 
 - 对照请求的对象与证据实际覆盖的对象。有两个时间间隔时，分别核对起点与终点。作者只说“耗时”就先保留这一层描述。要写“主要结局”，须有作者确认或方案、方法中的定义。表里多了一个时间指标，不能凭此改变主要结局的名称。
 - 分清当前输出、拟回复和实际修订稿。先确认同一对象、同一版本，才用结果表纠正草稿。若版本或口径未明，写出双方差在哪里，暂留无争议的部分，给出一处能裁决冲突的原始位置。
@@ -12,7 +40,7 @@
 - 图表矛盾时先核对数据集、默认工作表、分组、分母、单位和颜色规则（D16.2）。把图内标记和图注分别查一遍（D02.4）。若只有主文提及补图，最多能确认对应的主文说明和索引（D06.4）。
 - 年龄或人数矛盾时先对齐时间点与计数对象（D07.2）。覆盖面要给分子和分母（D05.4）。用药构成的表格应能按组找到人数和剂量范围，不能据此排除效应差异（D07.4）。补表里的结果若影响主要判断，在正文给出方向、幅度和解释（D03.2）。
 
-## 可获得、可运行、可重建
+### 可获得、可运行、可重建
 
 若对方要核实一张图，从图反查最少需要哪些输入和脚本。发布仓库后仍可能缺少发表时的代码标签、输入日期、相对路径与依赖（D05.3）。工具的源码不一定包括基准比较与对照脚本（D06.3）。区分实际运行的实现与后来发布的版本（D12.4）。
 

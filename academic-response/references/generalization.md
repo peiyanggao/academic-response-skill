@@ -1,4 +1,24 @@
-# 适用范围与外部验证
+# Generalizability and external validation / 适用范围与外部验证
+
+[English](#english) · [中文](#中文)
+
+## English
+
+Replace “generalizable” with a concrete statement naming the target and use. Start with the original sentence and data splits. For each task, check who, which sites, periods and devices supplied training, tuning and test data and whether any overlap. Use clear information already provided.
+
+| Evidence available | What to report | Extrapolation to avoid |
+|---|---|---|
+| Results for one stain or modality (D02.3) | Name the image type, dataset and metric. | Extending a subset to all settings or inventing results when only a supplementary pointer is available. |
+| Tasks in the same model cover different regions (D09.1) | State the geography alongside the first results for each task. | Transferring multisite evidence to a task tested at only one location. |
+| Too few local samples for reliable splits, so training uses another source (D10.4) | Give training and independent validation populations and each group’s role. | Implying that local training, tuning and testing were all performed independently. |
+| External data cover only a few ages (D16.1) | Report separable age groups and those with poorer performance. Check error and shifts against true values. | Treating high correlation or group separation as proof of individual accuracy and calibration. |
+| A model in a service workflow (D11.3) | Identify necessary equipment, staff capabilities and subsequent actions. Mark which were evaluated. | Inferring deployment feasibility or improved outcomes from predictive performance alone. |
+
+**When to add validation.** If cross-site deployment is the central claim and the data omit the target setting, specify the missing independent samples and results. For a description of existing cohorts, limit the abstract and discussion to the evaluated scope and explain untested settings. In cross-validation, check whether repeat records for one individual cross splits.
+
+Five issues from five papers.
+
+## 中文
 
 把 “generalizable” 换成一句含对象和用途的具体判断。先要原句与数据划分说明。对每项任务核对训练、调参、测试各来自哪些对象、机构、时间和设备，有无重叠。已有明确说明就直接使用。
 

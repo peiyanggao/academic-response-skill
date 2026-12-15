@@ -1,4 +1,30 @@
-# 主张边界与保留分歧
+# Scope of claims and reasoned disagreement / 主张边界与保留分歧
+
+[English](#english) · [中文](#中文)
+
+## English
+
+Quote or accurately paraphrase the verb, scope or time expression that most needs support. Give the author a **replacement sentence that retains the defensible finding**. Mark it as proposed or already used. A generic warning in the limitations section rarely suffices.
+
+| Constraint | How to respond |
+|---|---|
+| The reviewer allows more work or a discussion (D01.3) | If additional scenarios cannot be shown, explain why, what conditions apply and what evidence is missing. Explain the choice of discussion. Check for overriding editorial instructions. |
+| Timing or follow-up is insufficient (D03.3, D08.3) | Order measurements, baseline, follow-up and events. Events preceding sampling cannot validate prospective prediction after sampling. Limit long-term claims to the observed window. Replace the original sentence if abstract space is tight. |
+| The comparator technology has changed (D04.4) | Describe the era and configuration of the implementation and potential mitigations. Keep practical trade-offs and withdraw universal claims of superiority. |
+| Identification relies on assumptions (D13.1, D15.1) | Describe the target, biases the design may reduce and remaining assumptions. Justify terminology while tempering unsupported causal verbs. Search the abstract, results, figure titles and discussion for equivalent wording. |
+| The sample cannot represent a whole field (D13.4) | Explain the selected subjects and where effects vary. Specify conditions for a recommendation and leave open the effects in unstudied settings. |
+
+### Disagreeing with evidence
+
+Identify the inference that must be withdrawn if evidence weakens the paper’s interpretation. Distinguish defensible descriptive findings, exploratory analyses that require explicit assumptions and questions the design cannot answer. If recommending removal of a whole analysis, explain why revised wording would be insufficient. A request for clarification alone need not trigger removal or reanalysis.
+
+Acknowledge the concern. Distinguish infeasibility, a method that answers a different question and the use of an alternative approach. State what was declined, why, what the alternative addresses and what remains uncertain. If an editorial requirement cannot be met, propose an alternative and identify the decision still needed from the editor. Leave approval open.
+
+**Test the replacement.** Hide the limitations section. Could someone reading only the title, abstract and captions still reach the original overstatement? If so, change the misleading sentence directly. Explain any impact on the central conclusion beyond small changes in tone.
+
+Seven issues from six papers.
+
+## 中文
 
 先引用或准确转述原句中最需要证据的动词、范围或时间词。给作者一个**保留了可支持结论的替换句**，标清它是拟改文字还是实际修改。避免只建议在局限段补上一句泛泛的提醒。
 
@@ -10,7 +36,7 @@
 | 识别依赖假设（D13.1、D15.1） | 说明目标量、设计能减少的偏倚和剩余假设。可以为术语提供依据，同时削弱未经支持的因果动词。全文查找摘要、结果、图题和讨论中的同义表述 |
 | 研究对象无法代表整个领域（D13.4） | 说明纳入对象有何特点、哪些对象影响不同。把普遍建议改为适用条件，同时避免宣称未研究的情形一定不受影响 |
 
-## 有依据地不同意
+### 有依据地不同意
 
 若一条证据只削弱了论文的解释，先指出必须撤回的推断。再区分可保留的描述性结果、需要标明假设的探索性分析，以及设计上确实无法回答的问题。建议撤下整项分析时，说明只改写结论为什么仍然不够。不要把对方要求澄清的事项自动升级为删除或重做。
 
