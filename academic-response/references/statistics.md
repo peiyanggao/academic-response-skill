@@ -17,7 +17,19 @@ Find the words that make a claim, then identify the corresponding estimate, comp
 
 Check the table headings and formula. An unweighted mean of unit-specific proportions weights units equally, which can give people unequal weights. Before reporting an overall individual proportion, establish the basis for pooling counts or verify the weights and target population. Keep the reported unit when only a mean is available. For changes in a gap, check direction, reference and observation period. A moving reference can mimic real change.
 
+### Could the denominator alone explain a change?
+
+Check both raw numerators, denominators, inclusion rules and the calculation at full precision. Hold other inputs fixed and vary just the denominator. If an unchanged numerator reproduces the displayed figure, the explanation is compatible. To say it was the only change, verify the other inputs and rules against both versions. Even equal counts need not represent the same people.
+
+For simple unweighted percentages from integer counts rounded to nearest, the optional [count checker](../scripts/percentage_counts.py) gives inclusive ranges. From the skill directory run `python3 scripts/percentage_counts.py 4.8 10000 4.7 10100` with the original decimal places. This gives 475–485 and 470–479 when both half-unit endpoints are allowed. Report the overlap and the remaining ambiguity. A single shared value does not force equality unless both ranges contain only that value.
+
+Specify `--ties half-up` or `--ties half-even` only when documented. Use `--old-count` or `--new-count` for known counts. Disjoint ranges rule out the same count under the assumptions. An empty range calls for checking transcription, scale, rounding or weighting. Skip this calculation for adjusted estimates, weighted averages, truncation and rates with repeated events per unit.
+
+### Does the interval belong to the reported quantity?
+
 Verify the unit and construction of error bars. The range across random runs, a sampling confidence interval and an individual prediction interval answer different questions. Adding an interval in the text leaves the original figure’s error bars to be defined.
+
+For a difference, ratio, weighted sum or area, trace the calculation through the final transformation. Check whether uncertainty uses the joint estimates, including dependence, or just separate endpoints. Two pointwise limits alone do not establish coverage for an aggregate. Look for the covariance calculation or the complete contrast within each appropriate resample. If the implementation is sound and the description is incomplete, amend the description. If only the prose is available, identify the calculation to verify before recommending a rerun.
 
 After an additional analysis, put both estimates on the same scale. Check the sign, magnitude, interval, sample and target. Null values are usually 0 for differences and 1 for ratios. Check for log scales. If the interval contains the null, describe directions compatible with the data and leave the possibility of an effect open. Separate intervals alone cannot establish statistically significant attenuation.
 
@@ -38,7 +50,19 @@ When a figure indicates significance but the table interval crosses zero, match 
 
 先核对表头和计算式。若每个单位各有一个比例，等权平均时每个单位权重相同，个体权重可能不同。要写成所有个体中的比例，须明确合并分子和分母的依据，或核实权重与目标人群。只给均值时沿用原单位。比较差距还要确认变化方向、参照和观察期，避免把参照变化解释成真实变化。
 
+### 能否只归因于分母变化
+
+核对两版原始分子、分母、纳入规则和未舍入的计算过程。固定其他输入，只换分母复算。用相同分子能复现显示值，只能说明这一解释可行。要认定只有分母变了，还需对照两版其余输入与规则。计数相同也不保证成员相同。
+
+仅对未加权整数计数得到、按最近值舍入的简单百分比，可用[计数核查工具](../scripts/percentage_counts.py)求整数闭区间。在技能目录运行 `python3 scripts/percentage_counts.py 4.8 10000 4.7 10100`，保留原小数位。中点两端都允许时，对应范围为 475–485 和 470–479。报告交集及仍有的歧义。即使交集只有一个数，也要两个范围都仅含该值才能推出计数相同。
+
+仅在已知舍入规则时指定 `--ties half-up` 或 `--ties half-even`。已知计数可传 `--old-count` 或 `--new-count`。范围不相交时，在上述假设下可排除分子相同。范围为空，先查录入、单位、舍入或权重。调整后估计、加权平均、截尾取数和单个单位可多次发生事件的率不套用此法。
+
+### 区间是否对应报告的量
+
 核对误差线的计算单位和构造方法。多次随机运行的极差、抽样置信区间和个体预测区间回答不同问题。正文新增的区间不能替代旧图误差线的定义。
+
+涉及差值、比值、加权和或曲线下面积时，沿计算过程追到最后的变换。检查不确定性是否考虑了各估计之间的依赖，还是只用分开的端点。仅有各点的上下限不能证明汇总量的区间覆盖率。找协方差计算，或看每次适当重抽样是否都算出完整对比量。实现有依据、文字没写清时补说明即可。只有文字时，先指出哪一步需要核实，再决定是否值得重跑。
 
 补分析回报后，把原估计与新估计放在同一尺度上核对符号、幅度、区间、样本与目标是否变化。差值类无效值一般为 0，比值类一般为 1。核对是否在对数尺度。区间涵盖无效值时，说明数据允许哪些方向，不据此断言没有作用。若只比较两个估计各自的区间，不能断言衰减本身具有统计显著性。
 

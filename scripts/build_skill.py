@@ -14,7 +14,8 @@ TOPICS = dict(zip("ABCDEFG", (
     "bias", "claims", "verification",
 )))
 GUIDES = (*TOPICS.values(), "reply", "followups", "sources")
-FILES = ("SKILL.md", "agents/openai.yaml") + tuple(f"references/{name}.md" for name in GUIDES)
+HELPERS = ("scripts/docx_evidence.py", "scripts/percentage_counts.py")
+FILES = ("SKILL.md", "agents/openai.yaml") + tuple(f"references/{name}.md" for name in GUIDES) + HELPERS
 
 
 def require(ok, message):
@@ -91,6 +92,7 @@ def verify(data, expected):
             "Follow-up guide needs documented follow-ups and issue-specific feedback / 复审指南需同时包含追问和单项评价")
     paths = {SKILL / f for f in FILES}
     linked = set()
+    helper_links = set()
     for path in paths:
         require(path.is_file() and path.resolve() == path, path)
         text = path.read_text(encoding="utf-8")
@@ -103,10 +105,14 @@ def verify(data, expected):
             name = link.split("#")[0]
             target = (path.parent / name).resolve() if name else path
             require(target in paths, (path, link))
+            if target.suffix == ".py":
+                helper_links.add(target)
             if path.name == "SKILL.md":
                 linked.add(target)
     require(set(INDEX.parent / (n + ".md") for n in GUIDES) <= linked,
             "A reference is missing from the skill entry point / 技能入口缺少参考链接")
+    require({SKILL / name for name in HELPERS} <= helper_links,
+            "Missing link to a runtime helper / 缺少工具使用入口")
 
 
 def pack(target):

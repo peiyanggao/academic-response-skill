@@ -1,3 +1,4 @@
 interface:
   display_name: "Academic Response · 学术审稿回复"
-  short_description: "Check evidence, plan edits and draft replies / 核查证据、规划修回、起草回信"
+  short_description: "Verify revisions and draft replies / 核对科研证据与修订进度，起草逐点回复"
+  default_prompt: "Use $academic-response to check the evidence and draft a reply to this comment. / 请用 $academic-response 核对这条意见的证据并起草回复。"

@@ -6,7 +6,7 @@
 
 Get help revising a manuscript after peer review. Start with the editor’s and reviewers’ questions, then identify the evidence that would change your revision plan. Once you confirm what you actually did, the skill can draft a point-by-point reply in English and check it against your manuscript.
 
-**This branch builds on the v0.3 development candidate.** Both raters gave full credit on 5 of 8 real follow-up predictions for v0.3 and 2 of 8 for v0.2. Both versions averaged 9.625/10 across eight simulated consultations. Both earlier versions remain available for comparison. [Results and limitations](docs/validation.md#english)
+**v0.4 is a bilingual development candidate.** It tracks what the author says has changed separately from what the supplied files show. It can trace an estimate to the calculation and software version behind it. The earlier builds remain available for comparison. [Checks and limitations](docs/validation.md#english)
 
 [Skill guide](academic-response/SKILL.md#english) · [Case library](knowledge/README.md#english) · [Contributing and checks](CONTRIBUTING.md#english) · [v0.2 validation build](https://github.com/peiyanggao/academic-response-skill/tree/v0.2-validation)
 
@@ -30,6 +30,14 @@ In this fictional example the reviewer asks about a difference between groups. T
 
 A subgroup table alone may prompt a request for the direct comparison in the next round. If the reviewer only requested removal of an unsupported claim and the author has revised the relevant passages, check the revision before adding analyses. See the [follow-up guide](academic-response/references/followups.md#english).
 
+### Check a correction
+
+> We recalculated a citywide estimate. I updated the note, but I have yet to check the table cells. Can we tell the editor that the table is corrected?
+
+Say that you repeated the calculation and revised the note. Check the matching row against the same run before claiming the entire table is current. If a statement about a software default would change the explanation, trace the archived call to the version and branch it used. Keep the verified result even if its historical cause is still unknown.
+
+Two optional, local Python tools work from the skill directory. [Find Word evidence](academic-response/references/verification.md#english) with `python3 scripts/docx_evidence.py revision.docx --find "term"`. [Check rounded percentages](academic-response/references/statistics.md#english) with `python3 scripts/percentage_counts.py 4.8 10000 4.7 10100`. Use this second command only for unweighted integer counts rounded to nearest. Both tools print results to the terminal. Use narrow searches and keep sensitive output private.
+
 ### Use locally
 
 Copy the entire `academic-response/` directory into the skills directory of a tool that supports `SKILL.md`. Keep `agents/` and `references/` in place. To read an example first, open the [point-by-point reply guide](academic-response/references/reply.md#english).
@@ -38,10 +46,10 @@ Run the following commands from the repository root to check the project and bui
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.3-bilingual.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.zip
 ```
 
-The builder packages only the 12 skill files. Choose a new filename if an existing ZIP has different contents. The bilingual build changes the runtime text. The reported scores and hashes refer to the original frozen builds. The bilingual build has yet to undergo the same evaluation.
+The ZIP contains 14 runtime files, including the two optional helpers. Both use only the Python standard library. Text-only consultations require no scripts. Choose a new filename if an existing ZIP has different contents. Earlier evaluation scores apply to the original frozen builds.
 
 ### Development resources
 
@@ -59,7 +67,7 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 给准备修回论文的作者。先读清审稿人和编辑在问什么，再判断哪条证据会改变修订方案。作者确认实际完成的工作后，技能可以起草英文逐点回复，核对回信和稿件是否一致。
 
-**当前双语分支基于 v0.3 开发候选版。** 在 8 个真实复审案例中，v0.3 有 5 题获两评满分，v0.2 有 2 题。另 8 个模拟修回咨询，两版均为 9.625/10。保留两个旧版对照。[查看验证结果与局限](docs/validation.md#中文)
+**v0.4 是双语开发候选版。** 逐处区分作者确认的修改和实际文件能证明的内容，支持从估计值追到算法与软件版本。保留旧版对照。[查看检查结果与局限](docs/validation.md#中文)
 
 [技能入口](academic-response/SKILL.md#中文) · [案例知识库](knowledge/README.md#中文) · [开发与检查](CONTRIBUTING.md#中文) · [v0.2 验证版](https://github.com/peiyanggao/academic-response-skill/tree/v0.2-validation)
 
@@ -83,6 +91,14 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 如果上轮只补了分组表，复审可能会问直接比较的结果在哪里。若审稿人只要求删除无法支持的优势表述，相关段落又已改完，可以先核对修订稿，避免无目的地加做分析。更多例子见[复审追问指南](academic-response/references/followups.md#中文)。
 
+### 核对一次更正
+
+> 我们重算了全市估计值。我改好了表注，还没核对表内的数字。能向编辑说这张表已经更正了吗？
+
+先说明已重算并修订表注。用同一次运行的输出核对相应表行后，再确认整张表已同步。如果软件默认值会改变解释，从当时的调用追到配套版本和实际执行分支。即使无法还原历史成因，也保留已经核实的结果。
+
+两个可选的本地 Python 工具均从技能目录运行。用 `python3 scripts/docx_evidence.py revision.docx --find "term"` [定位 Word 证据](academic-response/references/verification.md#中文)。用 `python3 scripts/percentage_counts.py 4.8 10000 4.7 10100` [核查舍入后的百分比](academic-response/references/statistics.md#中文)，后者仅适用于按最近值舍入的未加权整数计数。两者都在终端显示结果，按需缩小检索范围，妥善保管敏感输出。
+
 ### 本地使用
 
 将 `academic-response/` 整个目录放到支持 `SKILL.md` 的工具所使用的技能目录，保留 `agents/` 和 `references/` 结构。只想浏览内容时，可以先看[逐点回复核查指南](academic-response/references/reply.md#中文)。
@@ -91,10 +107,10 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.3-bilingual.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.zip
 ```
 
-构建器只打包 12 个技能文件。已有同名包的内容不同会停止，开发时请另取输出文件名。双语版改动了技能运行文本。所列分数和校验值对应原始冻结包，双语版尚未接受同样的评估。
+ZIP 包含 14 个运行文件，含两个仅使用 Python 标准库的可选工具。纯文字咨询无需运行脚本。已有同名包的内容不同会停止，开发时请另取输出文件名。早期评估分数仅对应当时冻结的版本。
 
 ### 开发材料
 

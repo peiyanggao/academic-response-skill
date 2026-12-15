@@ -120,7 +120,7 @@ def check_languages(root):
         require(structure(en) == structure(zh),
                 f"Language structure, links or case IDs differ / 双语结构、链接或案例编号不一致: {name}")
 
-    for name, keys in (("academic-response/agents/openai.yaml", ("display_name", "short_description")),
+    for name, keys in (("academic-response/agents/openai.yaml", ("display_name", "short_description", "default_prompt")),
                        ("academic-response/SKILL.md", ("description",)),
                        (".github/workflows/check.yml", ("name",))):
         body = (root / name).read_text(encoding="utf-8")
@@ -129,6 +129,8 @@ def check_languages(root):
             require(labels, f"Missing label / 缺少说明: {name} {key}")
             for label in labels:
                 require_bilingual(label, f"{name} {key}")
+                if key == "default_prompt":
+                    require("$academic-response" in label, "Wrong skill in prompt / 默认提示中的技能名不符")
     if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
         payload = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
         pr = payload["pull_request"]
@@ -197,6 +199,8 @@ def main():
             subprocess.run([sys.executable, "-B", *command], cwd=root, check=True)
         archive = root / "dist/academic-response.zip"
         check_archive(root, archive)
+        subprocess.run([sys.executable, "-B", "scripts/test_runtime.py", str(archive)],
+                       cwd=root, check=True)
         print("ZIP SHA-256", hashlib.sha256(archive.read_bytes()).hexdigest())
 
 

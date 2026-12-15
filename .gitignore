@@ -14,6 +14,9 @@
 !/academic-response/agents/openai.yaml
 !/academic-response/references/
 !/academic-response/references/*.md
+!/academic-response/scripts/
+!/academic-response/scripts/percentage_counts.py
+!/academic-response/scripts/docx_evidence.py
 
 !/knowledge/
 !/knowledge/cases.json
@@ -29,6 +32,7 @@
 !/scripts/
 !/scripts/build_skill.py
 !/scripts/check_repo.py
+!/scripts/test_runtime.py
 !/docs/
 !/docs/validation.md
 !/.github/

@@ -10,9 +10,22 @@
 - For multiple reviewers or rounds, map each speaker, original number, subquestion, evidence, action, location in the current manuscript and unresolved point. Show this table only if the author needs help coordinating the revision. Explain what shared analyses mean for each comment.
 - With a draft alone, check internal consistency. Identify statements that require the original comment, results table or manuscript for verification. A draft’s account of an edit cannot prove it occurred.
 
+### Preserve the status of each action
+
+For a mixed revision, pair each claim with the exact object and version, the author’s latest statement and the evidence you inspected. Keep this working record private unless a status summary would help. A draft alone shows what the letter says. An author confirmation supports drafting in the author’s voice. Only an inspected file supports saying you verified its contents.
+
+| Fictional evidence | What can be said or checked |
+|---|---|
+| The author confirms that both appendices now give site counts. Neither file is present. | “We added site counts to both appendices.” For an audit, say the author reports the change and both files remain unchecked. Do not assign the work again. |
+| The analysis and table note were revised. The cells are unmentioned. | Report the reanalysis and the note. Check the relevant cells if they matter. Leave their status open. |
+| An output exists locally. The author confirms it is missing from the submission folder. | The model was fitted. The output has yet to enter the package. Add that file before claiming inclusion. There is no reason to rerun solely for this omission. |
+| A document labeled final conflicts with the reply. | Match version, date, outcome and row before deciding which statement to correct. An older attachment alone cannot overturn a later author update. |
+
+For a direct question about an unknown action, answer the supported part and say which fact remains unconfirmed. For a draft with no side notes allowed, retain material exceptions in the requested language. Omit routine reminders. Reserve “we will” for plans the author has accepted. If a conflict blocks submission, provide usable text and identify the unresolved claim without calling the letter ready.
+
 ### Write paragraphs the reader can verify
 
-Keep the original numbering. Answer directly, explain the evidence and its scope, then state what changed and where. When reasoning is challenged, show how the result changed the interpretation. A single numerical correction may need only the correction and its location.
+Keep the original numbering. Lead with the answer, explain the evidence and its scope, then state what changed and where. When shortening, cut repeated thanks and general assurances first. Preserve the original and corrected values when requested, the reason if established, the location and any limitation that changes the interpretation. A single numerical correction may need only the correction and its location.
 
 | Available material | How to write the reply |
 |---|---|
@@ -33,7 +46,7 @@ In a fictional urban transport study, a reviewer asks whether district estimates
 | Only district estimates were supplied. The test result is missing. | The estimates describe each district separately. They do not establish that the effect differs across districts. |
 | The author confirms that no test was performed. | We did not test for differences across districts. We interpret the district estimates descriptively. |
 | The test is complete and the author confirms it has yet to enter the paper. | We compared the districts directly. The current manuscript does not yet report this comparison. |
-| Results added to the text with the abstract still in progress. | We report the comparison in the Results. **Outside the letter**, flag the pending abstract update without promising a completion date. |
+| Results now report the comparison. The abstract still claims superiority and the editor asks about both. | We report the comparison in the Results. The abstract still needs revision to reflect the uncertainty in that comparison. |
 
 “The record was not shown to me,” “the manuscript does not report it” and “it was never recorded” require different evidence. Changing “did not” to “was not reported” still requires verification. First try to answer fully from the evidence. Ask for confirmation when the reviewer directly asks about completion or when the status changes the plan. Use separate clauses for actions with different states.
 
@@ -71,9 +84,22 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 - 若有多位审稿人或多轮来信，先在工作中按“发言人、原编号、子问题、证据、行动、当前稿位置、遗留项”逐项对齐。只在作者需要统筹修回时展示表格。共用一个分析时，每处仍要说明它对这条意见意味着什么。
 - 若只收到拟回复，检查其内部一致性，并明确哪些声明还要对照原意见、结果表或修订稿才能核验。不要因为信里写了某项改动，就认定它已发生。
 
+### 保留每项行动的真实进度
+
+同一轮有多种进度时，逐条对齐具体对象和版本、作者最新说法、实际查到的证据。仅在有助于统筹时展示。单看草稿只能说“信中写道”。作者确认后可以作者口吻起草。只有检查过相应文件，才能说自己核实了其中内容。
+
+| 虚构情境中的证据 | 可以怎样写或核实 |
+|---|---|
+| 作者确认两个附录都已补站点数，未提供文件 | 可写“我们在两个附录中都补充了站点数”。核查时说明作者称已改，两份文件待核。不要再把补数当作待办。 |
+| 已重算并更新表注，未提表内数值 | 报告重算和表注。若正文判断依赖该行就去查，保留表内状态未知。 |
+| 输出在作者电脑里，作者确认还没放入提交目录 | 模型已拟合，结果文件尚未放入提交包。补入后才能称已随附。仅因漏放文件无需重算。 |
+| 标为终稿的文件与回复冲突 | 先对齐版本、日期、结局和表行再决定改哪一处。旧附件本身不足以推翻作者后续确认。 |
+
+若对方直接问到未知事项，先答有依据的部分，说明哪一点仍未确认。只允许交回信草稿时，用指定语言保留影响判断的例外，省去内部提醒。作者已同意的计划才能写成“我们将”。若有妨碍定稿的冲突，交付可用部分并指出待确认的断言，避免声称可以发送。
+
 ### 写出让对方能核实的段落
 
-沿用原编号。先直接回答，解释采用的证据和它能支持的范围，再说明做了什么修改、在哪里。遇到质疑推理的意见，写出结果怎样改变了原有解释。对方只纠正一个数字时，一句更正和位置就够了。
+沿用原编号。先直接回答，解释证据能支持到哪里，再写改了什么、在哪里。压缩时先删重复致谢和笼统保证，保留对方要核对的新旧值、有证据的原因、修改位置及影响解读的限制。对方只纠正一个数字时，一句更正和位置就够了。
 
 | 手里的材料 | 可以怎样写 |
 |---|---|
@@ -94,7 +120,7 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 | 只交来各区估计值，没给区域间的检验结果 | 这些估计值分别描述各区的情况，无法据此认定效果因地区而异。 |
 | 明确表示未检验区域间差异 | 我们未检验地区间差异，对各区的估计值仅作描述性解读。 |
 | 检验已经完成，作者确认结果尚未写入论文 | 我们直接比较了各区，当前稿件尚未报告这项比较。 |
-| 正文已加结果，摘要仍在修改 | 我们在结果部分报告了这项比较。 此时信外指出摘要尚待同步，不替作者承诺完成时间。 |
+| 结果段已补比较，摘要仍声称有优势，编辑追问这两处 | 我们已在结果部分报告这项比较。摘要仍需修改，以反映该比较的不确定性。 |
 
 “没有给我看记录”“稿件没有报告”和“当时没有记录”需要不同证据。不要简单把 did not 换成 was not reported。先尝试用证据能回答的问题写出完整回复。只有对方确实追问是否做过、或操作状态会改变处理方案，才需要向作者核实。若有两个动作状态不同，分句写，避免用同一个否定动词统领。
 

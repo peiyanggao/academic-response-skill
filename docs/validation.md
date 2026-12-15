@@ -6,7 +6,23 @@
 
 [Project home](../README.md#english) · [Compare runtime sources](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [Next checks](../CONTRIBUTING.md#english)
 
-**Findings.** The v0.3 candidate identified specific concerns more often in real follow-up predictions. It tied v0.2 on mean simulated consultation score and fell short of the criteria for priority testing. Keep the candidate and both earlier comparators. These results cannot establish effects on acceptance rates, real authors’ preferences or performance across disciplines.
+**v0.4 remains a development candidate.** Three new fictional tasks exercised file checks, method verification and concise drafting. Both bilingual builds met the planned conditions. These examples do not show an advantage over v0.3. Earlier comparisons use different versions and tasks.
+
+### Phase 6.8 development checks
+
+We fixed the inputs and four criteria per task before collecting answers. Each task went to three fresh sessions of the same model, one unassisted, one using [bilingual v0.3](https://github.com/peiyanggao/academic-response-skill/commit/566b1e29e8b55549d4d249464a29d72d3427333e) and one using the first v0.4 build. The evaluator used anonymous labels until judgments were recorded. The sessions had local files and no network. The same model evaluated the outputs, so correlated errors are possible.
+
+| Task | Unassisted | Bilingual v0.3 | Initial v0.4 |
+|---|---|---|---|
+| Compare a marked manuscript, analysis output and submission status | All four met | All four met | All four met |
+| Trace an archived software call and interval calculation | All four met | All four met | All four met |
+| Explain rounded counts and revision status in a short reply | Three met, one partial | All four met | All four met |
+
+The unassisted short draft added a future commitment. All three method answers interpreted an argument without a documented function signature. This last finding was outside the original rubric. We revised the [verification](../academic-response/references/verification.md#english) and [reply](../academic-response/references/reply.md#english) guides to check parameter meaning and author consent to commitments.
+
+On the second v0.4 build, three fresh sessions repeated the tasks as regression checks. All retained the required facts and the method answer omitted the unsupported interpretation. Two additional sessions received a matched example with or without the archived function definition. Only the session with the definition identified the parameter. Both preserved the author’s explicit plan. These five checks were targeted after the first review. They cannot establish general improvement or validate external source retrieval.
+
+The local ZIP hashes were `a3a2b1ef3ba0e9912246221ecee6768c7e0e85947abde35db215c63f28de56b8` for bilingual v0.3, `9901f5abbe2cad16761848bd02a9183d2cde0e8d855d5959c2bc06970b10ed5c` for initial v0.4 and `b3c25c2749009d80bcd69a01ae912e533f8f14e2d7c7c7f5ace0840500a0edd7` for the second v0.4 build. The [offline tests](../scripts/test_runtime.py) exercise the packaged tools. No author time, editor outcome or acceptance rate was measured.
 
 ### Reproducible runtime builds
 
@@ -72,7 +88,23 @@ Only aggregate results and limitations are included. Raw submissions, individual
 
 [项目首页](../README.md#中文) · [比较运行源码](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [下一步检查](../CONTRIBUTING.md#中文)
 
-**结论**　v0.3 在真实复审预测中更常说中具体疑点。模拟咨询与 v0.2 均分相同，未达到优先试用条件。保留开发候选版和两个旧版对照。当前结果不能用于推断论文接收率、真实作者偏好或跨学科效果。
+**v0.4 仍为开发候选版。** 三项新编模拟任务分别检查文件核对、方法查证和短回复。两份双语构建都满足了预设条件。本次没有证据表明 v0.4 优于 v0.3。早期对照使用的版本和题目不同。
+
+### 第 6.8 阶段开发检查
+
+先固定输入和每题四个判据。每题各用三个同一模型的独立会话，分别不加载技能、使用[双语 v0.3](https://github.com/peiyanggao/academic-response-skill/commit/566b1e29e8b55549d4d249464a29d72d3427333e) 和使用第一份 v0.4 构建。评阅者在记录判断后才揭示代号。各组只能用本地材料，没有联网。评阅也使用同一模型，可能出现共同偏差。
+
+| 任务 | 无技能 | 双语 v0.3 | v0.4 初版 |
+|---|---|---|---|
+| 对照带修订标记的稿件、分析输出和提交进度 | 四项满足 | 四项满足 | 四项满足 |
+| 追溯存档软件调用和区间计算 | 四项满足 | 四项满足 | 四项满足 |
+| 在短回复中解释舍入计数及修订状态 | 三项满足，一项部分满足 | 四项满足 | 四项满足 |
+
+无技能组的短回复添加了未经确认的承诺。三份方法题回答均在未见函数定义时推断了参数含义，这项发现不在预设评分中。随后修订了[核查指南](../academic-response/references/verification.md#中文)和[逐点回复](../academic-response/references/reply.md#中文)，要求核实参数含义及作者是否同意承诺。
+
+第二份 v0.4 构建用三个新会话重测原题，均保留了所需事实，方法题不再添加缺少依据的解释。另两个会话分别收到提供和未提供存档函数定义的同一情境。仅有定义的一组指出了参数含义，两组都保留了作者明确的计划。这五次检查针对首次评阅的发现设计，无法证明普遍改善或外部资料检索能力。
+
+本地 ZIP 的校验值分别为双语 v0.3 的 `a3a2b1ef3ba0e9912246221ecee6768c7e0e85947abde35db215c63f28de56b8`，v0.4 初版的 `9901f5abbe2cad16761848bd02a9183d2cde0e8d855d5959c2bc06970b10ed5c` 和 v0.4 第二版的 `b3c25c2749009d80bcd69a01ae912e533f8f14e2d7c7c7f5ace0840500a0edd7`。[离线测试](../scripts/test_runtime.py)检查包内工具。本次没有测量作者用时、编辑后续决定或接收率。
 
 ### 可复现的运行版本
 
