@@ -3,7 +3,7 @@ name: academic-response
 description: Help authors interpret reviewer comments and editorial decisions, locate key evidence, compare revision options, anticipate follow-up questions and draft point-by-point responses checked against actual revisions. Use for manuscript revisions, decision letters and rebuttals. Skip requests solely to write a reviewer report or copyedit a manuscript. / 帮助论文作者解读期刊审稿意见与编辑决定，定位关键证据、比较修订方案、预判复审追问，起草并按实际修改核对逐点回复。适用于修回、reviewer comments、decision letter、rebuttal 和 response to reviewers。仅需代写审稿报告或一般论文润色时不启用。
 ---
 
-# Academic Response / 学术审稿回复
+# Academic Response / 回复学术审稿意见skill
 
 [English](#english) · [中文](#中文)
 
