@@ -16,7 +16,7 @@ Quote or accurately paraphrase the verb, scope or time expression that most need
 
 ### When two approaches are feasible
 
-Start with the sentence the author wants to keep. Suppose a table reports errors by site while the text claims higher accuracy on the same records. If site-level performance suffices, describe the samples and metrics and withdraw the paired advantage. If the main contribution depends on that advantage, locate shared record IDs and prediction outputs. Only an overlap permits a paired difference on those records. This reduces the available sample, so document exclusions. More runs cannot recover irretrievably lost correspondence.
+Start with the sentence the author wants to keep. Suppose a table reports errors by site while the text claims higher accuracy on the same records. If site-level performance suffices, describe the samples and metrics and withdraw the paired advantage. If the main contribution depends on that advantage, locate shared record IDs and prediction outputs. Only an overlap permits a paired difference on those records. If pairing excludes records, state which ones and how that changes the scope. More runs cannot recover irretrievably lost correspondence.
 
 Saving time cannot waive an explicit editorial request. If it is infeasible, give the constraint, alternative evidence and questions requiring the editor’s decision. If timing or budget is unknown, compare the material and work required without inventing durations.
 
@@ -44,7 +44,7 @@ Seven issues from six papers.
 
 ### 两条路都能走时
 
-把选择落在作者想保留的那句话上。举例说，现有表格按各站分别列出误差，正文却说新方法在同一批记录上更准。若只需报告各站表现，补清样本和指标、撤回配对优势就够了。若核心贡献依赖配对优势，先找两法共有的记录编号与预测输出，有交集才值得计算同一批记录上的差异。这样做会减少可用样本，须交代被排除的对象。连原始对应关系都无法重建时，单纯增加重复运行次数无济于事。
+把选择落在作者想保留的那句话上。举例说，现有表格按各站分别列出误差，正文却说新方法在同一批记录上更准。若只需报告各站表现，补清样本和指标、撤回配对优势就够了。若核心贡献依赖配对优势，先找两法共有的记录编号与预测输出，有交集才值得计算同一批记录上的差异。若配对缩小了样本，交代排除了哪些记录，结论范围如何变化。连原始对应关系都无法重建时，单纯增加重复运行次数无济于事。
 
 若编辑明确要求一项补充，不能用省时替作者免掉它。确实无法执行时，说明约束、可替代的证据和需要编辑确认的部分。未给工期或预算时，用所需材料和额外工作比较代价，不编造时长。
 

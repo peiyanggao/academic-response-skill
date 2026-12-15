@@ -108,6 +108,40 @@ def record(body, ns=W):
 
 
 class Revisions(unittest.TestCase):
+    def test_search_distinguishes_versions_without_joining_them(self):
+        path = record("""<w:p><w:r><w:t>Cost </w:t></w:r>
+        <w:del><w:r><w:delText>72</w:delText></w:r></w:del>
+        <w:ins><w:r><w:t>6</w:t></w:r><w:r><w:t>9</w:t></w:r></w:ins>
+        <w:r><w:t> cents</w:t></w:r></w:p>""")
+        item, = run_cli(dx, path, "--find", "72", "--find", "69",
+                        "--find", "Cost 72 CENTS", "--find", "7269", "--find", "Cost")["matches"]
+        self.assertEqual(item["text"], "Cost 69 cents")
+        self.assertEqual(item["matched_in"], {"72": ["before_changes"], "69": ["current"],
+                                             "Cost 72 CENTS": ["before_changes"],
+                                             "Cost": ["current", "before_changes"]})
+        self.assertFalse(dx.inspect(path, ["7269"])["matches"])
+        self.assertNotIn("matched_in", dx.inspect(path)["matches"][0])
+        run_cli(dx, path, "--find", "", ok=False)
+
+    def test_search_separates_strike_from_tracked_and_hidden_text(self):
+        path = record("""<w:p><w:r><w:t>Cost </w:t></w:r>
+        <w:r><w:rPr><w:strike/></w:rPr><w:t>72</w:t></w:r>
+        <w:r><w:t>69</w:t></w:r><w:r><w:rPr><w:vanish/></w:rPr><w:t>memo</w:t></w:r>
+        <w:r><w:t> cents</w:t></w:r></w:p>""", STRICT)
+        item, = dx.inspect(path, ["72", "69", "7269", "memo", "69memo", "Cost 69 cents"])["matches"]
+        self.assertEqual(item["matched_in"], {"72": ["strike"], "69": ["current"],
+                                             "memo": ["hidden"], "Cost 69 cents": ["without_strikes"]})
+        self.assertEqual(item["without_strikes"], "Cost 69 cents")
+        self.assertFalse(dx.inspect(path, ["7269", "69memo"])["matches"])
+
+    def test_search_tracks_movements_and_prior_strikes(self):
+        path = record("""<w:p><w:moveFrom><w:r><w:t>west</w:t></w:r></w:moveFrom>
+        <w:moveTo><w:r><w:t>east</w:t></w:r></w:moveTo>
+        <w:del><w:r><w:rPr><w:dstrike/></w:rPr><w:delText>old</w:delText></w:r></w:del></w:p>""")
+        item, = dx.inspect(path, ["west", "east", "old", "westeast"])["matches"]
+        self.assertEqual(item["matched_in"], {"west": ["before_changes"], "east": ["current"],
+                                             "old": ["before_strike"]})
+
     def test_direct_marks_and_breaks(self):
         path = record("""<w:p/><w:p><w:r><w:t>One</w:t><w:br/><w:t>Two</w:t><w:tab/></w:r>
         <w:r><w:rPr><w:strike/></w:rPr><w:t>before</w:t></w:r>

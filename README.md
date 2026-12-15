@@ -6,7 +6,7 @@
 
 Get help revising a manuscript after peer review. Start with the editor’s and reviewers’ questions, then identify the evidence that would change your revision plan. Once you confirm what you actually did, the skill can draft a point-by-point reply in English and check it against your manuscript.
 
-**v0.4 is a bilingual development candidate.** It tracks what the author says has changed separately from what the supplied files show. It can trace an estimate to the calculation and software version behind it. The earlier builds remain available for comparison. [Checks and limitations](docs/validation.md#english)
+**v0.4.1 is a bilingual development candidate.** It helps the author decide when a reply is sufficient, which claim would need more evidence and whether the editor still requires action. Word searches distinguish old values from current text. In small paired checks, v0.4 and v0.4.1 received the same scores on new tasks. [Checks and limitations](docs/validation.md#english)
 
 [Skill guide](academic-response/SKILL.md#english) · [Case library](knowledge/README.md#english) · [Contributing and checks](CONTRIBUTING.md#english) · [Contributors](#contributors) · [v0.2 validation build](https://github.com/peiyanggao/academic-response-skill/tree/v0.2-validation)
 
@@ -36,7 +36,7 @@ A subgroup table alone may prompt a request for the direct comparison in the nex
 
 Say that you repeated the calculation and revised the note. Check the matching row against the same run before claiming the entire table is current. If a statement about a software default would change the explanation, trace the archived call to the version and branch it used. Keep the verified result even if its historical cause is still unknown.
 
-Two optional, local Python tools work from the skill directory. [Find Word evidence](academic-response/references/verification.md#english) with `python3 scripts/docx_evidence.py revision.docx --find "term"`. [Check rounded percentages](academic-response/references/statistics.md#english) with `python3 scripts/percentage_counts.py 4.8 10000 4.7 10100`. Use this second command only for unweighted integer counts rounded to nearest. Both tools print results to the terminal. Use narrow searches and keep sensitive output private.
+Two optional, local Python tools work from the skill directory. [Find Word evidence](academic-response/references/verification.md#english) with `python3 scripts/docx_evidence.py revision.docx --find "term"`. Read `matched_in` to see where each term occurs. [Check rounded percentages](academic-response/references/statistics.md#english) with `python3 scripts/percentage_counts.py 4.8 10000 4.7 10100`. Use this second command only for unweighted integer counts rounded to nearest. Both tools print results to the terminal. Use narrow searches and keep sensitive output private.
 
 ### Use locally
 
@@ -48,7 +48,7 @@ Run the following commands from the repository root to check the project and bui
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4-dev.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.1-dev.zip
 ```
 
 The ZIP contains 14 runtime files, including the two optional helpers. Both use only the Python standard library. Text-only consultations require no scripts. Choose a new filename if an existing ZIP has different contents. Earlier evaluation scores apply to the original frozen builds.
@@ -74,7 +74,7 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 给准备修回论文的作者。先读清审稿人和编辑在问什么，再判断哪条证据会改变修订方案。作者确认实际完成的工作后，技能可以起草英文逐点回复，核对回信和稿件是否一致。
 
-**v0.4 是双语开发候选版。** 逐处区分作者确认的修改和实际文件能证明的内容，支持从估计值追到算法与软件版本。保留旧版对照。[查看检查结果与局限](docs/validation.md#中文)
+**v0.4.1 是双语开发候选版。** 协助作者判断现有答复是否足够、保留哪句结论才需补证、编辑还有哪些明确要求。检索 Word 时区分旧值与现行文字。小规模配对检查中，v0.4 和 v0.4.1 在新题上逐题同分。[查看检查结果与局限](docs/validation.md#中文)
 
 [技能入口](academic-response/SKILL.md#中文) · [案例知识库](knowledge/README.md#中文) · [开发与检查](CONTRIBUTING.md#中文) · [贡献者](#贡献者) · [v0.2 验证版](https://github.com/peiyanggao/academic-response-skill/tree/v0.2-validation)
 
@@ -104,7 +104,7 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 先说明已重算并修订表注。用同一次运行的输出核对相应表行后，再确认整张表已同步。如果软件默认值会改变解释，从当时的调用追到配套版本和实际执行分支。即使无法还原历史成因，也保留已经核实的结果。
 
-两个可选的本地 Python 工具均从技能目录运行。用 `python3 scripts/docx_evidence.py revision.docx --find "term"` [定位 Word 证据](academic-response/references/verification.md#中文)。用 `python3 scripts/percentage_counts.py 4.8 10000 4.7 10100` [核查舍入后的百分比](academic-response/references/statistics.md#中文)，后者仅适用于按最近值舍入的未加权整数计数。两者都在终端显示结果，按需缩小检索范围，妥善保管敏感输出。
+两个可选的本地 Python 工具均从技能目录运行。用 `python3 scripts/docx_evidence.py revision.docx --find "term"` [定位 Word 证据](academic-response/references/verification.md#中文)，查看 `matched_in` 了解每个检索词命中了哪种文字。用 `python3 scripts/percentage_counts.py 4.8 10000 4.7 10100` [核查舍入后的百分比](academic-response/references/statistics.md#中文)，后者仅适用于按最近值舍入的未加权整数计数。两者都在终端显示结果，按需缩小检索范围，妥善保管敏感输出。
 
 ### 本地使用
 
@@ -116,7 +116,7 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4-dev.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.1-dev.zip
 ```
 
 ZIP 包含 14 个运行文件，含两个仅使用 Python 标准库的可选工具。纯文字咨询无需运行脚本。已有同名包的内容不同会停止，开发时请另取输出文件名。早期评估分数仅对应当时冻结的版本。

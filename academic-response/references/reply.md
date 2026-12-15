@@ -25,7 +25,7 @@ For a direct question about an unknown action, answer the supported part and say
 
 ### Write paragraphs the reader can verify
 
-Keep the original numbering. Lead with the answer, explain the evidence and its scope, then state what changed and where. When shortening, cut repeated thanks and general assurances first. Preserve the original and corrected values when requested, the reason if established, the location and any limitation that changes the interpretation. A single numerical correction may need only the correction and its location.
+Keep the original numbering. Lead with the answer, explain the evidence and its scope, then state what changed and where. When shortening, cut repeated thanks and general assurances first. Keep the action already taken next to any remaining condition. Preserve the original and corrected values when requested, the reason if established, the location and any limitation that changes the interpretation. A single numerical correction may need only the correction and its location.
 
 | Available material | How to write the reply |
 |---|---|
@@ -101,7 +101,7 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 
 ### 写出让对方能核实的段落
 
-沿用原编号。先直接回答，解释证据能支持到哪里，再写改了什么、在哪里。压缩时先删重复致谢和笼统保证，保留对方要核对的新旧值、有证据的原因、修改位置及影响解读的限制。对方只纠正一个数字时，一句更正和位置就够了。
+沿用原编号。先直接回答，解释证据能支持到哪里，再写改了什么、在哪里。压缩时先删重复致谢和笼统保证，把已经做的事和仍须满足的条件放在一起。保留对方要核对的新旧值、有证据的原因、修改位置及影响解读的限制。对方只纠正一个数字时，一句更正和位置就够了。
 
 | 手里的材料 | 可以怎样写 |
 |---|---|

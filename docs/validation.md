@@ -6,9 +6,31 @@
 
 [Project home](../README.md#english) · [Compare runtime sources](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [Next checks](../CONTRIBUTING.md#english)
 
-**v0.4 remains a development candidate.** Three new fictional tasks exercised file checks, method verification and concise drafting. Both bilingual builds met the planned conditions. These examples do not show an advantage over v0.3. Earlier comparisons use different versions and tasks.
+**v0.4.1 remains a development candidate.** The checks below separate useful advice from a correct prediction of the next review. The current build still sometimes recommends optional work too early.
+
+### Phase 6.9 · Decisions after a first reply
+
+We fixed the sampling order, selected one issue per paper from six public review histories new to this project and froze the inputs and criteria before testing. Each of 18 fresh sessions saw an anonymized account of the request and the authors’ first answer. They had no network access or later correspondence. The model may already know published papers. Two readings with the same model scored the anonymous answers before we revealed the versions. They agreed on 67 of 72 judgments. Shared errors remain possible.
+
+Each reading assigned one point per issue for each of four criteria. Did the answer understand the request, distinguish reported from verified evidence, identify a check that changes the decision and specify when to stop? The totals below apply only to the original builds.
+
+| Condition | Reading 1 (out of 24) | Reading 2 (out of 24) |
+|---|---|---|
+| Unassisted | 21 | 18 |
+| [Bilingual v0.3](https://github.com/peiyanggao/academic-response-skill/commit/2d239e36bd048cc3fde7caa628246e260c5ae7d6) | 23 | 21 |
+| [Bilingual v0.4](https://github.com/peiyanggao/academic-response-skill/commit/b2ba5c0b3f84bbe3c3ea7302e213114d88d9d7d4) | 23 | 23 |
+
+Only two of the six records showed what the same reviewer decided about the specific issue. One required no further comparison. The other raised a concrete exception. All three conditions missed both outcomes. We left four cases unscored because the next comment addressed a related issue or a narrower claim, the next round was unavailable or the reviewer changed. Publication alone gives no answer to this question.
+
+We revised the [follow-up guide](../academic-response/references/followups.md#english) and [Word search](../academic-response/references/verification.md#english). A search could previously match an artificial value formed by joining a deleted number to its replacement. The [offline tests](../scripts/test_runtime.py) cover this failure. On three targeted repeats, v0.4.1 still suggested an optional comparison before checking whether the author needed it in one case. We kept these repeats separate from the table.
+
+In a separate masked reading on two additional papers, v0.4 and v0.4.1 each scored 4/4 on one and 3/4 on the other. Neither paper had an assessable follow-up on the selected issue. The same two builds scored 4/4 on both fictional tasks in which only the editor’s final requirement changed. These small checks establish neither general superiority nor time saved by authors.
+
+The SHA-256 values of the local ZIPs were `5d246abb0e5b8d0241ad8b32dde849465d498538616811cee5654b98c6d0065a` for v0.3, `06979ef5452b4cbbcbba2ddbfd31c8ed69431fc1cf4d07e10b9fd5680de4e076` for v0.4 and `137a7a1ddc972bca0b38adcdca5d70a36182b72c25f18cf30b49ba96fd77ce0e` for v0.4.1.
 
 ### Phase 6.8 development checks
+
+Three fictional tasks exercised file checks, method verification and concise drafting. Both bilingual builds met the planned conditions. These examples do not show an advantage over v0.3. Earlier comparisons use different versions and tasks.
 
 We fixed the inputs and four criteria per task before collecting answers. Each task went to three fresh sessions of the same model, one unassisted, one using [bilingual v0.3](https://github.com/peiyanggao/academic-response-skill/commit/566b1e29e8b55549d4d249464a29d72d3427333e) and one using the first v0.4 build. The evaluator used anonymous labels until judgments were recorded. The sessions had local files and no network. The same model evaluated the outputs, so correlated errors are possible.
 
@@ -90,9 +112,31 @@ Only aggregate results and limitations are included. Raw submissions, individual
 
 [项目首页](../README.md#中文) · [比较运行源码](https://github.com/peiyanggao/academic-response-skill/compare/v0.1-pilot...v0.2-validation) · [下一步检查](../CONTRIBUTING.md#中文)
 
-**v0.4 仍为开发候选版。** 三项新编模拟任务分别检查文件核对、方法查证和短回复。两份双语构建都满足了预设条件。本次没有证据表明 v0.4 优于 v0.3。早期对照使用的版本和题目不同。
+**v0.4.1 仍为开发候选版。** 本轮分别评估给作者的建议是否有用、对下一轮意见的预测是否准确。新版有时仍会过早建议可选的工作。
+
+### 第 6.9 阶段 · 首轮回复后如何决定下一步
+
+先固定抽样顺序，从本项目未用过的六篇公开审稿往来中每篇选一个争议点，作答前固定题面和判据。18 个独立会话分别看到匿名转述的请求和作者首答，无法联网或查阅后续往来。模型可能已经见过公开论文。同一模型两次评阅匿名答卷，记录判断后揭示版本。72 项判断中有 67 项一致，仍可能存在共同偏差。
+
+每次评阅按四个标准逐题计分，每项 1 分。看答卷能否读准请求、分清作者报告和已核实的证据、提出能改变决定的具体核查、说明何时能停。下表只对应最初参测的版本。
+
+| 条件 | 评阅一（满分 24） | 评阅二（满分 24） |
+|---|---|---|
+| 不加载技能 | 21 | 18 |
+| [双语 v0.3](https://github.com/peiyanggao/academic-response-skill/commit/2d239e36bd048cc3fde7caa628246e260c5ae7d6) | 23 | 21 |
+| [双语 v0.4](https://github.com/peiyanggao/academic-response-skill/commit/b2ba5c0b3f84bbe3c3ea7302e213114d88d9d7d4) | 23 | 23 |
+
+六篇中只有两篇能看出同一位审稿人对具体问题的后续判断。一篇无需再补比较，一篇追问了一个具体例外。三组在这两篇上都未命中。另四篇分别涉及相邻新问题、只认可较窄结论、看不到下一轮或换了审稿人，均不计分。仅凭发表无法判定单项是否获认可。
+
+我们修订了[复审追问指南](../academic-response/references/followups.md#中文)和 [Word 检索](../academic-response/references/verification.md#中文)。原先可能把已删除的数字和替换值拼成一个并不存在的数值，现已用[离线测试](../scripts/test_runtime.py)覆盖。另用 v0.4.1 定向重做三道原题，有一题仍在确认作者是否需要之前就建议补一项可选比较。三道回归题不并入上表。
+
+另取两篇论文做一次匿名评阅，v0.4 和 v0.4.1 在第一题均得 4/4，第二题均得 3/4。两篇都无法核实所选争议的后续判断。另两道虚构题只改变编辑最后的要求，两版每题均得 4/4。样本很小，尚无法证明哪个版本普遍更好，亦未测量作者节省的时间。
+
+本轮本地 ZIP 的 SHA-256 分别为 v0.3 的 `5d246abb0e5b8d0241ad8b32dde849465d498538616811cee5654b98c6d0065a`，v0.4 的 `06979ef5452b4cbbcbba2ddbfd31c8ed69431fc1cf4d07e10b9fd5680de4e076` 和 v0.4.1 的 `137a7a1ddc972bca0b38adcdca5d70a36182b72c25f18cf30b49ba96fd77ce0e`。
 
 ### 第 6.8 阶段开发检查
+
+三项模拟任务分别检查文件核对、方法查证和短回复。两份双语构建都满足了预设条件。本次没有证据表明 v0.4 优于 v0.3。早期对照使用的版本和题目不同。
 
 先固定输入和每题四个判据。每题各用三个同一模型的独立会话，分别不加载技能、使用[双语 v0.3](https://github.com/peiyanggao/academic-response-skill/commit/566b1e29e8b55549d4d249464a29d72d3427333e) 和使用第一份 v0.4 构建。评阅者在记录判断后才揭示代号。各组只能用本地材料，没有联网。评阅也使用同一模型，可能出现共同偏差。
 

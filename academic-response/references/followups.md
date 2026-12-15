@@ -4,9 +4,16 @@
 
 ## English
 
-Compare the same reviewer’s original question with the actual previous reply. Identify what would count as a satisfactory answer. Check whether the reply answers directly, whether the evidence distinguishes the competing explanations and whether the revised manuscript lets readers see this. A list of actions may leave the relevance of the findings unclear.
+**Reconstruct the exchange first.** Match each comment to the response that addresses it. Check the decision date, quoted requests and references to earlier replies. A combined PDF may start with the latest letter, include a transfer or quote an old report twice. Treat page order, version labels and reviewer numbers as clues. If the chronology or reviewer identity is uncertain, say which link is missing. Do not attribute a later view to a particular person without support.
 
-**When asked to predict**, choose the single gap most likely to change the conclusion or response. Look for an overlooked subject, an untested comparator, a limitation exposed by the reply or a conflicting manuscript sentence. Write one likely reviewer question. Explain why it matters, where to check first and which result would answer it. Label it as a forecast and keep it out of the letter’s list of actual requests. If no specific gap remains, explain why further substantive questioning is unlikely and offer one final location to verify. Avoid adding experiments just to create a question.
+### Decide whether a substantive gap remains
+
+1. **What did the reviewer ask for?** Separate each required answer from examples and permitted alternatives. Name the action already taken and the part it resolves. If the author asked for just one prediction, check all parts internally before choosing.
+2. **What claim remains?** Read the revised claim alongside the original concern. If an accepted alternative or a narrower conclusion already answers it, check where the change should be visible. Test whether any echo of the stronger claim survives in the abstract, figure captions or reply. Keep an explicit editorial requirement in force.
+3. **What evidence could overturn that judgment?** Check the most informative record. If a reply promises coverage of “all” cases, look for an exclusion, fixed value or untested condition. State what an exception would change. If you have not seen the record, leave the exception open.
+4. **Where should the author stop?** If a specific gap remains, predict one question and say why it matters. Otherwise say that further substantive work looks unlikely and give one final check. A missing illustration or an optional invitation to add detail may need only a pointer. Keep predictions out of the list of actual requests.
+
+**Example.** A reviewer permits either a comparison on the same records or removal of a superiority claim. If the claim has been withdrawn throughout, verify the revised figure legend and stop. If the editor separately requests the comparison, locate the paired records or explain their absence and ask whether a narrower account is acceptable.
 
 ### Contrasting cases
 
@@ -20,13 +27,22 @@ These retrospective summaries help distinguish situations. They give no probabil
 | Code provided | Trace a disputed figure back to executable steps. After the repository link in D05.3, the reviewer requested versions, inputs and portable paths. In D16.4 the reviewer accepted relative paths, a startup script and instructions even without the suggested tool. |
 | A definition added | Could the definition itself change the appropriate comparator? After the authors in D14.4 described the background set, the reviewer asked about using only what the platform could measure. |
 
-**When the next letter has arrived**, state what was answered last time and what is new or still being requested. Answer similar comments from different reviewers separately. General approval leaves individual issues open. A separate layout suggestion alone need not trigger another run of an accepted analysis.
+### Read the next letter on its own terms
+
+Record the speaker, issue and requested action separately. The same reviewer can raise a new issue. Another reviewer can continue an old one. Preserve the original number and the current number if they differ. Distinguish explicit acceptance of a specific answer, a remaining substantive request, an optional wording change and a general assessment. Acknowledgment of a file, silence or later publication leaves acceptance of that item unknown.
 
 ## 中文
 
-先把同一位审稿人的原问题与上次实际回答放在一起。找出对方据以判断“可以了”的具体条件。依次核对回复是否正面回答、现有证据能否区分争议中的解释、修订稿是否让读者也看得出来。只说做了什么，未必说明结果解决了哪个疑虑。
+**先还原往来顺序。** 把每条意见和实际回应它的答复配对，核对决定信日期、引述的原问题和对上轮信件的回指。合并 PDF 可能先放最新来信，夹有转投前的记录，或重复引用旧报告。页序、版本号和审稿人编号都只是线索。顺序或身份不清时说明缺了哪一环，不替某位审稿人认领后续意见。
 
-**作者要预判时**，只挑最可能改变结论或处理方式的一处。优先找原问题中被跳过的对象、未经验证的对照、答复自己暴露出的限制，或与解释冲突的稿件原句。用审稿人可能会问的一句话表述，再说明为什么、先查哪里、什么结果足以回答。标明是预测，不把预判写进回信当成新要求。没有具体缺口时可判断该项大概不会再有实质追问，给出依据和最后一处可核验的位置。别为凑问题另加实验。
+### 判断是否还有实质缺口
+
+1. **对方要什么？** 将逐项必答的请求与举例、允许的替代方案分开。说明作者已经做了什么、解决了哪一部分。作者只要一个预判时，先在内部核对各项，再选最关键的一项。
+2. **现在还主张什么？** 把修订后的结论和原疑虑放在一起。若已允许的替代方案或收窄结论已足够，先核对改动应出现的位置。查看摘要、图注和回信是否还保留更强的说法。编辑明确要求的工作仍须处理。
+3. **什么证据会改变判断？** 优先查最有判别力的一处。回复说“都涵盖”时，查有无被排除的对象、固定值或未验证的条件，说明有例外会如何影响判断。未见材料时不预设存在例外。
+4. **作者何时能停？** 还有具体缺口时，预判一句最可能的追问，说明它为什么重要。证据已够时，可以判断不大可能再要求实质补证，给最后一处核对位置。未找到图示或对方允许自愿补充时，可能只需指明出处。预测不写进实际要求清单。
+
+**示例。** 审稿人允许用同一批记录做对比，也允许撤回优越性主张。若已全文撤回，最后核实图例就可停。若编辑另行明确要求对比，应查配对记录。确实无法取得时，说明原因并请编辑判断能否接受范围更窄的表述。
 
 ### 对照案例
 
@@ -40,4 +56,6 @@ These retrospective summaries help distinguish situations. They give no probabil
 | 提供了代码 | 从一张被质疑的图反推可执行步骤。D05.3 给出仓库后，复审要求版本、输入与可移植路径。D16.4 通过相对路径、启动脚本与说明解决操作障碍，未采用建议工具也获认可。 |
 | 补充了方法定义 | 检查补充的信息本身有没有改变合理的比较对象。D14.4 解释背景集合后，复审改问是否应使用平台可测的集合。 |
 
-**已有复审来信时**，明确上次回答了哪一点、这次新增或仍坚持什么。不同审稿人的相近问题分别回复，不把整轮肯定理解成某个争议已解决，也不因另提排版建议就重做获认可的分析。
+### 收到新信后按实际要求处理
+
+分开记录发言人、争议对象和要求的行动。同一位审稿人可以另起新问题，另一位审稿人也可以接续旧问题。编号改变时保留前后编号。分清对具体答复的明确认可、仍需实质补证、可选文字建议和整轮评价。仅确认收到附件、没再提及或论文后来发表，都不足以确认单项获认可。

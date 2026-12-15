@@ -30,7 +30,9 @@ Separate the published run, the revision and the explanation of any difference. 
 
 Distinguish tracked deletions, inserted text, manual strikethrough, line breaks and live wording. For a local search from the skill directory, run `python3 scripts/docx_evidence.py "revision.docx" --find "term"`. Repeat `--find` for alternatives. The [read-only helper](../scripts/docx_evidence.py) reports body paragraphs and physical table, row and cell positions in XML order, counting from one. Match each item to the right document and table heading. Never invent page numbers.
 
-`text` omits directly marked hidden, deleted and moved-out content. `without_strikes` additionally omits directly struck text as a candidate reading. Inspect `spans` for the actual marks. Manual strikethrough can be intentional. Confirm the rendered document if formatting matters or the helper warns. Styles, fields, headers, notes, drawings and merged cells can require separate inspection. An empty search cannot establish absence. Avoid printing the full file when a narrow search suffices.
+With `--find`, read `matched_in` for each term before flagging an old value. `current` identifies unstruck text after tracked changes. `before_changes` locates it in the reading before tracked edits in a revised paragraph. `strike` and `before_strike` locate manually struck text in the corresponding reading. `hidden` identifies a directly hidden span. A hit only in `without_strikes` joins text across a manual strike and needs review. The two readings describe marks in this file. They cannot recover a separate earlier draft.
+
+`text` omits directly hidden, deleted and moved-out content but keeps manual strikes. Read `spans` to check the marks. A manual strike can be intentional and remains after accepting tracked edits. Verify the rendered page if formatting matters. Styles, fields, headers, notes, drawings and merged cells may need separate inspection. A search with no hits leaves open whether the term occurs elsewhere. Limit the search to relevant terms.
 
 ### Access, execution and reproduction
 
@@ -70,7 +72,9 @@ Fourteen presentation issues from ten papers, plus examples D04.2 and D16.2 on c
 
 区分跟踪删除、插入、手工删除线、换行和保留的文字。在技能目录可运行 `python3 scripts/docx_evidence.py "revision.docx" --find "term"`，多次指定 `--find` 检索多个候选词。[只读工具](../scripts/docx_evidence.py)按 XML 顺序从 1 起标出正文段落及物理表、行、单元格位置。对应到正确的文件和表头，不能自行编造页码。
 
-`text` 略过直接标记为隐藏、删除和移出的文字。`without_strikes` 再略去直接加删除线的部分，仅供判断。用 `spans` 查看实际标记。手工删除线可能有意保留。格式影响判断或工具提示局限时核对渲染页。样式、域、页眉、注释、图形及合并单元格可能要另查。检索无结果不能证明全文没有。按需检索，避免输出整份文件。
+用 `--find` 查旧值时，先看 `matched_in` 里每个词的命中位置。`current` 指按跟踪修订更新后未加删除线的文字。`before_changes` 指有修订的段落中，按变更前状态读取的文字。`strike` 和 `before_strike` 分别标出两种读法中的手工删除线。`hidden` 表示直接标为隐藏的片段。仅在 `without_strikes` 命中，说明跳过手工删除线再拼接才匹配，须复核。这些读法都依据本文件的标记，无法还原另一份历史稿。
+
+`text` 略过直接标为隐藏、删除和移出的文字，保留手工删除线。用 `spans` 查看实际标记。作者可能有意保留删除线，接受跟踪修订后它仍会存在。格式影响判断时核对渲染页。样式、域、页眉、注释、图形及合并单元格可能要另查。检索无结果不能证明全文没有。按需检索，避免输出整份文件。
 
 ### 可获得、可运行、可重建
 

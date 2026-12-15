@@ -1,5 +1,6 @@
 """Locate body text and direct revision marks in a DOCX. / 在 DOCX 正文中定位文字与直接修订标记。"""
 import argparse
+from itertools import groupby
 import json
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -11,6 +12,36 @@ NAMESPACES = ("http://schemas.openxmlformats.org/wordprocessingml/2006/main",
 MARKS = {"ins": "added", "moveTo": "moved_in", "del": "deleted", "moveFrom": "moved_out"}
 BREAKS = {"br": "\n", "cr": "\n", "tab": "\t", "noBreakHyphen": "\u2011"}
 REMOVED = {"deleted", "moved_out"}
+INSERTED = {"added", "moved_in"}
+
+
+def find_terms(spans, terms):
+    """Search each reading separately. / 分开检索修订前后的文字。"""
+    views = {}
+
+    def add(name, text):
+        views.setdefault(name, []).append(text.casefold())
+
+    def project(skip, plain, struck):
+        visible = (part for part in spans if skip.isdisjoint(part["marks"]))
+        for strike, parts in groupby(visible, key=lambda p: "strike" in p["marks"]):
+            add(struck if strike else plain, "".join(p["text"] for p in parts))
+
+    # Never join deleted and inserted text into an artificial match.
+    # 不拼接互相替换的文字，手工删除线单独标明。
+    project(REMOVED | {"hidden"}, "current", "strike")
+    if any((REMOVED | INSERTED).intersection(p["marks"]) for p in spans):
+        project(INSERTED | {"hidden"}, "before_changes", "before_strike")
+    for part in spans:
+        if "hidden" in part["marks"]:
+            add("hidden", part["text"])
+
+    hits = {}
+    for term, folded in terms.items():
+        labels = [name for name, chunks in views.items() if any(folded in s for s in chunks)]
+        if labels:
+            hits[term] = labels
+    return hits
 
 
 def body_xml(path):
@@ -33,7 +64,9 @@ def body_xml(path):
 
 def inspect(path, terms=()):
     w, body = body_xml(path)
-    terms = [s.casefold() for s in terms]
+    terms = {s: s.casefold() for s in terms}
+    if any(not s.strip() for s in terms):
+        raise ValueError("Enter a nonempty search term. / 请输入非空检索词。")
     items, warnings = [], set()
     counters = {"p": 0, "tbl": 0}
 
@@ -87,10 +120,17 @@ def inspect(path, terms=()):
 
         projected = join(REMOVED | {"hidden"})
         unstruck = join(REMOVED | {"hidden", "strike"})
-        choices = (projected, unstruck, join(set()), join({"added", "moved_in"}))
-        if terms and not any(t in val.casefold() for t in terms for val in choices):
-            return
         entry = {"paragraph": counters["p"], "text": projected}
+        if terms:
+            hits = find_terms(spans, terms)
+            if projected != unstruck:
+                cleaned = unstruck.casefold()
+                for term, folded in terms.items():
+                    if folded in cleaned and "current" not in hits.get(term, ()):
+                        hits.setdefault(term, []).append("without_strikes")
+            if not hits:
+                return
+            entry["matched_in"] = hits
         if cell:
             entry["table_row_cell"] = list(cell)
         if projected != unstruck:
