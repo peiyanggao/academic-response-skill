@@ -40,13 +40,15 @@ Two optional, local Python tools work from the skill directory. [Find Word evide
 
 ### Use locally
 
+The Chinese display name is **回复学术审稿意见skill**. Use `academic-response` as the skill identifier in both languages.
+
 Copy the entire `academic-response/` directory into the skills directory of a tool that supports `SKILL.md`. Keep `agents/` and `references/` in place. To read an example first, open the [point-by-point reply guide](academic-response/references/reply.md#english).
 
 Run the following commands from the repository root to check the project and build a ZIP of the runtime files. Routine checks use Git and the Python 3 standard library. They require no papers, API keys or model calls.
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4-dev.zip
 ```
 
 The ZIP contains 14 runtime files, including the two optional helpers. Both use only the Python standard library. Text-only consultations require no scripts. Choose a new filename if an existing ZIP has different contents. Earlier evaluation scores apply to the original frozen builds.
@@ -106,13 +108,15 @@ PDFs, candidate lists, independent evaluation questions, raw answers, scoring ma
 
 ### 本地使用
 
+中文显示名为 **回复学术审稿意见skill**。中英文均使用 `academic-response` 作为技能标识。
+
 将 `academic-response/` 整个目录放到支持 `SKILL.md` 的工具所使用的技能目录，保留 `agents/` 和 `references/` 结构。只想浏览内容时，可以先看[逐点回复核查指南](academic-response/references/reply.md#中文)。
 
 在项目根目录运行以下命令即可检查并生成包含运行文件的 ZIP。常规检查需要 Git 和 Python 3，使用标准库，无需下载论文、配置 API 密钥或调用模型。
 
 ```sh
 python3 -B scripts/check_repo.py
-python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4.zip
+python3 -B scripts/build_skill.py --zip dist/academic-response-v0.4-dev.zip
 ```
 
 ZIP 包含 14 个运行文件，含两个仅使用 Python 标准库的可选工具。纯文字咨询无需运行脚本。已有同名包的内容不同会停止，开发时请另取输出文件名。早期评估分数仅对应当时冻结的版本。
