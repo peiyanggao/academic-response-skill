@@ -82,6 +82,6 @@ Pushes to `main` use the same inventory checks with `--staged`. They run the sou
 
 ### Refreshing the README chart
 
-The [workflow](../.github/workflows/check.yml) runs daily at 05:35 Pacific time. The [GitHub stargazers endpoint](https://docs.github.com/en/rest/activity/starring#list-stargazers) provides dates for current stars. The chart groups them by UTC day and excludes removed stars. The workflow publishes only [the SVG](stars.svg), with no usernames or account identifiers. It skips repeat runs for the same UTC date and count. If `main` moves before publication, the write fails safely.
+The [workflow](../.github/workflows/check.yml) is scheduled daily at 15:17 UTC. GitHub may start it later when the queue is busy. The [GitHub stargazers endpoint](https://docs.github.com/en/rest/activity/starring#list-stargazers) provides dates for current stars. The chart groups them by UTC day and excludes removed stars. The workflow publishes only [the SVG](stars.svg), with no usernames or account identifiers. It skips repeat runs for the same UTC date and count. If `main` moves before publication, the write fails safely.
 
 To refresh on demand, open **Actions → Check development build → Run workflow** on `main` and select **Refresh only the README star chart on main**. For a local preview, sign in to GitHub CLI with read access and run `python3 -B scripts/update_stars.py`.
