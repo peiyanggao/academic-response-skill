@@ -1,0 +1,65 @@
+name: Check development build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+    branches: [main]
+  schedule:
+    - cron: '35 5 * * *'
+      timezone: America/Los_Angeles
+  workflow_dispatch:
+    inputs:
+      refresh_stars:
+        description: Refresh only the README star chart on main
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify repository
+    if: github.event_name != 'schedule' && (github.event_name != 'workflow_dispatch' || !inputs.refresh_stars)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out sources
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check source and package inventories on push
+        if: github.event_name == 'push'
+        run: python3 -B scripts/check_repo.py --staged --paths-and-sizes
+      - name: Check the case library and build the skill package
+        if: github.event_name != 'push'
+        run: python3 -B scripts/check_repo.py --staged
+
+  update_stars:
+    name: Refresh the README star chart
+    if: >-
+      github.repository == 'peiyanggao/academic-response-skill' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_stars))
+    permissions:
+      contents: write
+    concurrency:
+      group: refresh-readme-stars
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the chart and its generator
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts/update_stars.py
+            docs/stars.svg
+          sparse-checkout-cone-mode: false
+      - name: Publish the daily star count
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/update_stars.py --publish

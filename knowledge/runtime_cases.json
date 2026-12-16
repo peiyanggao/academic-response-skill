@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "papers": [
+    {"code": "D01", "doi": "10.1038/s41592-024-02472-7", "issues": [1, 2, 3, 4], "disciplines": ["医学", "工程"], "discipline_basis": "provisional"},
+    {"code": "D02", "doi": "10.1038/s41592-025-02595-5", "issues": [1, 2, 3, 4], "disciplines": ["计算机科学", "生命科学"], "discipline_basis": "provisional"},
+    {"code": "D03", "doi": "10.1038/s43587-025-00951-w", "issues": [1, 2, 3, 4], "disciplines": ["医学"], "discipline_basis": "provisional"},
+    {"code": "D04", "doi": "10.1038/s41551-023-01062-w", "issues": [1, 2, 3, 4], "disciplines": ["医学", "工程"], "discipline_basis": "provisional"},
+    {"code": "D05", "doi": "10.1038/s41586-022-05522-2", "issues": [1, 2, 3, 4], "disciplines": ["公共卫生", "统计学"], "discipline_basis": "provisional"},
+    {"code": "D06", "doi": "10.1038/s41588-025-02360-6", "issues": [1, 2, 3, 4], "disciplines": ["遗传学", "统计学"], "discipline_basis": "provisional"},
+    {"code": "D07", "doi": "10.1038/s41591-025-04075-x", "issues": [1, 2, 3, 4], "disciplines": ["医学"], "discipline_basis": "provisional"},
+    {"code": "D08", "doi": "10.1038/s41591-026-04514-3", "issues": [1, 2, 3, 4], "disciplines": ["医学", "药学"], "discipline_basis": "provisional"},
+    {"code": "D09", "doi": "10.1038/s41586-023-06555-x", "issues": [1, 2, 3, 4], "disciplines": ["医学", "计算机科学"], "discipline_basis": "provisional"},
+    {"code": "D10", "doi": "10.1038/s41588-023-01583-9", "issues": [1, 2, 3, 4], "disciplines": ["遗传学", "统计学"], "discipline_basis": "provisional"},
+    {"code": "D11", "doi": "10.1038/s41591-026-04338-1", "issues": [1, 2, 3, 4], "disciplines": ["医学", "公共卫生"], "discipline_basis": "provisional"},
+    {"code": "D12", "doi": "10.1038/s41591-026-04206-y", "issues": [1, 2, 3, 4], "disciplines": ["医学", "统计学"], "discipline_basis": "provisional"},
+    {"code": "D13", "doi": "10.1038/s41588-022-01062-7", "issues": [1, 2, 3, 4], "disciplines": ["遗传学", "统计学"], "discipline_basis": "provisional"},
+    {"code": "D14", "doi": "10.1038/s43587-026-01163-6", "issues": [1, 2, 3, 4], "disciplines": ["医学", "生命科学"], "discipline_basis": "provisional"},
+    {"code": "D15", "doi": "10.1038/s41591-026-04606-0", "issues": [1, 2, 3, 4], "disciplines": ["医学", "公共卫生"], "discipline_basis": "provisional"},
+    {"code": "D16", "doi": "10.1038/s41586-024-08334-8", "issues": [1, 2, 3, 4], "disciplines": ["生命科学", "计算机科学"], "discipline_basis": "provisional"}
+  ]
+}
