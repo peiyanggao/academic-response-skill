@@ -10,7 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "academic-response"
-VERSION = "1.0"
+VERSION = "1.0.1"
 INDEX = SKILL / "references" / "sources.md"
 CONTEXTS = INDEX.with_name("contexts.json")
 TOPICS = dict(zip("ABCDEFG", (

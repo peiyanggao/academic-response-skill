@@ -43,6 +43,18 @@ When the author asks if a reply is ready, [check the evidence](decision.md#engli
 
 **Check the scope of a deletion.** Suppose a reviewer writes, “You said you removed the claim that your method is the fastest, but I still see it.” Compare the version reviewed with the current draft. A reference to another study may use “fastest” legitimately. A caption claiming “no alternative is quicker” may preserve the disputed claim. If the author confirms that only the abstract changed, a partial reply could read “We removed the speed claim from the abstract. The caption still makes that comparison.” Check the evidence for the caption before offering a correction. If both changes are confirmed, name both locations. See [R96 and R98](patterns.md#english).
 
+### Show manuscript edits inline
+
+Show the passage under the relevant point in the manuscript language. Strike through deletions and bold additions directly in the sentence, outside code blocks. Mark only what changed. Keep spaces outside the markers, adding separation if a punctuation edit fails to render. Respect explicit requests for clean text or a specific journal format.
+
+Suppose the draft says “We successfully analyzed 120 records.” The author confirms that 114 records were analyzed after screening. Label the edit as proposed until the author confirms the change or you verify it in the manuscript.
+
+Revised text (proposed)
+
+We ~~successfully~~ analyzed ~~120~~ **114** records **after screening**.
+
+Read once without the deletions to check the revision, then without the additions to recover the original. Bold an entirely new sentence in full. If the original for a replacement is missing, label any suggested wording as proposed and leave it unmarked. Ask for the original only if an exact comparison is needed.
+
 ### Write paragraphs the reader can verify
 
 If one disputed number blocks the answer, label the usable text as a partial reply outside the copyable paragraph. Ask the author for the decisive record under the same point number. A request for the current status can be answered fully even while the next decision is pending. Never add an internal question or placeholder to the submission text.
@@ -144,6 +156,18 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 **核对改了哪一层关系。** 虚构原句“甲引起乙，进而导致丙”。若对方质疑甲是否引起乙，只把后半句改成“进而可能导致丙”，前半句的质疑仍未回应。证据只能支持甲与乙相关时，写“甲与乙相关”。另核关于丙的证据再决定是否保留。
 
 **核实撤回主张的范围。** 假设复审意见是“你们说撤回了速度最快的说法，我怎么还看得到？”先对照当时送审稿和当前稿。介绍前人研究时可能仍需使用“最快”。图注即使改成“没有其他方案更快”，同一主张仍在。若作者确认只改了摘要，可先答“我们已在摘要删去关于速度的主张。图注仍保留这项比较。”先核图注依据再提改法。确认两处已改时才在回信中列出两处。可查 [R96 和 R98](patterns.md#中文)。
+
+### 在原句中标出论文改动
+
+在对应意见下用论文原文的语言展示修改。只给删去的部分加删除线，只把新增部分加粗，直接在句中显示，不放进代码块。空格留在标记外。单改标点时，必要时用空格隔开标记，确保格式生效。若作者明确要求净稿或期刊另有格式要求，按其要求交付。
+
+假设原句为“我们成功分析了 120 份记录。”作者确认筛选后实际分析了 114 份记录。尚未确认修改已写入论文时，标为拟改。
+
+Revised text（拟改）
+
+我们~~成功~~分析了 ~~120~~ **114** 份**通过筛选的**记录。
+
+略去删除线部分应读出改后句，略去粗体部分应还原原句。整句新增时，整句加粗。若要替换的原句缺失，先给不带标记的建议稿，需要精确对照时再索取原句。
 
 ### 写出让对方能核实的段落
 

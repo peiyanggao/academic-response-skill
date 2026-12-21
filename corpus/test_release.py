@@ -1,6 +1,5 @@
 """Test the release boundary on a disposable development library. / 在临时开发库中验证发布范围。"""
 import copy
-import hashlib
 import json
 import shutil
 import sqlite3
@@ -192,7 +191,7 @@ class PrivateScreenTest(unittest.TestCase):
         self.put(name, links)
         with self.assertRaisesRegex(ValueError, "Restricted paper"):
             guard.quarantine_check(self.db, self.root, extra)
-        with patch.object(guard, "REVIEW_PDF", hashlib.sha256(url.encode()).hexdigest()):
+        with patch.object(guard, "REVIEW_PDF", url):
             self.assertEqual(guard.quarantine_check(self.db, self.root, extra)["approved_links"], 2)
             for text in (links + doi, links + links, links.replace("page=8", "page=9"),
                          links.replace("demo.pdf", "other.pdf"), links + " " + extra[doi]["title"]):

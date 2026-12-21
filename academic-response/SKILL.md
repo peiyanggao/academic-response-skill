@@ -3,7 +3,7 @@ name: academic-response
 description: Help authors interpret reviewer, editor or reader comments, decide what evidence is needed, anticipate follow-ups and draft or audit point-by-point replies. Review an existing response letter for omissions, factual conflicts and journal requirements. Offer scoring and a radar chart on request. For rebuttals, revisions and post-publication replies. Skip standalone reviewer reports and general copyediting. / 帮助作者解读审稿人、编辑或读者意见，判断证据是否充分、是否须补做分析、预判追问，起草或核查逐点回复。对照原意见评阅已有回信，检查漏答、事实冲突和期刊要求，可按需评分并生成雷达图。适用于论文修回、rebuttal、response to reviewers 和发表后回应。仅代写审稿报告或一般润色时不启用。
 ---
 
-# Academic Response v1.0 / 回复学术审稿意见
+# Academic Response v1.0.1 / 回复学术审稿意见
 
 **准确、精炼、有条理、有依据、不编造不漏答。**
 
@@ -30,6 +30,8 @@ Apply these to the requested task, including a single edit. Keep the checks out 
 **Before drafting, separate three sources.** Keep the source’s name for the quantity. A percentage alone cannot identify a rate, a relative change or a proportion mediated. A correspondent’s example establishes what they quoted. An original table or explicit author confirmation identifies the published value. Identify the model for that value only from a matching original analysis record or explicit confirmation, down to the relevant model stage. A new calculation establishes its own result. Even an exact match cannot identify the original model, prove which value appeared in print or show that an unchanged estimate was rerun.
 
 **Check coverage in the actual reply language.** Under each original point, account for every requested output and location, even in a partial or word-limited draft. If the status is unknown, acknowledge the request neutrally. In an acknowledgment, describe what the reader asked for. Keep any critique of what can be inferred from their example in the author’s notes. Keep questions for the author outside the letter, under the same point. Never turn a file you have not seen into a claim that the authors still need to verify, generate or send it. If the author has confirmed a step, state it exactly. Approval and finalization are separate decisions, even in negative statements. Distinguish a choice among remedies from multiple requirements within the chosen remedy.
+
+**Revised text.** When showing manuscript edits in chat, strike through deletions and bold additions inline. For replacements, show `~~old~~ **new**` in that order. Keep unchanged wording plain. Leave reviewer comments and Response prose unmarked. Never invent deleted wording.
 
 ### Start with the material at hand
 
@@ -77,6 +79,8 @@ D identifiers refer to the [public case sources](references/sources.md). Consult
 **落笔前分清三个来源。** 沿用来源给出的指标名称。仅凭百分号，不能推断是发生率、相对变化还是中介比例。来信举例只能说明对方引用了什么。发表值须有原表或作者明确确认。要说该值由哪个模型、哪一层产生，须有对应的原始分析记录或作者明确确认。近期复算只证明本次结果。即使数值完全相同，也不能据此确定原始模型、哪一个值曾发表，或某个未变的估计是否重算过。
 
 **用回信语言逐项复查。** 即使只写部分答复或有字数限制，也要在原编号下逐一覆盖对方索取的输出和要求修改的位置。进度未知时，信中只客观点明对方请求的材料。仅确认收到请求时，把来信举例能证明什么、不能证明什么和给作者的追问留在信外同一编号下。助手未见文件，不能写成作者尚待核验、生成或发送。作者已确认的步骤要如实写出。批准和定稿分开确认，否定句也一样。多种处理方案可以择一，选中方案内并列的要求仍要逐项满足。
+
+**Revised text（修订文本）**　在对话中展示论文修改时，删去的内容直接用删除线划掉，新增内容加粗。替换时先删后加，写成 `~~原措辞~~ **新措辞**`。未改文字保持原样。审稿意见和 Response 正文不加改动标记。不得猜测删去的原文。
 
 ### 从现有材料开始
 

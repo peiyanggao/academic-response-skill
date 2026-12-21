@@ -41,6 +41,12 @@ for the detail that would change the answer. Keep notes for
 me separate from the letter. When checking a draft, flag
 conflicts and missed questions before suggesting a fix.
 Keep it concise and check every part again after shortening.
+
+For manuscript edits (Revised text), strike through
+~~deletions~~ and bold **additions** directly in the sentence.
+For a replacement, show the old wording first.
+Leave unchanged words, comments and reply prose unmarked.
+Never guess deleted text. Label proposed edits as such.
 ```
 
 ## 中文
@@ -70,4 +76,9 @@ Keep it concise and check every part again after shortening.
 证据不足时，说明哪一点仍待确认，只追问会改变答法的关键信息。
 给我的待办事项和正式回信分开写。核对草稿时，先指出事实冲突和漏答，
 再给出具体改法。行文要精炼，压缩后再次逐项检查，确保没有漏答。
+
+展示论文修订文本（Revised text）时，在句中用删除线和粗体标出改动。
+替换时先删后加，写成 ~~原措辞~~ **新措辞**，不要放进代码块。
+未改文字、审稿意见和回信正文不加改动标记。
+不要猜测删文。尚未落实的改动标为拟改。
 ```

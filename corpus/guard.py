@@ -1,6 +1,5 @@
 """Check local reservations against release sources. / 依据本机分组核对发布材料。"""
 import argparse
-import hashlib
 import re
 import sqlite3
 import unicodedata
@@ -16,7 +15,10 @@ PUBLIC_PATHS = ("README.md", "docs/validation.md", "docs/stars.svg", ".gitattrib
 PUBLIC_DIRS = (".github", "knowledge", "academic-response", "corpus", "scripts")
 # Pin the exact public review PDF used in the two documentation examples.
 # 只认可两份说明中已经审核的同一份公开审稿 PDF。
-REVIEW_PDF = "57ca1f980c6d52585847f5718ba3c62731aeb0386eafb5dc5dca2489d83a3627"
+REVIEW_PDF = (
+    "https://static-content.springer.com/esm/art%3A10.1038%2F"
+    "s41586-025-09841-y/MediaObjects/41586_2025_9841_MOESM4_ESM.pdf"
+)
 REVIEW_LINK = re.compile(r"\]\((https://static-content\.springer\.com/esm/art%3A([^()\s/]+)/MediaObjects/[^()\s#]+\.pdf)#page=(\d+)\)")
 PAGES = {"README.md": {"2": 2, "8": 2, "9": 2}, "docs/validation.md": {"2": 1, "8": 1}}
 
@@ -68,7 +70,7 @@ def reviewed_links(name, body, eligible):
 
     def check(match):
         url, encoded, page = match.groups()
-        if normalized(encoded) in eligible and hashlib.sha256(url.encode("utf-8")).hexdigest() == REVIEW_PDF:
+        if normalized(encoded) in eligible and url == REVIEW_PDF:
             pages[page] += 1
             return "]"
         return match.group(0)

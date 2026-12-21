@@ -1,6 +1,6 @@
 <a id="english"></a>
 
-# Academic Response Skill v1.0
+# Academic Response Skill v1.0.1
 
 **Keep every reply accurate, concise, well organized and grounded in evidence. Invent nothing and address every question.**
 
@@ -17,6 +17,7 @@ The [development material](docs/validation.md) is larger than the searchable lib
 - **Read a decision letter.** Pick out each question, identify which claim or figure it concerns and distinguish an editorial requirement from a reviewer’s suggestion.
 - **Plan revisions.** Decide what the existing results can answer, when another analysis would help and when to narrow a claim.
 - **Write a reply.** Keep the original numbering, explain what changed and where, or give the evidence for disagreeing with a suggestion.
+- **See manuscript edits.** In Revised text, deletions appear in ~~strikethrough~~ and additions in **bold**. Unchanged wording stays plain.
 - **Check your draft.** Flag unanswered questions, conflicting numbers and revisions described as complete while still in progress. You can also request a seven-part assessment and a radar chart.
 - **Handle a second round.** Compare the new comments with your previous reply and identify what the reviewer still wants to know.
 
@@ -43,17 +44,17 @@ Adapted from Aarsland et al. and Anonymous Referee 2 under [CC BY 4.0](https://c
 
 ## Download and use the skill
 
-**1. Download the skill.** [Download v1.0 (ZIP)](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0/academic-response-v1.0.zip), unzip it and import the `academic-response/` folder into an agent that supports `SKILL.md`. To get the full source code, run this command.
+**1. Download the skill.** [Download v1.0.1 (ZIP)](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0.1/academic-response-v1.0.1.zip), unzip it and import the `academic-response/` folder into an agent that supports `SKILL.md`. To get the full source code, run this command.
 
 ```sh
-git clone --depth 1 --branch v1.0 https://github.com/peiyanggao/academic-response-skill.git
+git clone --depth 1 --branch v1.0.1 https://github.com/peiyanggao/academic-response-skill.git
 ```
 
 **2. Ask your agent or AI assistant.** Copy this message.
 
 ```text
-Please download and install the academic-response skill v1.0 from
-https://github.com/peiyanggao/academic-response-skill/tree/v1.0/academic-response
+Please download and install the academic-response skill v1.0.1 from
+https://github.com/peiyanggao/academic-response-skill/tree/v1.0.1/academic-response
 If you can read it but cannot install it, use it in this chat.
 ```
 
@@ -61,7 +62,7 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 
 <a id="中文"></a>
 
-# 回复学术审稿意见 v1.0
+# 回复学术审稿意见 v1.0.1
 
 **准确、精炼、有条理、有依据、不编造不漏答。**
 
@@ -78,6 +79,7 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 - **读懂审稿意见。** 拆出每个问题，找到审稿人质疑的结论或图表，分清编辑的明确要求和审稿人的建议。
 - **判断要不要补分析。** 看现有结果能回答什么，补做哪项分析才有用，哪些结论需要收窄。
 - **逐条起草回信。** 按原编号说明改了什么、改在哪里。不同意某项建议时，帮你把理由和依据写清楚。
+- **查看论文改动。** 在 Revised text 中，~~删去的文字~~用删除线标出，**新增的文字**加粗，未改文字保持原样。
 - **核对回信和修订稿。** 找出漏答的问题、前后矛盾的数字，以及还在做却写成已完成的修改。也可以按需做七个维度的评阅，生成雷达图。
 - **回应复审意见。** 对照上一轮的回信，看看审稿人这次还想弄清什么。
 
@@ -104,17 +106,17 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 
 ## 下载与使用
 
-**1. 直接下载。** [下载 v1.0 技能包（ZIP）](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0/academic-response-v1.0.zip)，解压后把整个 `academic-response/` 文件夹导入支持 `SKILL.md` 的智能体。需要完整源代码时，可运行下面的命令。
+**1. 直接下载。** [下载 v1.0.1 技能包（ZIP）](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0.1/academic-response-v1.0.1.zip)，解压后把整个 `academic-response/` 文件夹导入支持 `SKILL.md` 的智能体。需要完整源代码时，可运行下面的命令。
 
 ```sh
-git clone --depth 1 --branch v1.0 https://github.com/peiyanggao/academic-response-skill.git
+git clone --depth 1 --branch v1.0.1 https://github.com/peiyanggao/academic-response-skill.git
 ```
 
 **2. 让智能体或 AI 助手帮你安装。** 直接把这段话发给它。
 
 ```text
-请从下面的地址下载并安装 academic-response 技能 v1.0。
-https://github.com/peiyanggao/academic-response-skill/tree/v1.0/academic-response
+请从下面的地址下载并安装 academic-response 技能 v1.0.1。
+https://github.com/peiyanggao/academic-response-skill/tree/v1.0.1/academic-response
 如果能读取但不能安装，请在这次对话中按它的指引帮我回复审稿意见。
 ```
 

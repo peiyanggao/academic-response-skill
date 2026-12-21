@@ -1,6 +1,6 @@
-# Academic Response v1.0 · Sources and evaluation
+# Academic Response v1.0.1 · Sources and evaluation
 
-[Project overview](../README.md) · [Skill instructions](../academic-response/SKILL.md) · [Release](https://github.com/peiyanggao/academic-response-skill/releases/tag/v1.0)
+[Project overview](../README.md) · [Skill instructions](../academic-response/SKILL.md) · [Release](https://github.com/peiyanggao/academic-response-skill/releases/tag/v1.0.1)
 
 ## Review material
 
@@ -75,7 +75,7 @@ Run these commands from the project root with Git and Python 3 available. The bu
 
 ```sh
 python3 -B scripts/check_repo.py --paths-and-sizes
-python3 -B scripts/build_skill.py --paths-and-sizes --zip dist/academic-response-v1.0.zip
+python3 -B scripts/build_skill.py --paths-and-sizes --zip dist/academic-response-v1.0.1.zip
 ```
 
 Pushes to `main` use the same inventory checks with `--staged`. They run the source tests and compare paths and byte counts. Equal-size changes can go undetected. The ZIP contains only the 27 runtime files under `academic-response/`. The release check runs locally with `--require-private` to screen the candidate against reserved records. The private database and source documents stay off GitHub.
