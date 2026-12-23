@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 808 236" width="808" height="236" role="img" aria-labelledby="title desc" data-as-of="2026-12-22" data-stars="1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 808 236" width="808" height="236" role="img" aria-labelledby="title desc" data-as-of="2026-12-23" data-stars="1">
   <title id="title">GitHub Stars · 1</title>
-  <desc id="desc">Current stars by date added, 2026-12-14 to 2026-12-22 UTC. Removed stars are excluded.</desc>
+  <desc id="desc">Current stars by date added, 2026-12-14 to 2026-12-23 UTC. Removed stars are excluded.</desc>
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #57606a; font-size: 16px }
     .panel { fill: #ffffff; stroke: #d1d9e0 }
@@ -17,24 +17,25 @@
   <rect class="panel" x=".5" y=".5" width="807" height="235" rx="12"/>
   <path d="M40 21 L44 30 L54 31 L46.5 38 L49 48 L40 43 L31 48 L33.5 38 L26 31 L36 30 Z" fill="#eab63d" stroke="#ad7905" stroke-linejoin="round"/>
   <text class="metric" x="67" y="44">1 Star</text>
-  <text text-anchor="end" x="776" y="42">2026-12-22 UTC</text>
+  <text text-anchor="end" x="776" y="42">2026-12-23 UTC</text>
   <path class="grid" d="M76 184.0H758"/>
   <text x="60" y="189.0" text-anchor="end">0</text>
   <path class="grid" d="M76 80.0H758"/>
   <text x="60" y="85.0" text-anchor="end">1</text>
   <text x="76.0" y="217" text-anchor="middle">12-14</text>
-  <text x="246.5" y="217" text-anchor="middle">12-16</text>
-  <text x="417.0" y="217" text-anchor="middle">12-18</text>
-  <text x="587.5" y="217" text-anchor="middle">12-20</text>
-  <text x="758.0" y="217" text-anchor="middle">12-22</text>
-  <path class="series" d="M76.0 184.0 H246.5 V80.0 H758.0"/>
+  <text x="227.56" y="217" text-anchor="middle">12-16</text>
+  <text x="379.11" y="217" text-anchor="middle">12-18</text>
+  <text x="606.44" y="217" text-anchor="middle">12-21</text>
+  <text x="758.0" y="217" text-anchor="middle">12-23</text>
+  <path class="series" d="M76.0 184.0 H227.56 V80.0 H758.0"/>
   <circle class="dot" cx="76.0" cy="184.0" r="5"/>
-  <circle class="dot" cx="161.25" cy="184.0" r="5"/>
-  <circle class="dot" cx="246.5" cy="80.0" r="5"/>
-  <circle class="dot" cx="331.75" cy="80.0" r="5"/>
-  <circle class="dot" cx="417.0" cy="80.0" r="5"/>
-  <circle class="dot" cx="502.25" cy="80.0" r="5"/>
-  <circle class="dot" cx="587.5" cy="80.0" r="5"/>
-  <circle class="dot" cx="672.75" cy="80.0" r="5"/>
+  <circle class="dot" cx="151.78" cy="184.0" r="5"/>
+  <circle class="dot" cx="227.56" cy="80.0" r="5"/>
+  <circle class="dot" cx="303.33" cy="80.0" r="5"/>
+  <circle class="dot" cx="379.11" cy="80.0" r="5"/>
+  <circle class="dot" cx="454.89" cy="80.0" r="5"/>
+  <circle class="dot" cx="530.67" cy="80.0" r="5"/>
+  <circle class="dot" cx="606.44" cy="80.0" r="5"/>
+  <circle class="dot" cx="682.22" cy="80.0" r="5"/>
   <circle class="dot" cx="758.0" cy="80.0" r="5"/>
 </svg>
