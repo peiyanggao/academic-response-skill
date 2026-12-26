@@ -1,12 +1,12 @@
 <a id="english"></a>
 
-# Academic Response Skill v1.0.1
+# Academic Response Skill v1.0.2
 
 **Keep every reply accurate, concise, well organized and grounded in evidence. Invent nothing and address every question.**
 
 Academic Response helps you work through a decision letter, plan revisions and draft a point-by-point reply. It can also check a reply you’ve written against your revised manuscript.
 
-We traced **2,511 questions** from reviewers and editors through the authors’ replies to the published text of **2,388 papers in 24 journals**, including *Nature*, *Nature Genetics* and *Nature Methods*. These exchanges informed [98 practical checks](academic-response/references/patterns.md#english) for writing and reviewing a response.
+The original case collection links **2,511 selected questions** to replies and published passages from **2,388 papers in 24 journals**, including *Nature*, *Nature Genetics* and *Nature Methods*. It includes just one selected question for 2,285 papers. The [98 practical checks](academic-response/references/patterns.md#english) are prompts for reviewing evidence. For each new letter, start with every original point, including questions with no matching example. See the [selection and coverage audit](docs/validation.md#review-material).
 
 The material covers seven article types, including Brief Communications and Registered Reports. A model assigned 2,095 papers to 28 fields, including genetics, medicine, physics and climate science.
 
@@ -44,17 +44,17 @@ Adapted from Aarsland et al. and Anonymous Referee 2 under [CC BY 4.0](https://c
 
 ## Download and use the skill
 
-**1. Download the skill.** [Download v1.0.1 (ZIP)](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0.1/academic-response-v1.0.1.zip), unzip it and import the `academic-response/` folder into an agent that supports `SKILL.md`. To get the full source code, run this command.
+**1. Download the skill.** [Download v1.0.2 (ZIP)](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0.2/academic-response-v1.0.2.zip), unzip it and import the `academic-response/` folder into an agent that supports `SKILL.md`. To get the full source code, run this command.
 
 ```sh
-git clone --depth 1 --branch v1.0.1 https://github.com/peiyanggao/academic-response-skill.git
+git clone --depth 1 --branch v1.0.2 https://github.com/peiyanggao/academic-response-skill.git
 ```
 
 **2. Ask your agent or AI assistant.** Copy this message.
 
 ```text
-Please download and install the academic-response skill v1.0.1 from
-https://github.com/peiyanggao/academic-response-skill/tree/v1.0.1/academic-response
+Please download and install the academic-response skill v1.0.2 from
+https://github.com/peiyanggao/academic-response-skill/tree/v1.0.2/academic-response
 If you can read it but cannot install it, use it in this chat.
 ```
 
@@ -62,13 +62,13 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 
 <a id="中文"></a>
 
-# 回复学术审稿意见 v1.0.1
+# 回复学术审稿意见 v1.0.2
 
 **准确、精炼、有条理、有依据、不编造不漏答。**
 
 收到审稿意见后，哪些地方需要改，哪些问题用现有结果就能解释？这个技能可以帮你逐条判断、安排修稿、起草回信。已经写好回复的，也可以拿它和修订稿逐项核对。
 
-我们整理了 *Nature*、*Nature Genetics*、*Nature Methods* 等 **24 本期刊、2,388 篇论文**的同行评审材料。针对审稿人和编辑提出的 **2,511 个问题**，我们逐一对照作者回复和发表稿，归纳出 [98 条回复核查要点](academic-response/references/patterns.md#中文)。
+初版案例库从 *Nature*、*Nature Genetics*、*Nature Methods* 等 **24 本期刊、2,388 篇论文**中选取了 **2,511 个问题**，对照作者回复和发表稿。其中 2,285 篇各选一问。[98 条核查要点](academic-response/references/patterns.md#中文)用于提示应核对的证据。处理新来信时，先列出原信的全部问题，找不到相近案例的也要答。详见[选例与覆盖核查](docs/validation.md#review-material)。
 
 这些材料涵盖简报、注册报告等七种稿型。其中 2,095 篇论文由模型标注学科，涉及遗传学、医学、物理学、气候科学等 28 个领域。
 
@@ -106,17 +106,17 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 
 ## 下载与使用
 
-**1. 直接下载。** [下载 v1.0.1 技能包（ZIP）](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0.1/academic-response-v1.0.1.zip)，解压后把整个 `academic-response/` 文件夹导入支持 `SKILL.md` 的智能体。需要完整源代码时，可运行下面的命令。
+**1. 直接下载。** [下载 v1.0.2 技能包（ZIP）](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0.2/academic-response-v1.0.2.zip)，解压后把整个 `academic-response/` 文件夹导入支持 `SKILL.md` 的智能体。需要完整源代码时，可运行下面的命令。
 
 ```sh
-git clone --depth 1 --branch v1.0.1 https://github.com/peiyanggao/academic-response-skill.git
+git clone --depth 1 --branch v1.0.2 https://github.com/peiyanggao/academic-response-skill.git
 ```
 
 **2. 让智能体或 AI 助手帮你安装。** 直接把这段话发给它。
 
 ```text
-请从下面的地址下载并安装 academic-response 技能 v1.0.1。
-https://github.com/peiyanggao/academic-response-skill/tree/v1.0.1/academic-response
+请从下面的地址下载并安装 academic-response 技能 v1.0.2。
+https://github.com/peiyanggao/academic-response-skill/tree/v1.0.2/academic-response
 如果能读取但不能安装，请在这次对话中按它的指引帮我回复审稿意见。
 ```
 

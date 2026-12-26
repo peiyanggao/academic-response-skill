@@ -1,12 +1,18 @@
-# Academic Response v1.0.1 · Sources and evaluation
+# Academic Response v1.0.2 · Sources and evaluation
 
-[Project overview](../README.md) · [Skill instructions](../academic-response/SKILL.md) · [Release](https://github.com/peiyanggao/academic-response-skill/releases/tag/v1.0.1)
+[Project overview](../README.md) · [Skill instructions](../academic-response/SKILL.md) · [Release](https://github.com/peiyanggao/academic-response-skill/releases/tag/v1.0.2)
 
 ## Review material
 
 We selected individual review questions and traced each one to an author response and a passage in the published paper. Some questions survive only as paraphrases in the response. We counted each paper once, even if we examined several questions or rounds. The material comes from published papers with accessible peer review records. It cannot tell us how often a particular reply led to acceptance.
 
 Two groups contributed 2,095 papers with 2,145 questions and 293 papers with 366 questions. Together they covered 24 journals. The first group covered 22, and the second added *Nature Biotechnology* and *Nature Chemical Engineering*.
+
+**What the historical totals measure.** Of the 2,388 papers represented, 2,285 had one selected question, 90 had two, nine had three, three had four and one had seven. The old search favored comments repeated in the reply with a topic cue and a nearby action. It could miss short, unquoted or unanswered points and later rounds. A card ending in “01” denotes the first selection for that paper. The underlying comment may appear anywhere in the letter.
+
+In the first group, 1,049 single-selection papers already had multiple possible pairs in the earlier search. Across all single-selection papers in that group, the question and reply positions identified one unambiguous candidate in 1,008 cases. In 485 of those cases the candidate came after the first one. Candidate order alone cannot identify the first actual request in a paper.
+
+**Subsequent coverage work.** The [local workflow](../corpus/README.md#english) now indexes all available review sections before seeking replies or published wording. It keeps unassigned text, potential quotations, missing matches and low-text pages visible. The retrospective pass included 2,411 eligible development papers, including 23 with no prior card, and tracked 16 earlier development papers separately. The table below still reports the original selections. Text fragments and possible matches supply no new evaluation denominator or evidence that a response was sufficient.
 
 | Journal | Papers | Questions |
 |---|---:|---:|
@@ -36,7 +42,7 @@ Two groups contributed 2,095 papers with 2,145 questions and 293 papers with 366
 | Nature Water | 1 | 2 |
 | Total | 2,388 | 2,511 |
 
-We used 28 model-inferred subject labels for the first group. A paper could have several labels. Examples supporting the [98 checks](../academic-response/references/patterns.md#english) spanned 27 of them. The main set of examples comprised 450 questions from 405 papers, including 64 unresolved questions that illustrate where an inference should stop.
+We used 28 model-inferred subject labels for the first group. A paper could have several labels. Examples supporting the [98 checks](../academic-response/references/patterns.md#english) spanned 27 of them. The main set of examples comprised 450 questions from 405 papers, including 64 unresolved questions that illustrate where an inference should stop. Another 1,695 questions in this group were mapped to checks later. The second group contributed 366 selections to the historical table and was outside that mapping.
 
 The [journal guide](../academic-response/references/journals.md#english) gives two examples each for 21 journals. The [format guide](../academic-response/references/formats.md#english) covers seven article types. Neither guide establishes a journal's requirements. The [case library](../knowledge/index.md#english) is a separate selection of 64 questions from 16 earlier papers. We keep the full review files and individual evaluation records out of the repository.
 
@@ -75,7 +81,7 @@ Run these commands from the project root with Git and Python 3 available. The bu
 
 ```sh
 python3 -B scripts/check_repo.py --paths-and-sizes
-python3 -B scripts/build_skill.py --paths-and-sizes --zip dist/academic-response-v1.0.1.zip
+python3 -B scripts/build_skill.py --paths-and-sizes --zip dist/academic-response-v1.0.2.zip
 ```
 
 Pushes to `main` use the same inventory checks with `--staged`. They run the source tests and compare paths and byte counts. Equal-size changes can go undetected. The ZIP contains only the 27 runtime files under `academic-response/`. The release check runs locally with `--require-private` to screen the candidate against reserved records. The private database and source documents stay off GitHub.

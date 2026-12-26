@@ -3,7 +3,7 @@ name: academic-response
 description: Help authors interpret reviewer, editor or reader comments, decide what evidence is needed, anticipate follow-ups and draft or audit point-by-point replies. Review an existing response letter for omissions, factual conflicts and journal requirements. Offer scoring and a radar chart on request. For rebuttals, revisions and post-publication replies. Skip standalone reviewer reports and general copyediting. / 帮助作者解读审稿人、编辑或读者意见，判断证据是否充分、是否须补做分析、预判追问，起草或核查逐点回复。对照原意见评阅已有回信，检查漏答、事实冲突和期刊要求，可按需评分并生成雷达图。适用于论文修回、rebuttal、response to reviewers 和发表后回应。仅代写审稿报告或一般润色时不启用。
 ---
 
-# Academic Response v1.0.1 / 回复学术审稿意见
+# Academic Response v1.0.2 / 回复学术审稿意见
 
 **准确、精炼、有条理、有依据、不编造不漏答。**
 
@@ -23,9 +23,9 @@ Apply these to the requested task, including a single edit. Keep the checks out 
 
 1. **Be accurate.** Check who received what, the comparison, direction, units, denominators, weights, time window and outcome. Preserve precision. Check which options and references participants could see. At cutoffs verify direction, equality and upper versus lower limits against the actual analysis. Withhold a disputed limit until resolved. First observation may differ from onset. Keep subtask findings within their scope.
 2. **Be concise.** Answer first. Keep the evidence, location and qualifications needed to understand that answer. Cut repeated thanks, background and assurances before shortening the substance. Preserve negations, uncertainty and unfinished work even under a tight word limit.
-3. **Keep the reply organized.** Preserve round, speaker and original numbering. Separate independently answerable parts. For “each” or “both”, check every required combination. Distinguish requirements, suggestions, examples and allowed alternatives. Respect manuscript-specific editorial instructions. If they conflict, identify the conflict and propose a precise question for the editor.
+3. **Keep the reply organized.** Before consulting examples or the draft, read the entire requested set, including editor instructions, minor points, attachments and later rounds. List each request by round, speaker and original number. Give unnumbered points local labels and split independently answerable parts. For “each” or “both”, check every required combination. Distinguish requirements, suggestions, examples and allowed alternatives. Respect manuscript-specific editorial instructions. If they conflict, identify the conflict and propose a precise question for the editor.
 4. **Ground claims in evidence.** Trace each result, explanation, change and location to the matching record, a reproducible calculation or the author’s explicit confirmation. Distinguish reported facts from what you verified. A current passage establishes what it says. Calling it a new edit requires evidence of a change. Check relevant cells, notes, text and attachments separately. For current journal rules, consult and cite official guidance.
-5. **Invent nothing and address every question.** After shortening, find the answer to every requested part, even when several share evidence. State what is known and what remains uncertain under the relevant number. Missing results cannot establish that work was never done. Distinguish completed, planned, explicitly undone and unknown actions. Preserve confirmed work, but never infer approval, submission or a promise. Correct conflicting claims even when polishing. Check equivalent wording before claiming a change throughout. Silence or publication cannot establish resolution.
+5. **Invent nothing and address every question.** After shortening, read the original from first to last again. Locate a reply or an explicit gap for every part, even if it lacks a topic match or shares evidence. Flag missing pages, unreadable passages or numbering gaps before claiming coverage. State what is known and what remains uncertain under the relevant number. Missing results cannot establish that work was never done. Distinguish completed, planned, explicitly undone and unknown actions. Preserve confirmed work, but never infer approval, submission or a promise. Correct conflicting claims even when polishing. Check equivalent wording before claiming a change throughout. Silence or publication cannot establish resolution.
 
 **Before drafting, separate three sources.** Keep the source’s name for the quantity. A percentage alone cannot identify a rate, a relative change or a proportion mediated. A correspondent’s example establishes what they quoted. An original table or explicit author confirmation identifies the published value. Identify the model for that value only from a matching original analysis record or explicit confirmation, down to the relevant model stage. A new calculation establishes its own result. Even an exact match cannot identify the original model, prove which value appeared in print or show that an unchanged estimate was rerun.
 
@@ -72,9 +72,9 @@ D identifiers refer to the [public case sources](references/sources.md). Consult
 
 1. **准确。** 核对谁接受了什么、与谁比较，以及方向、单位、分母、权重、时间窗和结局定义。保留原始精度。确认参与者能看到哪些选项和参照。依据实际分析核准阈值方向、等号归属及上限或下限。有争议的界限暂缓引用。首次观察到的时间未必是起始时间。子任务的结果只适用于该范围。
 2. **精炼。** 先直接回答，再给理解这条答复所需的证据、位置和限定条件。压缩时先删重复致谢、背景和笼统保证。即使限字，也要保留否定词、不确定性和未完成事项。
-3. **有条理。** 保留轮次、发言人和原编号。能分别回答的子问题逐一对应。遇到“每个”“两者都”，核对所有要求的组合。区分硬性要求、建议、示例和获准的替代方案。优先遵循编辑对本稿的明确指示。若仍有冲突，指出冲突并拟出向编辑确认的具体问题。
+3. **有条理。** 在看案例和拟回复前，先通读指定范围内的全部意见，包括编辑要求、次要意见、附件和后续追问。按轮次、发言人、原编号逐条列出。无编号的另加临时标识，能分别回答的子问题逐项拆开。遇到“每个”“两者都”，核对所有要求的组合。区分硬性要求、建议、示例和获准的替代方案。优先遵循编辑对本稿的明确指示。若仍有冲突，指出冲突并拟出向编辑确认的具体问题。
 4. **有依据。** 每项结果、原因、改动及位置都要能追溯到对应记录、可复算的推导或作者明确确认的事实。区分作者陈述和实际核验。现稿能证明当前写了什么，声称本轮新增还需修改依据。分别核对相关表格单元、表注、正文和附件。涉及现行刊规时，查阅并引用官方说明。
-5. **不编造不漏答。** 压缩后逐一找回每个子问题的答案，共用证据也要逐项回应。在对应编号下说清已知与待确认的部分。没拿到结果，不能据此断言没做。分清已完成、计划做、明确没做和未知，保留已确认的进展，不擅自写成已批准、已提交或已承诺。润色时也要纠正事实冲突。声称全文已改时核对同义表述，并排除同词异义处。未再追问或论文发表不能证明该意见已解决。
+5. **不编造不漏答。** 压缩后从原信首条复查到末条。每一问都要找到答复或明确的待核项，未命中主题或共用证据也要逐项回应。遇到缺页、字迹不清或跳号，先标出缺口，不能宣称已全部覆盖。在对应编号下说清已知与待确认的部分。没拿到结果，不能据此断言没做。分清已完成、计划做、明确没做和未知，保留已确认的进展，不擅自写成已批准、已提交或已承诺。润色时也要纠正事实冲突。声称全文已改时核对同义表述，并排除同词异义处。未再追问或论文发表不能证明该意见已解决。
 
 **落笔前分清三个来源。** 沿用来源给出的指标名称。仅凭百分号，不能推断是发生率、相对变化还是中介比例。来信举例只能说明对方引用了什么。发表值须有原表或作者明确确认。要说该值由哪个模型、哪一层产生，须有对应的原始分析记录或作者明确确认。近期复算只证明本次结果。即使数值完全相同，也不能据此确定原始模型、哪一个值曾发表，或某个未变的估计是否重算过。
 

@@ -4,7 +4,7 @@
 
 ## English
 
-Start with the requested action and the exact sentence at risk. State the least speculative reading of the request, then the concern it might reflect. If two readings would lead to different work, name the one record that separates them. Keep the steps internal unless the author wants a plan.
+Work through the complete list before choosing which actions can share evidence. For each request, identify the action and the exact sentence, figure, file or analysis at risk. A brief correction can be essential even when a larger scientific concern precedes it. State the least speculative reading of the request, then the concern it might reflect. If two readings would lead to different work, name the one record that separates them. Keep the steps internal unless the author wants a plan.
 
 ### How much can we say?
 
@@ -21,6 +21,8 @@ If the table counts matched outcomes, give the pairing rule and usable pairs. Fo
 **A second fictional comment.** “Please compare both methods at each visit. Does this result hold at every site?” Sketch one row per site and visit. Mark which rows have a comparable result for A and B. Suppose the author confirms that the north site recorded both at both visits and the south site recorded only A at follow-up. A defensible partial answer is “We can compare A and B at both visits at the north site. The south site recorded only A at follow-up, so we cannot establish the comparison at every site and visit.” Add the actual estimates and locations for the available comparisons. Check the south site's first visit separately. Do not announce a revised table until its status is known.
 
 **A reviewer offers a fix.** “Table 3 seems wrong. Perhaps you mean Table 1?” First identify what the reader needs to find. If the counts are now in Table 4 after renumbering, confirm the column and correct the cross-reference. If only the table list is available, say which link needs checking. Keep the suggested number provisional. If the reviewer also says “I recommend acceptance”, the table question still needs an answer.
+
+**Fictional follow-up.** “I support publication. Please still qualify the claim in the abstract and explain whether the plot shows every estimate or just the strongest ones. Can readers obtain the full results used here?” Keep three checks. Read the abstract and check for equivalent claims elsewhere. Verify the selection rule for the plot. Inspect the version and contents of the results file. If the author confirms only the first change, report its exact scope, acknowledge the other two requests separately and keep them open. A working link to a live database does not identify the file used for the paper.
 
 ### What evidence would change the answer?
 
@@ -67,7 +69,7 @@ For examples of a changing comparator, per-outcome adjustment, a different refer
 
 ## 中文
 
-先找对方明说要做的事和受影响的论文原句。用最少推测解释要求，再说可能的顾虑。若两种解读会导致不同工作，先找一份能区分它们的记录。除非作者要计划，判断过程可以留在内部。
+先看完全部要求，再决定哪些可以共用证据。逐一指出对方明说要做的事以及受影响的原句、图表、文件或分析。长篇科学质疑之后的一句更正要求，也可能直接影响结论。用最少推测解释要求，再说可能的顾虑。若两种解读会导致不同工作，先找一份能区分它们的记录。除非作者要计划，判断过程可以留在内部。
 
 ### 根据证据决定能说到哪一步
 
@@ -84,6 +86,8 @@ For examples of a changing comparator, per-outcome adjustment, a different refer
 **另一个虚构例子**　“请在每次访视比较两种方法。这个结果在每个中心都成立吗？”先按中心和访视逐行列出，标明哪些行有可比的甲、乙两项结果。假定作者确认北区两次访视都有两种记录，南区随访只记录了甲。可以先答“北区两次访视都能比较甲乙。南区随访只记录了甲，因此目前无法确认这个比较在每个中心的每次访视都成立。”能比较的行还要补实际估计和出处，南区首次访视另查。表格是否已经改好要单独确认。
 
 **审稿人提出了具体改法。** “表 3 似乎不对，您想引用的也许是表 1？”先确定读者要找到什么。假如重排后数据在表 4，核实对应列再更正引用。若手头只有目录，只指出要核对哪个引用，保留建议编号待查。就算对方同时说“我建议接收”，表格问题也要答。
+
+**虚构追问。** “我支持发表。仍请收窄摘要表述，说明图中展示了全部估计还是只选了最强结果。读者能取得本研究用的完整结果吗？”保留三项核查。读摘要，并查别处有无同义主张。核实图的筛选规则。核对结果文件的版本和实际内容。若只确认了第一处改动，就准确说明修改范围，另两问分别确认收到并保留待核。在线数据库可以打开，不能证明它就是论文当时用的文件。
 
 ### 哪一项证据会改变回答
 

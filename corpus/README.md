@@ -51,6 +51,18 @@ python3 -B -m corpus.publication_check --folder "$work" --freeze "$lock" --owner
 
 Screening records an attempt before opening a paper. It checks the article DOI on its first page and extracts review pages or Word paragraphs. Low text, identity problems, failed attempts and interrupted records require a separate decision. Rerunning screening skips any recorded attempt. An optional positive `--limit` caps new screening jobs. Complete screening before full pairing. Pairing and publication lookup use new output directories and only the labels `标题匹配` or `有审稿标识`. The publication step accepts a positive `--limit` on its assigned list and recomputes the pairing from the screened record. It produces coordinates and flags without exporting the article text.
 
+### Account for every source before selecting evidence
+
+Keep full publisher rights notices as `notice` and check mixed boundaries flagged by `notice_overlap`. Read genuine requests about data or code licensing separately. A salutation cannot establish authorship. Look for independent production instructions before attributing a letter to the editor and keep the following reviewer comments.
+
+Both commands write `review-inventory/NNNN.json` for every eligible, readable review, even with zero candidate pairs or a failed publication lookup. Keep the later check-only rosters and progress file with the working directory. The readers apply those exclusions before opening the screened text. The original `candidates` column and top-level `links` remain a narrower search for historical comparisons.
+
+Review the ordered `sections` from the first source to the last. `units` contains reviewer, editor and unassigned fragments. `author_units` preserves the reply side. Recheck `attributed_pending` for missing originals or paraphrases and `low_text` against the physical pages. A unit uses zero-based, half-open character positions in normalized pages joined by a newline. Subtract the corresponding `page_starts` value for the local offset. The link's `units` are zero-based indexes. Shared wording, adjacent responses and publication matches are reading leads only.
+
+For each speaker and round, inspect numbered, unnumbered and compound requests and check for gaps. Preserve later repetitions. Distinguish commentary from requests. Record a supported response, an evidence gap or a reason for excluding a passage. A long answer, a match to a check or an empty queue of matches cannot establish coverage. Leave the source review open until a reader has accounted for the whole letter.
+
+If an author gives an answer without a label, `reading_windows` points to the text between the quotation and the next detected boundary. Check that it is the author's answer before linking it. These windows do not increase reply counts.
+
 ### Turn a lead into advice
 
 1. Use `coverage.csv` and `publication-check.csv` for discovery. Positions are one-based physical pages or paragraphs with zero-based offsets in normalized text. Automatic boundaries, shared words and possible reference titles are leads. Shared-phrase lookup skips recognized standard rights notices and preserves original word offsets. Unrecognized fragments, bibliography entries and repeated headers can still produce false matches. Inspect speaker, round, exclusions, the next request and any intervening decision. Check figures visually where text is insufficient.
@@ -114,6 +126,18 @@ python3 -B -m corpus.publication_check --folder "$work" --freeze "$lock" --owner
 ```
 
 机筛在打开文章前记录尝试。先查论文首页 DOI，再提取审稿页或 Word 段落。低文字量、身份问题、失败和中断分别复核。重启会跳过已登记的尝试，`--limit` 为可选正数，限制新增机筛任务。整批配对前先完成机筛。配对和发表版查找各用新目录，仅接受 `标题匹配` 或 `有审稿标识` 两类。发表版查找可用正数 `--limit` 限制名单范围，从机筛记录重新定位配对，输出位置与提示，不导出论文原文。
+
+### 先逐项登记，再选取证据
+
+完整的出版许可声明标为 `notice`。遇到 `notice_overlap`，核实混排边界并保留相邻原问。对数据或代码授权的实际质疑仍须回应。称呼不足以确定发言人，要结合排版、校样等独立提示识别编辑信，并保留随后的审稿意见。
+
+两条命令都为每篇合格、可读的审稿件生成 `review-inventory/NNNN.json`。没有候选配对或发表稿查找失败，也保留清单。工作目录须保留后续划出的专用检查名单和进度表，程序在打开机筛文本前排除这些记录。原 `candidates` 列与顶层 `links` 仅用于对照旧版范围较窄的检索。
+
+按 `sections` 的原始顺序从头核到尾。`units` 保存审稿人、编辑和归属未明的片段。`author_units` 单列回信。另查 `attributed_pending` 中可能缺少原文的转述，回看 `low_text` 标记的实体页。片段按规范化文本的位置记录，页间一个换行，字符从零开始，左闭右开。减去对应的 `page_starts` 值即页内偏移。配对记录的 `units` 是从零开始的片段序号。重合措辞、紧邻答复及发表位置都只是阅读线索。
+
+逐轮逐人检查有编号、无编号和一条多问的意见，核对跳号，保留后续追问。分开记录评价与要求，逐项写明有依据的回答、证据缺口或排除该段的理由。回复很长、命中某条核查要点、匹配队列已空，都不能证明已经答全。经读者对全信逐项核对后，方可结束复核。
+
+如作者直接回答而没有另写标题，`reading_windows` 可定位到引文结束至下一处已识别边界之间的文字。核实确为作者答复后再建立对应关系。该范围不计入已找到的答复线索数。
 
 ### 从线索到回应建议
 

@@ -10,7 +10,7 @@ from bisect import bisect_right
 from collections import Counter
 from pathlib import Path
 
-from .transfer import allowed_records, read, require, save
+from .transfer import allowed_records, read, require, save, table
 
 # The rebuilder operates on screened extracts and never opens a PDF, Word file or reserved excerpt.
 # Match contiguous words, not document identifiers. A shared phrase alone is insufficient.
@@ -193,7 +193,7 @@ def repeated(question, answer, minimum=12):
 
 
 def locate(blocks):
-    """One-based physical page or paragraph and zero-based offset in normalized text."""
+    """Legacy high-specificity leads only. Never use this list as the source inventory."""
     parts = [normalize(p) for p in blocks]
     text = "\n".join(parts)
     starts = [0]
@@ -273,26 +273,78 @@ def load_screen(row, path):
     return locate(item["text"])
 
 
+def check_only(folder, rows, owner):
+    """Apply later development-only exclusions before reading any screened text."""
+    if owner != "skill":
+        return set()
+    roster = {r["ordinal"]: r["doi"] for r in rows}
+    selected = set()
+    for rel in ("devtrial/selection.json", "snapshot-check/selection.json", "snapshot-4/check-only/selection.json"):
+        path = folder / rel
+        require(path.resolve() == path, "Redirected check-only roster")
+        if not path.exists():
+            continue
+        for row in read(path)["rows"]:
+            n = row["ordinal"]
+            require(type(n) is int and n in roster and roster[n] == row["doi"], "Unknown check-only assignment")
+            selected.add(n)
+    progress = folder / "delivery" / "分支逐篇进度.csv"
+    require(progress.resolve() == progress, "Redirected progress roster")
+    if progress.exists():
+        seen = set()
+        for row in table(progress):
+            n = int(row["ordinal"])
+            require(n not in seen and n in roster and roster[n] == row["doi"], "Unexpected progress assignment")
+            seen.add(n)
+            if row["use"] != "not_reserved" or row["layout"] == "locked_warning":
+                selected.add(n)
+        require(seen == set(roster), "Incomplete progress roster")
+    return selected
+
+
+def save_inventory(output, row, item, index):
+    """The full list remains available when no high-specificity pair survives."""
+    name = "%04d.json" % row["ordinal"]
+    save(output / "review-inventory" / name,
+         dict(index, ordinal=row["ordinal"], doi=row["doi"], unit=item["unit"]))
+    return dict(indexed_papers=1, **index["counts"])
+
+
 def run(folder, freeze, owner, output):
+    from .review_links import build
+
     require(folder.resolve() in output.resolve().parents and output.resolve() == output and not output.exists(),
             "Choose a new private output folder within the screened batch")
     plan, frozen = read(folder / "plan.json"), read(freeze)
     rows = allowed_records(plan, frozen, owner)
+    excluded = check_only(folder, rows, owner)
     labels = {r["doi"]: r.get("review_label") for r in frozen["records"]}
     output.mkdir(mode=0o700)
     counts = Counter()
     with (output / "coverage.csv").open("x", encoding="utf-8-sig", newline="") as f:
         writer = csv.writer(f)
-        writer.writerow(["ordinal", "doi", "layout", "shared_spans", "candidates"])
+        fields = ("indexed_papers", "units", "reply_units", "attributed_pending", "low_text_units")
+        writer.writerow(["ordinal", "doi", "layout", "shared_spans", "candidates", *fields])
         for pos, row in enumerate(rows, 1):
             name = "%04d.json" % row["ordinal"]
+            metrics = {}
             if labels[row["doi"]] not in LABELS:
                 style, spans, links = "locked_warning", 0, []
+            elif row["ordinal"] in excluded:
+                style, spans, links = "check_only", 0, []
             else:
-                style, spans, links = load_screen(row, folder / "screen" / name)
+                item = checked_screen(row, folder / "screen" / name)
+                if item["status"] == "screened":
+                    _, index = build(item["text"])
+                    metrics = save_inventory(output, row, item, index)
+                    counts.update(metrics)
+                    style, spans, links = locate(item["text"])
+                else:
+                    style, spans, links = item["status"], 0, []
             if links:
                 save(output / name, dict(ordinal=row["ordinal"], doi=row["doi"], layout=style, links=links))
-            writer.writerow([row["ordinal"], row["doi"], style, spans, len(links)])
+            writer.writerow([row["ordinal"], row["doi"], style, spans, len(links),
+                             *(metrics.get(field, "") for field in fields)])
             counts[style] += 1
             counts["papers_with_candidates"] += int(bool(links))
             counts["candidates"] += len(links)

@@ -8,11 +8,13 @@ from pathlib import Path
 from collections import Counter
 
 from .linkage import header_type, proposed_spans
-from .pairing import LABELS, checked_screen, locate
+from .pairing import LABELS, check_only, checked_screen, locate, save_inventory
+from .review_links import attach_publication, build
 from .transfer import ROOT, NOTE, allowed_records, pdf_text, printed_doi, read, require, save, source
 
 FIELDS = ("ordinal", "doi", "header", "classification", "pages", "layout", "candidates",
-          "with_publication_lead", "unique_spans", "state")
+          "with_publication_lead", "unique_spans", "state", "indexed_papers", "units", "reply_units",
+          "publication_units", "attributed_pending", "low_text_units")
 
 
 def _analyze(batch, folder, output, row):
@@ -27,15 +29,23 @@ def _analyze(batch, folder, output, row):
     review_type = "paragraph" if row["files"]["peer_review"][0].endswith(".docx") else "page"
     require(review_type == item["unit"], "Screen units do not match input type")
     source(batch, row, "peer_review")
-    publication = source(batch, row, "publication")
-    require(publication.suffix == ".pdf", "Full paper check needs a PDF / 正式稿须为 PDF")
     save(output / "contacts" / name, {k: values[k] for k in ("ordinal", "doi", "group")})
+    src, index = build(item["text"])
     try:
-        count, pages = pdf_text(publication)
-    except Exception as error:
-        return dict(values, state="publication_read_failed", exception=type(error).__name__)
-    if not pages or count != item.get("publication_pages") or count != len(pages) or not printed_doi(pages[0], row["doi"]):
-        return dict(values, state="check_paper_identity")
+        publication = source(batch, row, "publication")
+        require(publication.suffix == ".pdf", "Full paper check needs a PDF / 正式稿须为 PDF")
+        try:
+            count, pages = pdf_text(publication)
+        except Exception as error:
+            values.update(state="publication_read_failed", exception=type(error).__name__)
+            return values
+        if (not pages or count != item.get("publication_pages") or count != len(pages)
+                or not printed_doi(pages[0], row["doi"])):
+            values.update(state="check_paper_identity")
+            return values
+        attach_publication(src, index, pages)
+    finally:
+        values.update(save_inventory(output, row, item, index))
     style, _, links = locate(item["text"])
     header, classification = header_type(pages, row.get("article_type", ""))
     spans = proposed_spans(item["text"], pages, links) if links else []
@@ -54,6 +64,7 @@ def run(local, folder, freeze, owner, output, limit=None):
     require(limit is None or type(limit) is int and limit > 0, "Positive limit required")
     plan, lock = read(folder / "plan.json"), read(freeze)
     rows = allowed_records(plan, lock, owner)
+    excluded = check_only(folder, rows, owner)
     labels = {r["doi"]: r.get("review_label") for r in lock["records"]}
     batch = local / "inbox" / lock["batch"]
     require(batch.resolve() == batch and batch.parent == local / "inbox", "Unexpected batch")
@@ -65,12 +76,15 @@ def run(local, folder, freeze, owner, output, limit=None):
         for row in rows[:limit]:
             if labels[row["doi"]] not in LABELS:
                 result = dict(ordinal=row["ordinal"], doi=row["doi"], state="locked_warning")
+            elif row["ordinal"] in excluded:
+                result = dict(ordinal=row["ordinal"], doi=row["doi"], state="check_only")
             else:
                 result = _analyze(batch, folder, output, row)
                 save(output / ("%04d.json" % row["ordinal"]), result)
             counts[result["state"]] += 1
             counts["linked_papers"] += bool(result.get("links"))
-            for key in ("candidates", "with_publication_lead", "unique_spans"):
+            for key in ("candidates", "with_publication_lead", "unique_spans", "indexed_papers", "units",
+                        "reply_units", "publication_units", "attributed_pending", "low_text_units"):
                 counts[key] += result.get(key, 0)
             writer.writerow(result)
     summary = dict(counts=counts, assigned=len(rows), considered=len(rows[:limit]), acceptance=NOTE,

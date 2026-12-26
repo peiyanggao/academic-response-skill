@@ -4,7 +4,7 @@
 
 ## English
 
-Find the request closest to the author’s wording. Quote the actual request in your notes, explain a possible concern, then ask for the check only if it could change your answer. When evidence is missing, give the alternative paths and keep unsupported statements out of the letter. A rule may explain why an example response was incomplete.
+Work through the original requests in order. For each independent part, keep the source wording in your notes and consider every relevant check. When none fits, use the original request, the claim it puts in question and the evidence needed to answer it. Distinguish a possible concern from an explicit request. Ask for a check only if it could change the answer. When evidence is missing, give the alternative paths and keep unsupported statements out of the letter. A rule may explain why an example response was incomplete.
 
 The fields are illustrative. A slash separates contexts and a plus joins disciplines within one context. A–G use the order in the [topic guide](../SKILL.md#english). For a specific journal, check its decision on this submission and the applicable instructions. The table makes no predictions about acceptance.
 
@@ -111,7 +111,7 @@ The fields are illustrative. A slash separates contexts and a plus joins discipl
 
 ## 中文
 
-找最接近来信的一项。先记下原话，说清可能的顾虑。只追问会改变答法的证据。缺材料时分别说明不同结果下怎么答，暂不把缺少依据的断言写进回信。表中也有根据反例归纳的停止条件。
+按原信顺序逐问核对。每个子问都记下原话，查阅所有相关条目。没有匹配项时，直接依据原要求、受影响的论断和回答所需的证据作判断。把可能的顾虑与明说的要求分开。只追问会改变答法的证据。缺材料时分别说明不同结果下怎么答，暂不把缺少依据的断言写进回信。表中也有根据反例归纳的停止条件。
 
 学科仅作示例，斜线分隔不同情境，加号连接同一情境的学科。A–G 对应[专题指南](../SKILL.md#中文)的顺序。涉及具体期刊时，须查本稿决定信及适用要求。表中判断不能预测接收。
 

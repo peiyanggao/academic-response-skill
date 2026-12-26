@@ -754,7 +754,7 @@ def related_parts(rows, docs, parts, threshold=5.6):
     """Keep topic combinations within one sentence. Never combine two different requests."""
     candidates = []
     seen = set()
-    for part in parts[:48]:
+    for part in parts:
         for item in related_checks(rows, docs, normalized_units(part), threshold):
             if item["rule"] not in seen:
                 candidates.append(item)
@@ -786,8 +786,10 @@ def limited_suggestions(hits, limit):
 
 
 def suggest_parts(rows, comment, limit=15):
-    """Suggest checks for each visible segment, including those with no match."""
-    check_comment(comment)
+    """Return all segments in order. The per-comment safety limit applies to each segment."""
+    if not isinstance(comment, str) or not comment.strip() or "\0" in comment:
+        raise ValueError("Supply readable comments / 请提供可读意见")
+    rows = list(rows)
     if isinstance(limit, bool) or not isinstance(limit, int) or limit < 0:
         raise ValueError("Use a nonnegative limit / 请输入非负整数")
     # This is punctuation-based. Keep commas, decimals, numbered list prefixes and
@@ -804,8 +806,8 @@ def suggest_parts(rows, comment, limit=15):
         start = sep.end()
     if clean_phrase(comment[start:]):
         pieces.append(comment[start:])
-    if not 1 <= len(pieces) <= 48:
-        raise ValueError("Supply 1 to 48 segments / 每次请提供 1 到 48 个分段")
+    if not pieces:
+        raise ValueError("Supply at least one segment / 请提供至少一个分段")
     result = []
     for index, part in enumerate(pieces, 1):
         hits = suggest(rows, part)
@@ -935,7 +937,7 @@ def main():
                              args.topic, args.rule, args.contains)
             if args.suggest:
                 try:
-                    comment = sys.stdin.read(12001)
+                    comment = sys.stdin.read() if args.by_clause else sys.stdin.read(12001)
                 except (UnicodeError, OSError):
                     parser.error("Cannot read the comment / 无法读取意见")
                 if args.by_clause:

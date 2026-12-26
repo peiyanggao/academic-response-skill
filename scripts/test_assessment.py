@@ -1322,8 +1322,13 @@ class CaseLookup(unittest.TestCase):
         self.assertEqual(lookup.suggest_parts(rows, "External package? 教程", 0),
                          [dict(segment=i, rules=1, matches=[]) for i in (1, 2)])
         self.assertEqual(lookup.suggest_parts(rows, "negative? examples")[0]["rules"], 0)
-        self.assertEqual(len(lookup.suggest_parts([], "abc.\n" * 48)), 48)
-        for bad in ("", " !?! ", None, "a" * 12001, "x\0y", "single\n" * 49):
+        long_note = ("background " * 24 + "?\n") * 55 + "Training overlap?\nUnmatchedSentinel"
+        self.assertGreater(len(long_note), 12000)
+        all_parts = lookup.suggest_parts(iter(rows), long_note, 1)
+        self.assertEqual([p["segment"] for p in all_parts], list(range(1, 58)))
+        self.assertEqual(all_parts[-2]["rules"], 2)
+        self.assertEqual(all_parts[-1]["rules"], 0)
+        for bad in ("", " !?! ", None, "a" * 12001, "x\0y", "short?\n" + "a" * 12001):
             with self.assertRaises(ValueError):
                 lookup.suggest_parts(rows, bad)
         for bad_limit in (-1, True, "2"):
@@ -1372,7 +1377,11 @@ class CaseLookup(unittest.TestCase):
             parts = ask(note, "--by-clause", "--limit", "1")["segments"]
             self.assertEqual([(p["rules"], len(p["matches"])) for p in parts], [(0, 0), (2, 1)])
             self.assertEqual(ask(note, "--by-clause", "--topic", "A")["segments"][1]["rules"], 0)
-            ask((sentinel + "?") * 49, "--by-clause", bad=True)
+            late = ask((sentinel + "?") * 49 + "Training overlap?", "--by-clause", "--limit", "1")["segments"]
+            self.assertEqual([s["segment"] for s in late], list(range(1, 51)))
+            self.assertTrue(all(s["rules"] == 0 for s in late[:-1]))
+            self.assertEqual(late[-1]["rules"], 2)
+            ask(sentinel + "?" + "a" * 12001, "--by-clause", bad=True)
             run("case_lookup", tmp, "--by-clause", bad=True)
             for opts in ([], ['--by-clause']):
                 part = ask('Training overlap?', '--limit', '1', *opts)

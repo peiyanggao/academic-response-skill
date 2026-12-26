@@ -10,7 +10,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "academic-response"
-VERSION = "1.0.1"
+VERSION = "1.0.2"
 INDEX = SKILL / "references" / "sources.md"
 CONTEXTS = INDEX.with_name("contexts.json")
 TOPICS = dict(zip("ABCDEFG", (
@@ -157,6 +157,9 @@ def verify(data, expected, *, paths_and_sizes=False):
     for file in ("SKILL.md", "agents/openai.yaml"):
         require("Academic Response v" + VERSION + " " in (SKILL / file).read_text(encoding="utf-8"),
                 "Inconsistent release version / 版本标记不一致 " + file)
+    score_script = SKILL / "scripts/response_score.py"
+    require(f'RELEASE = "{VERSION}"' in score_script.read_text(encoding="utf-8").splitlines(),
+            "Outdated version on the score chart / 评分图的版本号未同步")
     for row in rules:
         for lang in ("en", "zh"):
             hits = lookup.suggest(rules, row["cue_" + lang])

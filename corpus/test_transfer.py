@@ -10,6 +10,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 from . import pairing, transfer
+from .review_links import build
+from .review_points import author_fragments, inventory
 
 
 def fixture():
@@ -374,6 +376,219 @@ class Identity(unittest.TestCase):
                 transfer_blocked(*paths, set())
 
 
+class FullInventory(unittest.TestCase):
+    """These synthetic records test bookkeeping. They cannot establish real-world recall."""
+
+    def assert_retained(self, src, index):
+        covered = list(index["units"]) + list(author_fragments(src, index))
+        previous = 0
+        for item in sorted(covered, key=lambda v: v["begin"]):
+            a, b = item["begin"], item["end"]
+            self.assertLessEqual(previous, a)
+            self.assertFalse(src.text[previous:a].strip())
+            self.assertTrue(a < b <= len(src.text))
+            for pos in (a, b):
+                self.assertEqual(src.absolute(src.position(pos)), pos)
+            previous = b
+        self.assertFalse(src.text[previous:].strip())
+
+    def test_first_last_unmatched_and_minors(self):
+        blocks = [Pairing.reports, "1. " + Pairing.prompt, "2. Italics.", "Minor points",
+                  "3. What changed? Please explain and report both counts.",
+                  "I am satisfied. However, the caption is missing.",
+                  "Author Rebuttal to Initial comments.", Pairing.prompt, Pairing.answer]
+        self.assertEqual(len(pairing.locate(blocks)[2]), 1)
+        src, data = build(blocks, [Pairing.answer])
+        self.assert_retained(src, data)
+        self.assertEqual({x["label"] for x in data["units"] if x["label"]}, {"1.", "2.", "3."})
+        self.assertGreaterEqual(sum(p["kind"] == "request" and p["label"] == "3." for p in data["units"]), 3)
+        self.assertTrue(any(p["kind"] == "concern" for p in data["units"]))
+        linked = {n for pair in data["links"] if "answer" in pair for n in pair["units"]}
+        self.assertTrue(linked)
+        self.assertEqual({data["units"][n]["label"] for n in linked}, {"1."})
+        self.assertTrue(data["counts"]["publication_units"])
+        self.assertNotIn("caption is missing", json.dumps(data))
+        self.assertNotIn("revised the figure", json.dumps(data))
+
+    def test_no_first_point_filter_even_if_nothing_matches(self):
+        rows = ["%d. Check token%d." % (j, j) for j in range(1, 83)]
+        src, data = build(["Reviewer #2:", *rows, "", "Any other explanation?"])
+        self.assert_retained(src, data)
+        self.assertEqual(data["links"], [])
+        self.assertEqual([u["label"] for u in data["units"] if u["start"] and u["label"]],
+                         [str(j) + "." for j in range(1, 83)])
+        self.assertEqual(data["units"][-1]["kind"], "request")
+        self.assertIn(84, data["low_text"])
+        self.assertEqual(data["status"], "requires_source_review")
+
+    def test_round_speaker_and_repeated_numbers(self):
+        src, idx = build(["Version 0: Reviewer #1: 1. Why?",
+                          "Reviewer #2: 1. Why? 2. Explain.",
+                          "Version 1:", "Reviewer #1:", "1. Why?",
+                          "2. No further comments, but please correct the caption."])
+        self.assert_retained(src, idx)
+        keys = [(idx["sections"][u["section"]]["round"], idx["sections"][u["section"]]["speaker"], u["label"])
+                for u in idx["units"] if u["kind"] == "request"]
+        self.assertEqual(keys, [("V0", "R1", "1."), ("V0", "R2", "1."), ("V0", "R2", "2."),
+                                ("V1", "R1", "1."), ("V1", "R1", "2.")])
+
+    def test_units_do_not_confuse_decimals_and_instruments_with_point_numbers(self):
+        src, idx = inventory(["审稿人2：1. 请核对3.5的单位？2.请说明图注。", "7T measurements.", "3.5 mm."])
+        self.assert_retained(src, idx)
+        self.assertEqual([u["label"] for u in idx["units"] if u["start"] and u["label"]], ["1.", "2."])
+
+    def test_unattributed_and_reply_paraphrases_are_a_separate_queue(self):
+        src, idx = build(["Please define the missing scale.", "Author Rebuttal to Initial comments.",
+                          "Reviewer #1:", "Question 3: What happened to the endpoint?",
+                          "We have now updated this section."])
+        self.assert_retained(src, idx)
+        self.assertEqual({s["role"] for s in idx["sections"]}, {"unassigned", "author"})
+        self.assertEqual(idx["counts"]["attributed_pending"], 1)
+        self.assertFalse(idx["links"])
+        self.assertEqual(len(idx["units"]), 1)
+
+    def test_quoting_a_point_is_not_a_reply(self):
+        src, idx = build([Pairing.reports, Pairing.prompt, Pairing.authors, Pairing.prompt])
+        self.assert_retained(src, idx)
+        self.assertTrue(idx["links"])
+        self.assertEqual({v["status"] for v in idx["links"]}, {"quote_only"})
+        self.assertEqual(idx["counts"]["reply_units"], 0)
+        self.assertFalse(idx["attributed_pending"])
+
+    def test_only_an_identified_appendix_can_precede_its_question_in_file_order(self):
+        from .review_links import link_inventory
+        from .review_points import index_sections
+        src, idx = inventory(["Author response", Pairing.prompt, Pairing.answer,
+                              "Round 1", "Reviewer #1:", Pairing.prompt])
+        self.assertFalse(link_inventory(src, idx)[1]["links"])
+        idx["sections"][-1]["signal"] = "appended_review"
+        _, adjusted = link_inventory(src, index_sections(src, idx["style"], idx["sections"]))
+        self.assertEqual(len(adjusted["links"]), 1)
+        link = adjusted["links"][0]
+        self.assertEqual((link["question"][0][0], link["answer"][0][0]), (6, 3))
+        self.assertIn("check_speaker", link["flags"])
+
+    def test_version_numbers_replayed_in_a_response_appendix(self):
+        src, idx = build(["Version 0:", "Reviewer #1:", Pairing.prompt, "Version 1:",
+                          "Reviewer #1:", "A new question?", "To view a copy of this license",
+                          "Version 0:", "Reviewer #1:", Pairing.prompt, Pairing.answer,
+                          "Version 1:", "Reviewer #1:", "A new question?", "We have revised the text.",
+                          "Version 2:", "Reviewer #1:", "Please explain the new table."])
+        self.assert_retained(src, idx)
+        self.assertEqual([s["round"] for s in idx["sections"] if s["role"] == "reviewer"],
+                         ["V0", "V1", "V2"])
+        self.assertEqual([src.position(s["begin"])[0] for s in idx["sections"] if s["role"] == "author"], [8])
+        self.assertTrue(any(src.position(u["begin"])[0] == 18 for u in idx["units"]))
+
+    def test_unlabelled_text_is_visible_without_claiming_it_is_an_answer(self):
+        second = "Could the authors specify the denominator of the table in the new appendix?"
+        blocks = [Pairing.reports, Pairing.prompt, second, Pairing.authors, Pairing.prompt,
+                  "This interval represents variation between independent sites.", second]
+        src, idx = build(blocks)
+        self.assert_retained(src, idx)
+        self.assertEqual(idx["counts"]["reply_units"], 0)
+        self.assertEqual(len(idx["reading_windows"]), 1)
+        window = idx["reading_windows"][0]
+        self.assertEqual(window["window"][1][0], 6)
+        self.assertEqual(idx["links"][window["link"]]["status"], "quote_only")
+        self.assertNotIn("independent sites", json.dumps(idx))
+
+    def test_publisher_notice_is_visible_without_becoming_a_question(self):
+        notice = ("Open Access This peer review file is licensed under a Creative Commons attribution license. "
+                  "You must give appropriate credit. If another use is not permitted, contact the publisher. "
+                  "To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.")
+        real = "Could the authors clarify the data license?"
+        src, idx = build(["Reviewer #1:", real, notice, "Please retain the revised table.",
+                          "Author response:", notice])
+        self.assert_retained(src, idx)
+        self.assertEqual(len(idx["notice_ranges"]), 2)
+        self.assertEqual(len([u for u in idx["units"] if u["kind"] == "request"]), 2)
+        self.assertTrue(any(u["kind"] == "notice" for u in idx["units"]))
+        self.assertTrue(any(u["kind"] == "notice" for u in idx["author_units"]))
+        self.assertFalse(idx["attributed_pending"])
+        self.assertFalse(idx["links"])
+        src, idx = inventory(["Reviewer #1:", "Please explain the licence, " + notice, real])
+        self.assert_retained(src, idx)
+        self.assertTrue(any(u.get("notice_overlap") and u["kind"] == "request" for u in idx["units"]))
+        src, idx = inventory(["Reviewer #1:", notice.replace("You must", real + " You must")])
+        self.assertFalse(idx["notice_ranges"])
+        self.assertTrue(any(u["kind"] == "request" for u in idx["units"]))
+
+    def test_production_mail_does_not_swallow_reviewers(self):
+        src, idx = inventory(["Reviewer #2:", "Dear authors,", "Please define the two populations.",
+                              "4th July 2024", "Dear authors,", "Your paper will be copyedited next week.",
+                              "Please check the proofs.", "Reviewer #2:", "Where are the definitions?"])
+        self.assert_retained(src, idx)
+        self.assertEqual([(v["role"], src.position(v["begin"])[0]) for v in idx["sections"]],
+                         [("reviewer", 1), ("editor", 4), ("reviewer", 8)])
+        self.assertEqual(idx["sections"][1]["signal"], "production_letter")
+        self.assertEqual([idx["sections"][v["section"]]["role"] for v in idx["units"]
+                          if v["kind"] == "request"], ["reviewer", "editor", "reviewer"])
+
+    def test_missing_tail_or_overlap_is_rejected(self):
+        from .review_points import index_sections
+        src, idx = inventory(["Round 1", "Reviewer #1:", "1. Why?", "Round 2", "Reviewer #1:", "1. Still unclear."])
+        self.assert_retained(src, idx)
+        self.assertEqual({s["round"] for s in idx["sections"]}, {"round-1", "round-2"})
+        with self.assertRaises(ValueError):
+            index_sections(src, idx["style"], idx["sections"][:-1])
+        broken = deepcopy(idx["sections"])
+        broken[-1]["begin"] -= 1
+        with self.assertRaises(ValueError):
+            index_sections(src, idx["style"], broken)
+
+    def test_positioned_header_and_later_round(self):
+        title = "Author Rebuttal to Initial Comments:"
+        prefix = "We have now stated the totals."
+        blocks = ["Reviewer Reports on the Initial Version:", "Referee #1: 1. Explain the totals.",
+                  prefix + "\n" + title, "Reviewer Reports on the First Revision:", "Referee #1: 1. Still unclear."]
+        lo = len(prefix) + 1
+        src, idx = build(blocks, relocated=[(3, lo, lo + len(title), "reply")])
+        self.assert_retained(src, idx)
+        self.assertEqual([src.position(s["begin"])[0] for s in idx["sections"] if s["role"] == "author"], [3])
+        self.assertEqual(idx["sections"][-1]["round"], "report-first")
+        with self.assertRaises(ValueError):
+            inventory(blocks, [(3, 1, lo + len(title), "reply")])
+
+    def test_appendix_after_multiple_decisions_keeps_earlier_question_visible(self):
+        src, idx = build(["Decision Letter:", "Reviewer #1:", Pairing.prompt,
+                          "Second Decision Letter:", "Reviewer #2:", "No further comments.",
+                          "Rebuttal 1", Pairing.prompt, Pairing.answer])
+        self.assert_retained(src, idx)
+        self.assertEqual(len(idx["links"]), 1)
+        link = idx["links"][0]
+        self.assertEqual(link["question"][0][0], 3)
+        self.assertIn("check_round", link["flags"])
+
+    def test_interleaved_late_point_and_unanswered_tail(self):
+        src, idx = build(["Reviewer #1:", "1. Why now?", "Response: We have clarified the timing.",
+                          "2. Why this data source?", "Response: We have explained our choice.",
+                          "Reviewer #2:", "1. The units are missing."])
+        self.assert_retained(src, idx)
+        self.assertEqual([u["label"] for u in idx["units"] if u["start"] and u["label"]], ["1.", "2.", "1."])
+        self.assertEqual([v["answer"][0][0] for v in idx["links"]], [3, 5])
+        self.assertEqual(idx["counts"]["reply_units"], 2)
+        self.assertTrue(all("check_reply_boundary" in v["flags"] for v in idx["links"]))
+
+    def test_repeated_again_in_later_round_remains_separate(self):
+        src, idx = build(["Reviewer Reports on the Initial Version:", "Referee #1:", Pairing.prompt,
+                          "Author Rebuttal to Initial Comments:", Pairing.prompt, Pairing.answer,
+                          "Reviewer Reports on the First Revision:", "Referee #1:", Pairing.prompt])
+        self.assert_retained(src, idx)
+        self.assertTrue(idx["links"])
+        self.assertEqual({v["question"][0][0] for v in idx["links"]}, {3})
+        self.assertTrue(any(src.position(p["begin"])[0] == 9 for p in idx["units"]))
+
+    def test_empty_and_nontext_pages(self):
+        for arg in ([], None, "", [None], "single string"):
+            with self.assertRaises(ValueError):
+                inventory(arg)
+        src, idx = build(["", ""])
+        self.assert_retained(src, idx)
+        self.assertEqual(idx["low_text"], [1, 2])
+        self.assertFalse(idx["units"])
+
+
 class PublicationRun(unittest.TestCase):
     def setUp(self):
         folder = tempfile.TemporaryDirectory()
@@ -430,6 +645,44 @@ class PublicationRun(unittest.TestCase):
         with patch.object(pc, "pdf_text", return_value=(1, ["10.9999/paper-10"])):
             self.assertEqual(pc.run(*self.args)["counts"]["check_paper_identity"], 1)
         self.assertFalse(transfer.read(self.output / "0001.json")["links"])
+
+    def test_interrupted_publication_lookup_still_keeps_all_requests(self):
+        from . import publication_check as pc
+        transfer.save(self.freeze, self.lock)
+        with patch.object(pc, "pdf_text", side_effect=OSError("unreadable")):
+            stats = pc.run(*self.args)
+        self.assertEqual(stats["counts"]["publication_read_failed"], 1)
+        idx = transfer.read(self.output / "review-inventory/0001.json")
+        self.assertTrue(idx["units"])
+        self.assertEqual(idx["counts"]["publication_units"], 0)
+        self.assertNotIn("confidence intervals", json.dumps(idx))
+
+    def test_check_only_blocked_before_screen_or_publication_reads(self):
+        from . import publication_check as pc
+        transfer.save(self.freeze, self.lock)
+        transfer.save(self.work / "snapshot-check/selection.json", {"rows": [self.plan["records"][0]]})
+        with patch.object(pc, "checked_screen") as read1, patch.object(pairing, "checked_screen") as read2:
+            with redirect_stdout(io.StringIO()):
+                pairing.run(self.work, self.freeze, "skill", self.work / "pairs")
+            stats = pc.run(*self.args)
+            self.assertEqual(stats["counts"]["check_only"], 1)
+            self.assertEqual(transfer.read(self.work / "pairs/counts.json")["check_only"], 1)
+            read1.assert_not_called()
+            read2.assert_not_called()
+
+    def test_no_pair_still_gets_inventory_and_zero_counts(self):
+        transfer.save(self.freeze, self.lock)
+        item = transfer.read(self.screen)
+        item["text"] = ["Reviewer #2:", "1. " + Pairing.prompt * 3, "2. Explain.", "3. Fix this."]
+        item.update(units=len(item["text"]), review_chars=sum(len(s.strip()) for s in item["text"]))
+        self.screen.write_text(json.dumps(item))
+        with redirect_stdout(io.StringIO()):
+            pairing.run(self.work, self.freeze, "skill", self.output)
+        stats = transfer.read(self.output / "counts.json")
+        self.assertEqual((stats["candidates"], stats["indexed_papers"], stats["reply_units"]), (0, 1, 0))
+        idx = transfer.read(self.output / "review-inventory/0001.json")
+        self.assertEqual({u["label"] for u in idx["units"] if u["label"]}, {"1.", "2.", "3."})
+        self.assertNotIn("confidence intervals", json.dumps(idx))
 
     def test_incorrect_scope_blocked_before_read(self):
         from . import publication_check as pc

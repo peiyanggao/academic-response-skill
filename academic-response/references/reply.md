@@ -7,7 +7,7 @@
 ### Choose the deliverable
 
 - If the author wants advice, start with the most important gap and why it matters. When the facts are available and a draft is requested, give the point-by-point reply directly. Omit Chinese commentary for an English-only request.
-- For multiple points, even from one editor, match each request to its round, speaker, original number and subquestion. Track the evidence, action, manuscript location and any open question for each. Show this table only if the author needs help coordinating the revision. Explain what shared analyses mean for each comment.
+- For multiple points, even from one editor, match each request to its round, speaker, original number and subquestion. Track the evidence, action, manuscript location and any open question for each. Show this table only if the author needs help coordinating the revision. Explain what shared analyses mean for each comment. If two reviewers both ask about one figure, retain both entries. A quotation in the rebuttal adds no new request. A later “I still cannot find it” needs a separate check against the current file.
 - With a draft alone, check internal consistency. Identify statements that require the original comment, results table or manuscript for verification. A draft’s account of an edit cannot prove it occurred.
 
 ### Attribute numbers and deliverables
@@ -121,7 +121,7 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 ### 选交付形式
 
 - 若作者只想知道怎么回复，先说最值得处理的缺口及原因。作者已提供事实并要成稿时，直接给逐点回复。只要求英文成稿时省略中文讲解。
-- 有多条意见时，即使出自同一位编辑，也要按轮次、发言人、原编号和子问题逐一对应，分别记录证据、行动、当前稿位置和遗留项。只在作者需要统筹修回时展示表格。共用一个分析时，每处仍要说明它对这条意见意味着什么。
+- 有多条意见时，即使出自同一位编辑，也要按轮次、发言人、原编号和子问题逐一对应，分别记录证据、行动、当前稿位置和遗留项。只在作者需要统筹修回时展示表格。共用一个分析时，每处仍要说明它对这条意见意味着什么。两位审稿人问同一张图，两处都要答。回信复述原话不另算一问。下一轮说“还是找不到”时，另列追问，核对当前文件。
 - 若只收到拟回复，检查其内部一致性，并明确哪些声明还要对照原意见、结果表或修订稿才能核验。不要因为信里写了某项改动，就认定它已发生。
 
 ### 核准数值出处和交付材料
