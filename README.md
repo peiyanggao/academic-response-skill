@@ -6,11 +6,13 @@
 
 Academic Response helps you work through a decision letter, plan revisions and draft a point-by-point reply. It can also check a reply you’ve written against your revised manuscript.
 
-The original case collection links **2,511 selected questions** to replies and published passages from **2,388 papers in 24 journals**, including *Nature*, *Nature Genetics* and *Nature Methods*. It includes just one selected question for 2,285 papers. The [98 practical checks](academic-response/references/patterns.md#english) are prompts for reviewing evidence. For each new letter, start with every original point, including questions with no matching example. See the [selection and coverage audit](docs/validation.md#review-material).
+We indexed all the text we could extract from the peer review files available for **2,427 papers in 24 journals**, including *Nature*, *Nature Genetics* and *Nature Methods*. The index preserves the order of the correspondence, including minor comments, follow-up questions and requests we could not match to an author’s reply. [What the index covers](docs/validation.md#review-material)
+
+One numbered comment can contain several requests. Academic Response checks each one against your reply, even when none of the [98 practical checks](academic-response/references/patterns.md#english) applies.
 
 The material covers seven article types, including Brief Communications and Registered Reports. A model assigned 2,095 papers to 28 fields, including genetics, medicine, physics and climate science.
 
-The [development material](docs/validation.md) is larger than the searchable library. The [journal guide](academic-response/references/journals.md#english) covers 21 journals. The [portable case index](academic-response/references/sources.md) contains **64 issues from 16 papers in six journals**. Search hints can miss a request. Check the full comment before drafting.
+The download includes a [journal guide](academic-response/references/journals.md#english) covering 21 journals and a [searchable case library](academic-response/references/sources.md) with **64 issues from 16 papers in six journals**. The original review files and the full-text index remain local.
 
 ## What it can do
 
@@ -68,11 +70,13 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 
 收到审稿意见后，哪些地方需要改，哪些问题用现有结果就能解释？这个技能可以帮你逐条判断、安排修稿、起草回信。已经写好回复的，也可以拿它和修订稿逐项核对。
 
-初版案例库从 *Nature*、*Nature Genetics*、*Nature Methods* 等 **24 本期刊、2,388 篇论文**中选取了 **2,511 个问题**，对照作者回复和发表稿。其中 2,285 篇各选一问。[98 条核查要点](academic-response/references/patterns.md#中文)用于提示应核对的证据。处理新来信时，先列出原信的全部问题，找不到相近案例的也要答。详见[选例与覆盖核查](docs/validation.md#review-material)。
+我们整理了 *Nature*、*Nature Genetics*、*Nature Methods* 等 **24 本期刊、2,427 篇论文**的同行评审材料，把现有文件中能提取的全部文字按原文顺序编入索引。次要意见、后续轮次的追问，以及找不到对应作者回复的意见，都保留在内。[材料范围与统计方法](docs/validation.md#review-material)
+
+一条审稿意见里可能有好几个问题。技能会把它们拆开，逐一核对你的回信。即使在 [98 条核查要点](academic-response/references/patterns.md#中文)里找不到对应项，也会把这条要求列入清单。
 
 这些材料涵盖简报、注册报告等七种稿型。其中 2,095 篇论文由模型标注学科，涉及遗传学、医学、物理学、气候科学等 28 个领域。
 
-[开发材料](docs/validation.md)的规模大于随包可查的案例库。[期刊指南](academic-response/references/journals.md#中文)收录 21 本期刊的例子。[随包案例索引](academic-response/references/sources.md)可查 **6 本期刊、16 篇论文的 64 个问题**。检索提示可能漏项，写回复前仍要通读来信。
+下载包中的[期刊指南](academic-response/references/journals.md#中文)收录了 21 本期刊的例子，[案例库](academic-response/references/sources.md)可查 **6 本期刊、16 篇论文的 64 个问题**。原始审稿文件和全文索引不随包分发。
 
 ## 它能帮你做什么
 

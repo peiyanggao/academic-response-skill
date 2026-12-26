@@ -4,47 +4,61 @@
 
 ## Review material
 
-We selected individual review questions and traced each one to an author response and a passage in the published paper. Some questions survive only as paraphrases in the response. We counted each paper once, even if we examined several questions or rounds. The material comes from published papers with accessible peer review records. It cannot tell us how often a particular reply led to acceptance.
+### What we indexed
 
-Two groups contributed 2,095 papers with 2,145 questions and 293 papers with 366 questions. Together they covered 24 journals. The first group covered 22, and the second added *Nature Biotechnology* and *Nature Chemical Engineering*.
+The [local index](../corpus/README.md#english) covers **2,427 papers in 24 journals**. We counted each DOI once across the main set of 2,411 papers and a separate set of 16 earlier papers. The main set includes 23 papers that had no case card in the original collection.
 
-**What the historical totals measure.** Of the 2,388 papers represented, 2,285 had one selected question, 90 had two, nine had three, three had four and one had seven. The old search favored comments repeated in the reply with a topic cue and a nearby action. It could miss short, unquoted or unanswered points and later rounds. A card ending in “01” denotes the first selection for that paper. The underlying comment may appear anywhere in the letter.
+For each paper we kept the position of every nonempty passage we could extract from the available review files, in its original order. This includes editorial requests, minor comments, unnumbered points and follow-up rounds. We kept passages even when we could find no corresponding reply, published passage or matching check.
 
-In the first group, 1,049 single-selection papers already had multiple possible pairs in the earlier search. Across all single-selection papers in that group, the question and reply positions identified one unambiguous candidate in 1,008 cases. In 485 of those cases the candidate came after the first one. Candidate order alone cannot identify the first actual request in a paper.
+The automated search flagged 248,728 possible reviewer passages in the main set and 1,353 in the earlier set. One request can span several passages, and a single passage can contain several requests. Quotations can repeat the same point. We therefore have no verified count of distinct questions. We have not manually matched every request to a reply and a change in the paper. Missing attachments and pages with little extractable text also limit what we can recover.
 
-**Subsequent coverage work.** The [local workflow](../corpus/README.md#english) now indexes all available review sections before seeking replies or published wording. It keeps unassigned text, potential quotations, missing matches and low-text pages visible. The retrospective pass included 2,411 eligible development papers, including 23 with no prior card, and tracked 16 earlier development papers separately. The table below still reports the original selections. Text fragments and possible matches supply no new evaluation denominator or evidence that a response was sufficient.
+### How we counted the original examples
 
-| Journal | Papers | Questions |
-|---|---:|---:|
-| Nature | 1,433 | 1,471 |
-| Nature Genetics | 278 | 295 |
-| Nature Methods | 215 | 230 |
-| Nature Immunology | 111 | 121 |
-| Nature Cell Biology | 86 | 86 |
-| Nature Medicine | 68 | 84 |
-| Nature Biomedical Engineering | 61 | 61 |
-| Nature Computational Science | 44 | 52 |
-| Nature Aging | 24 | 28 |
-| Nature Nanotechnology | 10 | 10 |
-| Nature Machine Intelligence | 8 | 11 |
-| Nature Metabolism | 8 | 15 |
-| Nature Cancer | 7 | 7 |
-| Nature Chemistry | 6 | 6 |
-| Nature Materials | 6 | 7 |
-| Nature Photonics | 6 | 6 |
-| Nature Geoscience | 4 | 4 |
-| Nature Catalysis | 3 | 4 |
-| Nature Climate Change | 3 | 3 |
-| Nature Food | 2 | 4 |
-| Nature Neuroscience | 2 | 2 |
-| Nature Biotechnology | 1 | 1 |
-| Nature Chemical Engineering | 1 | 1 |
-| Nature Water | 1 | 2 |
-| Total | 2,388 | 2,511 |
+The original collection contained **2,511 case cards from 2,388 papers**. Each card recorded a selected exchange and could include several requests. For example, a reviewer might ask the authors to report the sample size and explain the exclusions in the same comment. A single card could cover both.
 
-We used 28 model-inferred subject labels for the first group. A paper could have several labels. Examples supporting the [98 checks](../academic-response/references/patterns.md#english) spanned 27 of them. The main set of examples comprised 450 questions from 405 papers, including 64 unresolved questions that illustrate where an inference should stop. Another 1,695 questions in this group were mapped to checks later. The second group contributed 366 selections to the historical table and was outside that mapping.
+Of the 2,388 papers, 2,285 had one card, 90 had two, nine had three, three had four and one had seven. The new index flags multiple possible reviewer passages in 2,281 of the 2,285 papers that had one card. The old search favored comments quoted in a reply near a description of what the authors did. It could miss short, unquoted or unanswered points and later rounds. A card numbered “01” could come from anywhere in a letter.
 
-The [journal guide](../academic-response/references/journals.md#english) gives two examples each for 21 journals. The [format guide](../academic-response/references/formats.md#english) covers seven article types. Neither guide establishes a journal's requirements. The [case library](../knowledge/index.md#english) is a separate selection of 64 questions from 16 earlier papers. We keep the full review files and individual evaluation records out of the repository.
+The first group contributed 2,145 cards from 2,095 papers in 22 journals. The second contributed 366 cards from 293 papers and added *Nature Biotechnology* and *Nature Chemical Engineering*. In the first group, the earlier search found multiple possible pairs for 1,049 papers that had one card. We could locate a single unambiguous match for 1,008 of the single-card papers using the positions of the comment and reply. In 485 of those cases the match came after the first candidate.
+
+### Coverage by journal
+
+The indexed total includes the earlier papers. The last two columns describe the original selection from the main set. Each paper counts once regardless of the number of review rounds.
+
+| Journal | Indexed papers | Earlier papers included | Papers with original cards | Original cards |
+|---|---:|---:|---:|---:|
+| Nature | 1,439 | 3 | 1,433 | 1,471 |
+| Nature Genetics | 287 | 3 | 278 | 295 |
+| Nature Methods | 221 | 2 | 215 | 230 |
+| Nature Immunology | 112 | 0 | 111 | 121 |
+| Nature Cell Biology | 91 | 0 | 86 | 86 |
+| Nature Medicine | 73 | 5 | 68 | 84 |
+| Nature Biomedical Engineering | 63 | 1 | 61 | 61 |
+| Nature Computational Science | 45 | 0 | 44 | 52 |
+| Nature Aging | 26 | 2 | 24 | 28 |
+| Nature Nanotechnology | 10 | 0 | 10 | 10 |
+| Nature Metabolism | 9 | 0 | 8 | 15 |
+| Nature Machine Intelligence | 8 | 0 | 8 | 11 |
+| Nature Cancer | 7 | 0 | 7 | 7 |
+| Nature Chemistry | 6 | 0 | 6 | 6 |
+| Nature Materials | 6 | 0 | 6 | 7 |
+| Nature Photonics | 6 | 0 | 6 | 6 |
+| Nature Geoscience | 4 | 0 | 4 | 4 |
+| Nature Catalysis | 3 | 0 | 3 | 4 |
+| Nature Climate Change | 3 | 0 | 3 | 3 |
+| Nature Neuroscience | 3 | 0 | 2 | 2 |
+| Nature Food | 2 | 0 | 2 | 4 |
+| Nature Biotechnology | 1 | 0 | 1 | 1 |
+| Nature Chemical Engineering | 1 | 0 | 1 | 1 |
+| Nature Water | 1 | 0 | 1 | 2 |
+| Total | 2,427 | 16 | 2,388 | 2,511 |
+
+### How we developed the guidance
+
+A model assigned the first 2,095 papers to 28 fields, allowing multiple labels per paper. Examples supporting the [98 checks](../academic-response/references/patterns.md#english) spanned 27 fields. The core set comprised 450 cards from 405 papers, including 64 unresolved cases that illustrate where an inference should stop. We later mapped another 1,695 cards to checks. The 366 cards in the second group were outside that mapping.
+
+The [journal guide](../academic-response/references/journals.md#english) gives two examples each for 21 journals. The [format guide](../academic-response/references/formats.md#english) covers seven article types. Neither guide establishes a journal's requirements. The [case library](../knowledge/index.md#english) presents 64 issues from the 16 earlier papers. The original review files, full-text index and individual evaluation records remain outside the repository.
+
+These records come from published papers with accessible review files. They cannot tell us how often a particular reply led to acceptance.
 
 The [README example](../README.md#english) uses the [published HUNT study](https://www.nature.com/articles/s41586-025-09841-y). [Anonymous Referee 2](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09841-y/MediaObjects/41586_2025_9841_MOESM4_ESM.pdf#page=2) asked about transferring cutoffs and about age-specific predictive values. The [authors’ replies](https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09841-y/MediaObjects/41586_2025_9841_MOESM4_ESM.pdf#page=8) span pages 8–10. The authors referred to Supplementary Table 8, which appears as [Extended Data Table 8](https://www.nature.com/articles/s41586-025-09841-y/tables/8) in the published article. The sample letter is a retrospective rewrite. It supplies no independent evaluation of the skill.
 
