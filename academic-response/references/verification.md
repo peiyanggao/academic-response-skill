@@ -10,6 +10,8 @@ A letter can impose a firm display limit while suggesting one particular figure 
 
 ### Cross-check figures, tables and text
 
+For an actual [figure revision](figures.md#english), keep the source change, exported panel, manuscript placement and reply as separate checks. A source script alone cannot establish what the reviewer can see.
+
 - Compare the requested subject with the actual scope of the evidence. For two time intervals, verify both pairs of endpoints. Preserve a general label such as “time taken” unless more is established. Calling it a primary outcome requires author confirmation or a protocol or methods definition. An extra time measure in a table cannot rename the primary outcome.
 - Separate the current output, draft reply and revised manuscript. Confirm the same subject and version before correcting a draft from a results table. If versions or definitions are unclear, explain the discrepancy, keep undisputed material and name one primary source that can resolve it.
 - When numbers conflict, trace the table or figure cited in the earlier letter to its original run. Align data versions, inclusion criteria, calculations and aggregation. A new run can establish today’s result. Agreement alone cannot explain an earlier error. If records are incomplete, separate the verifiable correction from the unrecoverable cause.
@@ -73,6 +75,8 @@ Fourteen presentation issues from ten papers, plus examples D04.2 and D16.2 on c
 一封信里可以同时有必须遵守的展示项上限和建议移出的某张图（D11.4）。审稿人明确说可选的主图调整仍是建议（D09.4）。保留原文里的限定词，单独检查每项要求。若问题仅是编辑排版，给出精确动作即可。
 
 ### 图表和正文怎样交叉核对
+
+需要[实际改图](figures.md#中文)时，分别核对源文件修改、导出图、稿内位置和回信。只看绘图脚本无法确认审稿人能在图中看到什么。
 
 - 对照请求的对象与证据实际覆盖的对象。有两个时间间隔时，分别核对起点与终点。作者只说“耗时”就先保留这一层描述。要写“主要结局”，须有作者确认或方案、方法中的定义。表里多了一个时间指标，不能凭此改变主要结局的名称。
 - 分清当前输出、拟回复和实际修订稿。先确认同一对象、同一版本，才用结果表纠正草稿。若版本或口径未明，写出双方差在哪里，暂留无争议的部分，给出一处能裁决冲突的原始位置。

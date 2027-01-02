@@ -10,16 +10,19 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "academic-response"
-VERSION = "1.0.2"
+VERSION = "1.1.0"
 INDEX = SKILL / "references" / "sources.md"
 CONTEXTS = INDEX.with_name("contexts.json")
 TOPICS = dict(zip("ABCDEFG", (
     "measurement", "comparison", "statistics", "generalization",
     "bias", "claims", "verification",
 )))
-GUIDES = (*TOPICS.values(), "reply", "decision", "followups", "sources", "assessment", "methods", "strategy", "patterns", "formats", "journals", "chat")
+GUIDES = (*TOPICS.values(), "reply", "decision", "followups", "sources", "assessment", "methods", "strategy", "patterns", "formats", "journals", "chat", "figures", "figure-data")
 HELPERS = ("scripts/docx_evidence.py", "scripts/percentage_counts.py", "scripts/case_lookup.py", "scripts/response_score.py",
-           "scripts/audit_plan.py", "scripts/threshold_check.py")
+           "scripts/audit_plan.py", "scripts/threshold_check.py",
+           "scripts/figure_edits.py", "scripts/figure_check.py", "scripts/figure_data.py",
+           "scripts/reply_check.py", "scripts/revision_marks.py", "scripts/review_coverage.py",
+           "scripts/claim_review.py")
 FILES = ("SKILL.md", "agents/openai.yaml", "references/contexts.json") + tuple(f"references/{name}.md" for name in GUIDES) + HELPERS
 
 

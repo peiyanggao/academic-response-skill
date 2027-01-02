@@ -1,6 +1,6 @@
-# Academic Response v1.0.2 · Sources and evaluation
+# Academic Response v1.1.0 · Sources and evaluation
 
-[Project overview](../README.md) · [Skill instructions](../academic-response/SKILL.md) · [Release](https://github.com/peiyanggao/academic-response-skill/releases/tag/v1.0.2)
+[Project overview](../README.md) · [Skill instructions](../academic-response/SKILL.md) · [Earlier release v1.0.2](https://github.com/peiyanggao/academic-response-skill/releases/tag/v1.0.2)
 
 ## Review material
 
@@ -89,16 +89,80 @@ Two text-only trials used fictional material. The Chinese trial flagged an unsup
 
 The [skill folder](../academic-response/SKILL.md) follows the [Agent Skills format](https://agentskills.io/specification). Python helpers are optional. In a chat that cannot load a skill, paste the [standalone prompt](../academic-response/references/chat.md#english) and de-identified excerpts. The prompt alone cannot access the case library, files or scoring scripts.
 
+### Revising figures
+
+The [figure guide](../academic-response/references/figures.md#english) draws on existing cases about labels, placement and inconsistent figures. The candidate adds figure-specific search cues. The historical search trials above do not evaluate these additions. The [source tests](../scripts/test_figures.py) use fictional inputs to exercise literal edits, panel swaps, rejection of ambiguous changes, placed-size calculations, bilingual prompts and optional file readers. PDF and raster integration tests need PyMuPDF and Pillow. Without those libraries the associated tests are skipped.
+
+In a fictional Python example, one unit label was wrong, large markers obscured interval endpoints and the series relied on color. We changed the script, caption and Results excerpt. For each version we checked ten plotted means and twenty interval endpoints against the supplied summaries. We also checked the interval positions in the exported PDF and inspected both series in grayscale. At the chosen width of 89 mm the tick labels increased from 5.5 to 7.5 points. This exercise used a local test width and verified summaries. It did not evaluate statistical estimation or journal compliance.
+
+A separate session of the same model tried an earlier candidate with a fictional R chart and a panel swap. It changed the R function, text and response while keeping the original review quotation. R was unavailable, so rendering and assembly remained unverified. In an SVG label exercise, font substitution in one viewer crowded the original and revised labels. Check the rendering in the intended application. These exercises establish neither general accuracy nor an advantage over earlier releases. No human author participated.
+
+In a second fictional trial, another session of the same model reviewed a two-panel proof. The editor allowed a legend correction only. The session kept the axes intact, gave the sample size at each site and distinguished means with standard deviations in seconds from medians with quartiles in minutes. It removed unsupported claims of additional observations, approval and submission. Its note to the author flagged the missing manuscript. The English reply would be clearer if it explicitly limited its finding to the supplied axes and legend. Neither trial establishes that the manuscript was checked throughout.
+
+### What we checked for v1.1.0-rc2
+
+We used earlier development material to refine the figure guide. We screened existing position and topic records for 400 papers. Software loaded the review text, including replies, for ten of them. The model first saw selected reviewer passages from these ten and recorded the checks to make for three papers. It then compared the three comments with the authors’ replies, published figures, legends and nearby text. All three papers had contributed to earlier development. This exercise added no papers to the counts above. We did not open reserved cases.
+
+Three distinctions mattered. One panel can have its own problem as well as a problem shared by a whole row. A band around a theoretical prediction does not tell us the uncertainty of each measurement. Authors may omit error bars for different reasons in adjacent panels. We revised the guidance and search cues on these examples. Five PDF pages supplied 16 selected regions for checking labels. Two image regions required visual inspection. A separate crop showed why text crossing a boundary needs a warning. The model chose the regions and inspected the results. This exercise cannot estimate performance on new reviews.
+
+For a separate fictional exercise, a fresh session of the same model received a three-panel proof, a script, supplied means and a draft reply. It corrected a unit and a duplicated legend entry, kept the new panel order, and narrowed a claim about every setting to 12 of 15 filtered means. The reply used 136 words including headings. We checked all 30 plotted means and three tolerance bands in each exported PDF against the supplied summaries and figure specification. Individual runs were unavailable. When we placed the old figure under the revised wording, the panel checks flagged the two affected regions. When we reduced the revised figure from 183 mm to 146 mm, all three panels fell below the example’s 7-point threshold. These placement checks used a mock manuscript. No independent author or journal evaluated the revision.
+
+We also reversed two legend labels on purpose. A search over the panel found both names and gave no warning. After checking the series definitions, we selected one region per symbol and specified the expected label in each. The helper flagged both reversed labels. The legend had shifted when text widths changed, so we checked the region boundaries against the new export. This test depends on an author or model supplying the correct mapping and inspecting the symbols.
+
+### What changed in v1.1.0-rc3
+
+The [reply guide](../academic-response/references/reply.md#english) checks each action and object at each claimed destination. The optional local wording check uses selected line ranges and literal phrases. A missing phrase can be a paraphrase. A match can have a different subject, scope or direction. A separate local helper marks short plain-text changes for review. The figure tool flags possible collisions between PDF text boxes even when a reader extracts two labels as one line. Grayscale, visibility and correct associations still require inspection at the intended width.
+
+The [fictional tests](../scripts/test_revision.py) distinguish live text from deletions, earlier wording from new content and an existing label from a legible one. They also check both readings of short inline changes. Run `python3 -I -B scripts/test_revision.py`. Five placement tests require PyMuPDF. These tests check specific behaviors and do not estimate accuracy on new manuscripts.
+
+### What changed in v1.1.0-rc4
+
+The [reply guide](../academic-response/references/reply.md#english) now starts from the source comments. The [coverage helper](../academic-response/scripts/review_coverage.py) screens numbered points, unlabelled lines, skipped material and explicitly mapped subparts. It reports possible gaps and does not infer what counts as a sufficient scientific answer. An answer may be justified without performing the requested extra analysis.
+
+The [marking helper](../academic-response/scripts/revision_marks.py) can compare a simple, actually rendered HTML fragment with the intended original, new text and exact marked spans. The [wording helper](../academic-response/scripts/reply_check.py) can use a separate accepted passage as the current text. These tools do not fetch files or run a browser. Manual inspection remains essential for visual claims, spacing, equations, provenance, complex markup and the author's target application.
+
+Run `python3 -I -B scripts/test_delivery.py` for [fictional regression cases](../scripts/test_delivery.py). The checks cover different speakers using the same number, headings without answers, missed parts, cross-references, escaped symbols and the loss of live text or formatting. New evaluation manuscripts, drafts and ratings remain outside the package.
+
+### What changed in v1.1.0-rc5
+
+Draft each claim from its final passage, then test whether the passage could be true while the letter is wrong. Check whether the reviewer gets the actual answer without the heading or author notes. For a disputed figure, verify both the meaning of a mark and whether it belongs there. The [reply guide](../academic-response/references/reply.md#english) includes optional local checks. They compare wording and selected clauses, flag potential changes in scientific meaning and require separate evidence locations for disputed layers when a layer record is supplied. They cannot verify semantics, authorial intent or scientific truth.
+
+Run `python3 -I -B scripts/test_meaning.py` for [fictional regression tests](../scripts/test_meaning.py). These exercise claim comparisons, limits of evidence, figure records, direct answer locations and counterexamples. Language cues are fallible, particularly outside English. Inspection of the source, the actual final copy and each independent request remains necessary.
+
+### What changed in v1.1.0-rc6
+
+Give a recoverable answer to every requested decision, reason, operation and consequence. Attach each scientific statement to the smallest sufficient passage or visible feature. Check each additional location separately, including the action claimed there. Use the short examples and optional tools in the [reply guide](../academic-response/references/reply.md#english). The narrower queues identify potential statement, site, subquestion and panel mismatches for reading. The broad language cues remain available. A missing or quiet signal cannot establish support, final rendering or completeness.
+
+Run `python3 -I -B scripts/test_alignment.py` for [fictional contrasts](../scripts/test_alignment.py). They exercise clipped qualifications, borrowed evidence, object-specific answers, attribution of tests, disputed marks and comparator rendering. These are developer checks. They provide no estimate of accuracy on independent manuscripts. Independent test material, drafts and scores stay outside the skill.
+
+### What changed in v1.1.0-rc7
+
+Check an assertion against both its scientific source and the edited copy. When an answer describes a change in position, verify the old wording independently. Match each limitation to its own subject and time window. Read past the last quoted part of a request. Check the requested location on the exported page. A separate answer and output check can distinguish an explanation from a completed task.
+
+The optional [reply comparison](../academic-response/scripts/reply_check.py) flags possible shifts in objects, conditions, interval definitions, agreement claims and previous positions. The [coverage check](../academic-response/scripts/review_coverage.py) can call attention to overlooked text between quoted requests and a possible mismatch in the requested output. The [figure check](../academic-response/scripts/figure_check.py) can distinguish matching text elsewhere on a PDF page. All three tools depend on source selection. Absence of an alert does not validate an answer. The [guide](../academic-response/references/reply.md#english) describes the limits.
+
+### What changed in v1.1.0-rc8
+
+The coverage check recognizes explicit completed labelling actions and distinguishes an entire figure from a request for a location inside the artwork. Validation used a frozen runtime. Development examples test the behavior of diagnostic cues. They do not measure the accuracy of replies to new papers.
+
+### What we checked for v1.1.0
+
+Two models from one provider each drafted a reply and proposed edits for the same five public first submissions. Each saw all 11 available first-round referee reports across those five papers, one paper per fresh session. The task excluded later replies and revisions. A separate model session for each paper assessed both drafts with model labels hidden. The scoring plan and 176 component requests were fixed before drafting. A coordinator checked flagged material and sampled supported statements against the sources. Several requests share the same evidence.
+
+In the frozen rc8 trial, reviewers rated 307 of 352 responses complete and 45 partial. A justified limitation could count as a complete answer. Of 247 statements describing specific scientific content in a proposed revision, 219 were supported, 24 exceeded the evidence and four conflicted with the material. Of 32 figure-related judgments, 22 had independent support, seven identified an evidence gap, two lacked support and one conflicted with the diagram. These counts describe model judgments on this sample. They cannot establish typical accuracy, independent expert agreement or readiness for submission.
+
+The release adds checks for deletions that cross source boundaries, values attributed to the wrong section, ambiguous counting units and changes in evidence strength. When reading a diagram, trace each connector to its actual destination. Separate targeted exercises follow the original trial. The original scores remain unchanged. No source papers, individual evaluations or responses from these exercises ship in the skill.
+
 ## Release checks
 
 Run these commands from the project root with Git and Python 3 available. The build requires a new output path.
 
 ```sh
 python3 -B scripts/check_repo.py --paths-and-sizes
-python3 -B scripts/build_skill.py --paths-and-sizes --zip dist/academic-response-v1.0.2.zip
+python3 -B scripts/build_skill.py --paths-and-sizes --zip dist/academic-response-v1.1.0.zip
 ```
 
-Pushes to `main` use the same inventory checks with `--staged`. They run the source tests and compare paths and byte counts. Equal-size changes can go undetected. The ZIP contains only the 27 runtime files under `academic-response/`. The release check runs locally with `--require-private` to screen the candidate against reserved records. The private database and source documents stay off GitHub.
+Pushes to `main` use the same inventory checks with `--staged`. They run the source tests and compare paths and byte counts. Equal-size changes can go undetected. The ZIP contains only the 36 runtime files under `academic-response/`. The release check runs locally with `--require-private` to screen the candidate against reserved records. The private database and source documents stay off GitHub.
 
 ### Refreshing the README chart
 

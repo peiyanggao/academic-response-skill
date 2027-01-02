@@ -296,8 +296,12 @@ def main():
         check_archive(root, archive, paths_and_sizes=opts.paths_and_sizes)
         # Never execute an archive whose contents have only been checked by size.
         test_args = [] if opts.paths_and_sizes else [str(archive)]
-        for script in ("scripts/test_runtime.py", "scripts/test_assessment.py"):
+        for script in ("scripts/test_runtime.py", "scripts/test_assessment.py", "scripts/test_delivery.py"):
             subprocess.run([sys.executable, "-B", script, *test_args], cwd=root, check=True)
+        subprocess.run([sys.executable, "-B", "scripts/test_figures.py"], cwd=root, check=True)
+        subprocess.run([sys.executable, "-B", "scripts/test_revision.py"], cwd=root, check=True)
+        subprocess.run([sys.executable, "-B", "scripts/test_meaning.py"], cwd=root, check=True)
+        subprocess.run([sys.executable, "-B", "scripts/test_alignment.py"], cwd=root, check=True)
         subprocess.run([sys.executable, "-B", "scripts/test_stars.py"], cwd=root, check=True)
         if (root / "corpus").is_dir():
             suites = (["corpus.test_release.PrivateScreenTest", "corpus.test_transfer"] if opts.paths_and_sizes

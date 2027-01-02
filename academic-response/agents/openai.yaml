@@ -1,4 +1,4 @@
 interface:
-  display_name: "Academic Response v1.0.2 · 回复学术审稿意见"
-  short_description: "Draft or audit replies to reviewers / 解读审稿意见，逐项起草或评阅回信"
-  default_prompt: "Use $academic-response to draft or review a concise, well-organized reply that answers every question accurately and supports each claim. / 请用 $academic-response 逐条起草或核对回信，做到准确、精炼、有条理、有依据、不编造不漏答。"
+  display_name: "Academic Response v1.1.0 · 回复学术审稿意见"
+  short_description: "Revise figures and draft or audit replies / 按审稿意见改图、起草或评阅回信"
+  default_prompt: "Use $academic-response to answer each reviewer’s questions concisely, verify each claim against the original and revised evidence, and check the requested changes where they belong. / 请用 $academic-response 逐条精炼实答，对照原稿、改稿和依据核实每项主张，检查要求的改动是否落实在指定位置。"

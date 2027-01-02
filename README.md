@@ -1,6 +1,6 @@
 <a id="english"></a>
 
-# Academic Response Skill v1.0.2
+# Academic Response Skill v1.1.0
 
 **Keep every reply accurate, concise, well organized and grounded in evidence. Invent nothing and address every question.**
 
@@ -18,10 +18,27 @@ The download includes a [journal guide](academic-response/references/journals.md
 
 - **Read a decision letter.** Pick out each question, identify which claim or figure it concerns and distinguish an editorial requirement from a reviewer’s suggestion.
 - **Plan revisions.** Decide what the existing results can answer, when another analysis would help and when to narrow a claim.
-- **Write a reply.** Keep the original numbering, explain what changed and where, or give the evidence for disagreeing with a suggestion.
-- **See manuscript edits.** In Revised text, deletions appear in ~~strikethrough~~ and additions in **bold**. Unchanged wording stays plain.
+- **Revise figures.** Check what a disputed symbol means and whether it belongs on that panel. Preserve unresolved features. Make supported edits to a copy and compare the export, caption and text with the reply. [Figure revision guide](academic-response/references/figures.md#english)
+- **Write a reply.** Give a direct answer to each subquestion before describing edits. Match each claim to the exact passage or figure. Keep the same measure, comparison, direction and uncertainty. Distinguish a reason offered in the reply from one actually added to the paper. [Check a reply](academic-response/references/reply.md#english)
+- **See manuscript edits.** In Revised text, deletions appear in ~~strikethrough~~ and additions in **bold**. Keep common wording plain and mark the shortest meaningful change.
 - **Check your draft.** Flag unanswered questions, conflicting numbers and revisions described as complete while still in progress. You can also request a seven-part assessment and a radar chart.
 - **Handle a second round.** Compare the new comments with your previous reply and identify what the reviewer still wants to know.
+
+## Try a figure revision
+
+> The reviewer cannot see the intervals in Fig. 2b or tell the two lines apart in grayscale. Here are the plot, code and caption. Revise copies, check the output at the intended width and draft a reply. Tell me what you could verify.
+
+The skill checks whether the symbols obscure the intervals, whether the chart includes them and what they mean. If the estimates are available, it can revise the plotting code and check a fresh export. With a screenshot alone, it can identify visible problems and propose edits. It cannot reconstruct observations from the image.
+
+For a multipanel PDF, specify which panels the reviewer means. The skill can check their labels separately, flag text cut by a panel boundary and distinguish a full legend entry from a word inside another entry. It also flags large overlaps between extractable text boxes. Test the actual reading task on the placed page. A plot embedded as a bitmap still needs visual inspection.
+
+> Both names appear in the legend, but the reviewer thinks the curves are reversed. Trace each series from the data column to its line and symbol. Check the wording next to each symbol separately. Keep the data unchanged and flag any mapping you cannot confirm.
+
+If two labels trade places, a search across the whole panel can still find both. For a PDF with selectable labels, use [one region per legend entry](academic-response/references/figures.md#english). Check the arrangement again after export. The text check alone cannot tell which series a symbol represents.
+
+> Only Fig. 4b should change from centimetres to millimetres. Here are the verified results, partially edited code and old caption. Check every point and interval, leave Fig. 4a alone, and distinguish changes to the code from changes you can see in the exported figure.
+
+The skill includes a [plot input check](academic-response/references/figure-data.md#english). It compares the supplied results with the numbers used for plotting. With repeated SVG labels, identify the target group or text element in the source. Inspect the final figure for clipping and legibility.
 
 ## An Alzheimer’s disease study in *Nature*
 
@@ -46,17 +63,19 @@ Adapted from Aarsland et al. and Anonymous Referee 2 under [CC BY 4.0](https://c
 
 ## Download and use the skill
 
-**1. Download the skill.** [Download v1.0.2 (ZIP)](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0.2/academic-response-v1.0.2.zip), unzip it and import the `academic-response/` folder into an agent that supports `SKILL.md`. To get the full source code, run this command.
+The [skill folder](academic-response/SKILL.md) and the ZIP include the figure tools. Review the exported copy alongside the reply before submission. See [evaluation and limits](docs/validation.md#what-we-checked-for-v110).
+
+**1. Download the skill.** [Download v1.1.0 (ZIP)](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.1.0/academic-response-v1.1.0.zip), unzip it and import the `academic-response/` folder into an agent that supports `SKILL.md`. To get the full source code, run this command.
 
 ```sh
-git clone --depth 1 --branch v1.0.2 https://github.com/peiyanggao/academic-response-skill.git
+git clone --depth 1 --branch v1.1.0 https://github.com/peiyanggao/academic-response-skill.git
 ```
 
 **2. Ask your agent or AI assistant.** Copy this message.
 
 ```text
-Please download and install the academic-response skill v1.0.2 from
-https://github.com/peiyanggao/academic-response-skill/tree/v1.0.2/academic-response
+Please download and install the academic-response skill v1.1.0 from
+https://github.com/peiyanggao/academic-response-skill/tree/v1.1.0/academic-response
 If you can read it but cannot install it, use it in this chat.
 ```
 
@@ -64,7 +83,7 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 
 <a id="中文"></a>
 
-# 回复学术审稿意见 v1.0.2
+# 回复学术审稿意见 v1.1.0
 
 **准确、精炼、有条理、有依据、不编造不漏答。**
 
@@ -82,10 +101,27 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 
 - **读懂审稿意见。** 拆出每个问题，找到审稿人质疑的结论或图表，分清编辑的明确要求和审稿人的建议。
 - **判断要不要补分析。** 看现有结果能回答什么，补做哪项分析才有用，哪些结论需要收窄。
-- **逐条起草回信。** 按原编号说明改了什么、改在哪里。不同意某项建议时，帮你把理由和依据写清楚。
-- **查看论文改动。** 在 Revised text 中，~~删去的文字~~用删除线标出，**新增的文字**加粗，未改文字保持原样。
+- **按意见改图。** 核实有争议的符号表示什么、是否应在这幅分图出现。保留待核要素，在副本上完成有依据的修改，再用导出图、图注和正文核对回信。[改图指南](academic-response/references/figures.md#中文)
+- **逐条起草回信。** 先直接回答每个子问，再说明改动。把每项主张对回具体原句或图面，保留指标、对照、方向和不确定性。分清回信补充的理由和真正写入文稿的解释。[回信核对指南](academic-response/references/reply.md#中文)
+- **查看论文改动。** 在 Revised text 中，~~删去的文字~~用删除线标出，**新增的文字**加粗。只标出有完整含义的改动，未改文字保持原样。
 - **核对回信和修订稿。** 找出漏答的问题、前后矛盾的数字，以及还在做却写成已完成的修改。也可以按需做七个维度的评阅，生成雷达图。
 - **回应复审意见。** 对照上一轮的回信，看看审稿人这次还想弄清什么。
+
+## 试一次改图
+
+> 审稿人说图 2b 的区间看不清，灰度下也分不清两条线。这是图、绘图代码和图注。请在副本上修改，按实际排版宽度检查，起草英文回复，并告诉我哪些地方核实过。
+
+技能会检查区间是否被点遮住、是否实际画出、代表什么。若有可核实的估计值，可以改绘图代码，再看新导出的图。只有截图时，也能指出可见问题并给出改法，不能从截图还原原始观测值。
+
+多幅分图排在同一页 PDF 时，可以指定审稿人提到的分图，逐格核对标签。工具会提示跨界文字，并区分独立的图例条目和其他条目中的同名片段。还可提示可提取文字框的大面积重叠。回到排版页重做读图任务，嵌入的位图仍需打开查看。
+
+> 图例两个组名都在，但审稿人怀疑曲线标反了。请从数据列追到每条线和每个符号，逐项核对符号旁的文字。保留数据，把无法确认的对应关系单列。
+
+两项图例文字对调后，搜整幅分图仍能找到两个组名。PDF 文字可提取时，可以[给每个图例条目单独选区](academic-response/references/figures.md#中文)，重新导出后再看位置。只核文字无法确定符号代表哪组。
+
+> 只有图 4b 要从厘米改成毫米。这是核实过的结果、改到一半的绘图代码和旧图注。请逐点核对数值和区间，保留图 4a。把代码已改的地方与导出图中确认的改动分开写。
+
+技能提供[绘图输入核对](academic-response/references/figure-data.md#中文)，可以比对提供的结果与实际绘图数值。遇到同名 SVG 标签，先在源码中定位目标组或文字对象。最终仍需查看成图有无裁切、能否读清。
 
 ## 《Nature》阿尔茨海默病研究的审稿实例
 
@@ -110,17 +146,19 @@ If your assistant cannot open links, paste the [short prompt](academic-response/
 
 ## 下载与使用
 
-**1. 直接下载。** [下载 v1.0.2 技能包（ZIP）](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.0.2/academic-response-v1.0.2.zip)，解压后把整个 `academic-response/` 文件夹导入支持 `SKILL.md` 的智能体。需要完整源代码时，可运行下面的命令。
+[技能目录](academic-response/SKILL.md)和下载包均含改图工具。提交前，请逐项对照英文回信和实际导出件。可查看[评测范围和局限](docs/validation.md#what-we-checked-for-v110)。
+
+**1. 直接下载。** [下载 v1.1.0 技能包（ZIP）](https://github.com/peiyanggao/academic-response-skill/releases/download/v1.1.0/academic-response-v1.1.0.zip)，解压后把整个 `academic-response/` 文件夹导入支持 `SKILL.md` 的智能体。需要完整源代码时，可运行下面的命令。
 
 ```sh
-git clone --depth 1 --branch v1.0.2 https://github.com/peiyanggao/academic-response-skill.git
+git clone --depth 1 --branch v1.1.0 https://github.com/peiyanggao/academic-response-skill.git
 ```
 
 **2. 让智能体或 AI 助手帮你安装。** 直接把这段话发给它。
 
 ```text
-请从下面的地址下载并安装 academic-response 技能 v1.0.2。
-https://github.com/peiyanggao/academic-response-skill/tree/v1.0.2/academic-response
+请从下面的地址下载并安装 academic-response 技能 v1.1.0。
+https://github.com/peiyanggao/academic-response-skill/tree/v1.1.0/academic-response
 如果能读取但不能安装，请在这次对话中按它的指引帮我回复审稿意见。
 ```
 

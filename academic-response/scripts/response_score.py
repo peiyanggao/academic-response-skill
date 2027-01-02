@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 
 VERSION = "pilot-2"
 SCHEMA = "requests-2"
-RELEASE = "1.0.2"
+RELEASE = "1.1.0"
 AXES = (
     ("language", 10, "语言清晰度", "Clarity"),
     ("reasoning", 20, "学术论证", "Reasoning"),

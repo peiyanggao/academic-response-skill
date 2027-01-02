@@ -4,6 +4,20 @@
 
 ## English
 
+### Build an answer list from the review
+
+Keep one private list from the source, unchanged by how the draft is organized. Work in the reviewer’s order. Read prose between headings and after the last numbered point. Count independent requests, including “please also”, negative instructions, objections and conditions without a question mark. A global answer can serve multiple points only if each point gives the local answer and a precise route to the evidence. When a reviewer offers A or B, explain the choice, then cover all requirements inside that option.
+
+For each source row record the actor, original anchor, the decision the reader needs and one slot per requested fact, reason, comparison, output or site of revision. Fill each slot with the actual answer sentence or identify the missing information and its impact. Respect limited scope. Mark a row outside only after checking every clause. A question in a methods paragraph can affect a figure or a conclusion. Sentences such as “The control is unclear” can require action. For a repeat by a second person, preserve their own point. A quoted copy inside the reply cannot create a new requirement.
+
+Example. An editor asks “Define a visit in the legend, state how repeat visits were counted and explain whether one visitor could dominate the mean.” A definition alone leaves two gaps. If only the definition is verified, supply it at the authorized location. Say that the available aggregate counts cannot distinguish per-person from per-visit weighting or determine how repeat visits affected the mean. Ask for the aggregation step and linked visit counts in the author note. Do not promise reanalysis or infer the rule.
+
+**Test what the reviewer can recover.** Turn each request into a short question before reading the draft. Ask it of that reviewer's reply with titles, cross-references and author notes covered. For a request about placement, the destination itself matters. For a scientific question, underline the actual value, role, decision, reason or consequence. When two answers share a sentence, point to what each adds. Try deleting the topic name. If only “we clarified it” remains, supply the missing answer. “We have X” leaves “did you try Y, why, and what might change?” open. Separate what the files show, what remains unknown and what that prevents you concluding. A supported refusal can be complete. A pending check remains pending. Record any unresolved reviewer need outside the letter as well.
+
+**Work one example in both directions.** Suppose a reviewer asks “What do queue length and scan time each measure? Why take the median? Did the two routes differ?” The proof defines both variables in Methods. The caption says only “Median by route”. No individual times or analysis record is available. A concise answer could read “Queue length counts waiting parcels. Scan time measures seconds per parcel (Methods). The caption identifies the statistic as the median by route. The median is less sensitive to extreme times than the mean. The analysis record would be needed to establish why it was chosen. Without route-specific scan times we cannot compare the two medians.” Use this wording only if the supplied definitions and evidence warrant it. Request the decision record and per-route results separately. Never say the caption explains the choice. A property of the statistic can help the reader without becoming the authors’ motive.
+
+**Check what kind of answer is required.** When asked to assess a proposed example, address whether it fits, give the evidence and say how it changes the interpretation. If a requested analysis is infeasible, give the strongest comparison still available and say precisely what it cannot test. An illustrative example cannot substitute for a sensitivity analysis. Conversely, a technical limitation need not block a requested explanation. Where a choice is permitted, finish one defensible route and state the decision.
+
 ### Choose the deliverable
 
 - If the author wants advice, start with the most important gap and why it matters. When the facts are available and a draft is requested, give the point-by-point reply directly. Omit Chinese commentary for an English-only request.
@@ -18,7 +32,55 @@ Keep a place for each requested output in the letter even when the author has su
 
 For “recalculate, withdraw, or specify the method in both places”, address the chosen route and each location it requires. If the choice is unknown, keep all options open. On the final pass, compare each language version with the original point. A note to the author does not answer a request missing from the letter.
 
+### Check the letter against the delivered copy
+
+Start with the finished edit. Keep an internal note for each original subquestion with the exact object, version, live passage or visible feature, and the strongest verb that evidence supports. Check the same facts in the final English words, including summaries and cross-replies. Keep that record outside the letter. When only a reply is requested, do not edit the manuscript to make the draft true.
+
+1. **Prove each part.** Split “we added X and Y to Methods and the caption” into four checks. Read each destination independently in the clean version. In tracked changes, accept additions and exclude deletions mentally or using a safe copy. Look at the actual graphic for “shows”. A source edit alone cannot establish a visible change. A proposal in the response cannot establish “the manuscript proposes”.
+2. **Match the verb to the record.** “Describes” needs live text. “Added”, “moved” and “corrected” need a prior state and a change, or specific author confirmation. For “removed”, confirm the old occurrence and inspect remaining live equivalents in the claimed scope. For “recalculated”, find the run or confirmation. For “improved”, find the comparison. Attribute a written rule to its source unless actual execution is verified. If a file only lacks a stated value, report that specific gap without asserting that no such value exists. A proof for author review establishes changes in that proof. Name the copy once outside the draft. Avoid implying that proposed text, a separate figure sheet or a new analysis has entered the manuscript.
+3. **Repair a mismatch at its source.** If a necessary edit is authorized and supported, finish it, refresh the proof and check again. Otherwise replace the unsupported clause with what is known, keep an explicit answer for the outstanding request, and ask only for the decisive missing record outside the letter. If the author confirms a change that conflicts with the supplied version, identify the version conflict before claiming that file contains it. Never turn an unseen file into “we have not done this”.
+4. **Read in both directions after the last edit.** Find the support for each clause, including numbers, verbs, section and scope. Then find the answer to each original concern, even a brief readability objection or a repeated request by a different reviewer. Recheck changed figure numbers, pages, quantities, dependent claims and exceptions after layout or compression. A section heading alone does not prove the detail that follows it.
+
+Example. The revised caption names the reference group. Methods already named it but gives no time window. The reader requested both facts in both places. If the dates are unconfirmed, a partial reply can say “We added the reference group to the caption of Fig. 1. Methods already identifies that group. Neither passage specifies the observation window.” Verify both passages before using that last sentence. Do not claim that the authors lack the dates.
+
+**Keep the location next to the fact.** Take the locations out of the draft and restore them one fact at a time. Put the location after the clause it supports. If both a description and a separate test appear, name the tested outcome immediately before its statistic. For example, “The caption gives each route’s share of parcels. The test in Table 2 compares journey times.” Use actual, verified anchors. A shared trailing list implies that the reader can find the entire assertion at each named destination. If a second site was requested and remains unchanged, say so only after checking it and explain the disposition.
+
+### Check scientific meaning before polishing
+
+**Check how you know.** “The rate was defined as …” requires the original definition. If two denominators yield the same rounded rate, state which calculation you tried and what would distinguish them. In a data table, check whether zero means none observed, no coverage, or missing by convention. An intervention’s purpose requires a rationale. A measured benefit requires an appropriate comparison. Carry the distinction into both the reply and the proposed edit. The optional check flags these transitions as `verify_original_definition`, `recorded_zero_vs_absence` and `verify_effect_beyond_aim`. Review each in context. A matching phrase alone proves none of them.
+
+**Protect the original position.** Read the old and new passages independently. Can the old text be true while the alleged earlier claim is false? If “wear may contribute” became “wear and load are possible causes”, write “The revision adds load as a second possible cause.” “We no longer attribute the damage to wear” invents an earlier commitment and obscures the retained possibility. When only the current passage is known, describe it in the present tense. If the reviewer asks what changed, identify what comparison remains unavailable.
+
+**Keep evidence with its owner.** For each estimate, ask which observations actually entered it. For each limitation, ask which conclusion it weakens. A graph may show the final hour of a shift while the mean covers the entire shift. The count of missed scans at warehouse A cannot explain an unmeasured delay at warehouse B. Use two sentences if needed. If no comparison has been run, say what comparison would decide the question. Calling the results compatible needs its own basis. Retain a reported comparison if the evidence supports it.
+
+**Check the last instruction by testing the output.** “Explain the rule, give a worked example and put the cutoff on the axis.” A full answer supplies the rule and a concrete application. The third request requires a visible cutoff on that axis. Give a reason and state the actual fallback if blocked. A request for an explanation can be met even if a separate file change remains open. Record both outcomes independently. Never mark the whole point complete on the strength of the first answer.
+
+Work from the actual change to the letter. With the draft reply hidden, copy the shortest intact statement and its necessary context from each named destination into private notes. Identify what was measured or assumed, for whom and against what, the relation, direction, time, conditions and strength of inference. Use the source terms directly when possible. Prepend the truthful action and location. A nearby result can help answer a reviewer, yet belong in a separate sentence with its own source. Do not assign intent, rationale or a new calculation from the result alone.
+
+**Try to disprove the paraphrase.** Could the source hold and the English still be wrong? Swap groups, change the denominator, keep a different endpoint constant or put the omitted qualifier back. Compare negation and uncertainty at the exact verb they modify. “May” cannot fix the wrong variable, denominator, source, subgroup or direction. Check that copyediting did not erase an established effect either. A correct revision claim still needs a sound underlying fact. Verify it independently of your own edit.
+
+| Fictional live passage | Unsafe inference | Safe wording for the letter |
+|---|---|---|
+| Mean delay fell for returning users on weekdays. | More users returned, or delay fell for everyone. | The revised passage reports a lower mean delay for returning users on weekdays. |
+| Greater scatter could change the rank. | Greater scatter could lower the rank. | The passage describes a possible change in rank. Its direction is uncertain. |
+| Failures were less frequent in A than in B. | B had fewer failures, or A prevented failures. | The passage reports a lower frequency of failures in A than in B. |
+| The caption defines the shaded region. The plot has no new key. | We added a key to the plot. | We defined the shading in the caption. The plot itself is unchanged. |
+
+In the last row, use change verbs only if both versions or confirmation support them. If the reviewer also asked why shading is relevant, give that reason or the specific limit in the reply. After narrowing any claim, check the original question again.
+
+### Confirm what the reader actually receives
+
+Check the last saved file. For Markdown, open the full document in the handoff renderer if available. Use a local renderer as a proxy only if you state that limit to the author. Check the deletion and bold spans, then read without deletions and without additions in turn. Compare these readings with the intended clean passage and the exact original. Inspect protected content on both sides of each edit, including exponents, intervals, signs, symbols, links between panels, citations and negations. In Markdown, escape a literal approximation sign as `\~` where supported. Keep changes separated from the preceding word, especially when deleting a comma and a clause. A pair count or stripping markers with a regular expression can miss text swallowed by a longer span. For Word, inspect both views including captions or text boxes. For PDF, inspect the affected pages visually.
+
+If a mark fails, repair the smallest affected span in the authorized copy. Reopen the export, compare both readings again and check every related English sentence. If display is uncertain, label the limitation to the author and supply the intended plain reading alongside the affected marked passage. Preserve the scientific wording and the requested revision marks. Keep the letter explicit about which files changed. Confirm a source link before asserting two views derive from the same records. Visual resemblance or a likely typo cannot prove provenance.
+
 ### Preserve the status of each action
+
+For [figure changes](figures.md#english), answer each point at the level of the panel. Mention the old label when a panel moved. Distinguish a corrected caption, a redrawn panel, a new analysis and replacement of the submitted file.
+
+If a redraw reveals a missing point, a switched series or a changed interval, identify the affected version. Tell the author about a defect in a working draft without attributing it to the submitted figure. For a confirmed correction to submitted data or artwork, describe what changed, where, and any verified effect on interpretation. Avoid calling it cosmetic while the effect is unknown.
+
+Use the figure number that belongs to the version being sent. If the later published version differs, put that cross-reference in the retrospective notes. When only the legend and axes were checked, limit the reply to those locations. If a band describes a reference prediction, do not describe it as an interval on each measurement.
 
 For a mixed revision, pair each claim with the exact object and version, the author’s latest statement and the evidence you inspected. Keep this working record private unless a status summary would help. A draft alone shows what the letter says. An author confirmation supports drafting in the author’s voice. Only an inspected file supports saying you verified its contents.
 
@@ -54,6 +116,10 @@ Revised text (proposed)
 We ~~successfully~~ analyzed ~~120~~ **114** records **after screening**.
 
 Read once without the deletions to check the revision, then without the additions to recover the original. Bold an entirely new sentence in full. If the original for a replacement is missing, label any suggested wording as proposed and leave it unmarked. Ask for the original only if an exact comparison is needed.
+
+**Read the original independently.** Locate the entire old reading in one paragraph, caption or cell on the actual page. Check both ends, any repeated phrase and everything in between. PDF extraction can insert a table, skip a line or switch columns. Preserve neighbouring material. Split a discontinuous edit into short, separately located changes. If the source is uncertain, give proposed wording alone. Never use the marked text as its own source.
+
+For local changes, leave shared clauses and sentence boundaries plain. Keep a number with its affected sign, comparison or unit. Separate distant edits within a sentence. Use whole-sentence replacement only when the sentence really changed throughout. Do not rewrite adjacent material just to show an edit. The optional [phrase marking helper](../scripts/revision_marks.py) can draft marks for short pairs of plain English passages. Run `python3 -I -B scripts/revision_marks.py < pairs.json` privately with `[{"old":"We used 15 trials.","new":"We used 12 trials."}]`. The output contains manuscript text. Check both readings, the rendered marks and scientific meaning. Use manual marks for complex markup, equations, ambiguous or reordered text.
 
 ### Write paragraphs the reader can verify
 
@@ -104,6 +170,40 @@ Outside the letter, flag the sample change and the need to revise the abstract. 
 
 > We retained quarterly estimates because annual aggregation would obscure the within-year changes addressed by our research question. We have clarified the time scale in the Methods. The quarterly estimates remain less precise for sites with fewer observations.
 
+### Check for omissions before delivery
+
+For longer letters with local text, run the [source coverage check](../scripts/review_coverage.py) from the skill directory. First run `python3 -I -B scripts/review_coverage.py reviews.txt`. Once written, run `python3 -I -B scripts/review_coverage.py reviews.txt reply.txt --changes marked.md`. Omit `--changes` for a clean reply only. Use excerpts from all relevant pages. Keep reviewer identities, rounds and anchors intact in those copies. If the input lacks stable labels, give the private copies matching labels such as RC2.7, one heading per line, followed by an answer on the next line. Preserve the user’s public numbering.
+
+The tool reports physical line numbers starting at 1. Look at unlabelled lines, mixed or repeated questions, missing or unexpected headings, copied questions, thin or reused answers and risky markup. Headings matched at line starts include RC2.7, R2C7 and numbered points under Reviewer 2. Combined headings, unsupported labels and same-line replies need manual inspection. It cannot decide scope, semantic coverage or whether the final page renders correctly.
+
+For a detailed check, add `--map ranges.json`. A private map such as `[{"source":[1,1],"skip":"heading"},{"source":[2,3],"parts":[[5,6],null]}]` ties each source interval to one reply interval per independently identified subquestion. Here the second part still needs an answer. Use `null` for open slots. Keep source ranges disjoint. Separate headings. Skip reasons are `context`, `heading`, `outside` and `duplicate`. Inspect each exclusion and reused span. Two short answers can share a sentence. A broad paragraph cannot hide an omitted subpart. Never infer complete coverage from an empty warning list.
+
+For a harder question use a part like `{"need":"purpose","reply":[5,6],"answer":"It represents scheduled demand."}` inside `parts`. Use a verbatim, unique answering clause on one physical body line, without its heading or notes. Give a separate reason, method, result or consequence its own part. Use `null` for the missing answer. Check the output for absent or shared clauses and for possible mentions without an answer. Request words and answer cues can be implicit, absent or misleading. Resolve each point by reading the original. Accepted need labels are `status, purpose, reason, method, definition, comparison, result, consequence, location, evidence, action, example, other`.
+
+The optional part `{"ask":"What does fare represent?","target":"fare","need":"purpose","reply":[5,5],"answer":"The fare represents cost per journey."}` binds a unique original phrase to an answering clause. Use `target` only with a literal term from `ask`. Read `unanswered_parts` and `other_point` first, then `inspect_substance_first` and each part’s `substance`. Review unquoted and reused rows separately. The cues can miss paraphrases, adjacent answers and implicit reasoning. They cannot infer whether a gap is justified. Do not expand a sound answer just to clear a cue.
+
+When using `ask`, read `inspect_unquoted_requests` for possible gaps between or after mapped phrases. Offsets are zero-based, end-exclusive in the whitespace-normalized source excerpt. Check `inspect_excluded_requests` for skipped lines that might contain an objection. For `example`, read the example itself. Check `outside_requested_figure` or `placement_still_open` against the export. The cues work best with explicit requests. A single broad quotation can conceal multiple subquestions.
+
+### Optional check of literal wording
+
+Start with `inspect_scope_first`. Inspect each listed `claim_link.cues` for a changed object, assignment, interval, agreement claim or prior position. Supply the original wording via `before` or `marked` when describing what changed. A retrospective statement can be flagged even when accurate. An omitted subject or conditional may lie just outside a selected clause. Read the neighboring words. The helper cannot judge scientific equivalence or identify facts omitted from both excerpts.
+
+For a long letter use the read-only [reply checker](../scripts/reply_check.py) on private UTF-8 text excerpts. Prepare the map yourself from final files. Run `python3 -I -B scripts/reply_check.py letter.md revisions.md < checks.json`. For example, the letter's line 3 claims two new measures. Check both against the first evidence file, lines 8 through 9, with `[{"reply":[3,3],"after":[1,8,9],"marked":true,"added":["precision","recall"]}]`. Repeat for a second destination. Inspect other claims on those lines too.
+
+Line numbers and evidence file positions start at 1. Use `marked` only for simple inline `~~old~~ **new**` manuscript edits, or replace it with `"before":[2,5,5]` for an original passage in a second evidence file. `present` checks the reply and the current excerpt. `added` and `removed` also check the corresponding old state. `keep` checks unchanged conditions in both manuscript states, independent of the reply. Use exact case and sufficient context. For PDF or Word, first locate live text and check the actual rendering separately.
+
+**Check a pair of whole clauses.** Use the optional [English cue comparison](../scripts/claim_review.py) through the same command. Example input `[{"reply":[3,3],"after":[1,8,9],"clause":{"claim":"The mean fell.","source":"The median may change."}}]`. Copy each clause verbatim once from its short range, including all qualifications. The source must appear in the final reading. For marked input add `"live":[2,1,1]` to use an actual rendered clean passage. Repeat for other claims and locations. Start with `inspect_science_first`, then read `inspect_any` and `meaning_review` for both local differences and surrounding context. The older `flagged_checks` lists wording checks only. Read the evidence for each cue. A missing hedge, reversed roles or new causal verb may change the result. Valid paraphrases also trigger cues. Unflagged summaries, implicit meanings, negation, dense numerical lists and changes of referent still require reading.
+
+For several destinations, make one check per place for the same complete claim. For “Section 2 and Section 4 state that cost fell.” one check might be `{"reply":[3,3],"site":"Section 2","subject":"cost","after":[1,8,9],"clause":{"claim":"cost fell.","source":"Average cost fell."}}`. Use a separate passage for Section 4. Optional `site` must occur once in the reply excerpt. Optional `subject` must occur in the quoted claim. Read `inspect_claim_links` for local risks and `inspect_site_map` for incomplete selections or shared evidence. Read `claim_link` alongside the wider context. These checks cannot locate every site, prove a heading belongs to a sentence or identify every unsupported fact. Use exact case for quoted terms, keep conditions, and repeat for every fact.
+
+**For disputed marks**, optionally include `"layer":{"edit":"assign","identity":{"basis":"record","at":[2,4,4]},"inclusion":null}` in one such row. Choose `assign, remove, display` or `preserve`. Record the location of a separate source for each decision with `record, confirmation, inference` or `conflict`, or `null` if absent. Read `check_figure_sources` and `hold_figure_changes`. The same record can support both if it answers both. A reference to the new edit itself cannot. Resolve uncertainty before changing meaning. The helper never sees the artwork, decides what the source proves or clears a file. Follow the [figure guide](figures.md#english). Keep all checks private. For a trace tied to a single unambiguous mark, optionally include both `"panel":"Panel C"` and `"mark":"rings"` inside `layer`. Check that each independent record explicitly concerns this panel, version and mark. Missing labels, cross-panel references and alias changes need inspection. A quiet check never authorizes an edit.
+
+With `"marked":true`, supply `"live":[2,1,2]` for the matching clean reading taken from an actual rendering in a separate plain excerpt. The anchors are then checked there, even when it disagrees with the markup preview. To check an isolated sentence run `python3 -I -B scripts/revision_marks.py --inspect < pairs.json` with an array of objects containing `old`, `new`, `marked` and optional `html`. Supply the actual inline HTML fragment, with an optional single paragraph and simple `del` and `strong` tags, from a trusted local renderer. Without it rendering remains unchecked. Text comparison normalizes spacing including around punctuation. Read spacing-sensitive and complex text manually. Do not send private text to a rendering service.
+
+Optionally supply `source_blocks` in each `--inspect` object, for example `["The field was dry.", "The road was wet."]`. Use independent, unmarked original paragraphs, captions or cells, one per element. A line wrap inside an element counts as a space. A missing or repeated match calls for a different anchor. The coverage report’s `inspect_deletion_lines` points to long deletions or possible intrusions such as a caption. It cannot detect every misplaced span. Always inspect the layout and confirm the affected object, including for a new insertion.
+
+The reply check flags a possible missing number at a named location (`confirm_value_at_named_site`), a set of items referred to collectively (`resolve_referenced_items`) and a ranking that may have lost its counting unit (`confirm_ranking_unit`). For example, verify whether “most visits” and “most distinct visitors” give the same ordering. Name each quantity at each location or restrict the claim to the supported subset. Separate what you calculated from what the paper explicitly reports. These language cues can also flag accurate paraphrases.
+
 ### Final check against the five requirements
 
 **Keep every reply accurate, concise, well organized and grounded in evidence. Invent nothing and address every question.** Check the version the author will actually use. Read each numbered answer on its own. If it points elsewhere, make sure the reference is precise and the reader can tell what the evidence means for this question. Remove a sentence only if the answer, supporting facts and limits remain clear.
@@ -117,6 +217,20 @@ When giving both advice and a draft, compare each with the original comment. Che
 Check signs, reference groups, denominators, time windows, intervals and figure numbers. Find support for “primary,” “only,” “all,” “significantly,” “we have revised,” “did not” and “unavailable.” If extra results change direction or precision, check the abstract, text, captions and reply. Flag only submission-relevant uncertainties and deliver the remaining work.
 
 ## 中文
+
+### 先从审稿原文列出要答的内容
+
+按照原信顺序做一份内部清单，不能从草稿反推。看标题之间的文字和最后一个编号之后的内容。逐个数独立要求，包括“还请”、禁止事项、质疑及没有问号的条件。多条共用一处解释时，各条仍给直接回答和准确的证据指向。如果对方允许 A 或 B，说明选择理由，再逐项满足所选方案内部的要求。
+
+每行记录谁提出、原位置、对方需要据此判断什么，分别给事实、理由、比较、产物和每个修改位置留一格。逐格指到回信中回答该项的具体分句，或交代所缺证据及其影响。尊重任务边界。看完一段的每个分句再决定是否排除。方法段里的问题也可能影响图或结论。“对照不清楚”即使没有问号也可能需要行动。另一位审稿人重复提问要保留对方自己的编号。回信中的引文不凭空增加一个问题。
+
+例如，编辑要求在图注定义一次到访，交代重复到访如何计数，并解释某个访客能否主导均值。只给定义仍漏两问。若仅定义已核实，在授权位置给出定义。另在信中说明，仅凭汇总次数无法确定按人还是按次加权，也不能确定重复到访对均值的影响。在作者说明里索取汇总步骤及能按人关联的到访次数。不承诺重算，也不猜计数规则。
+
+**检查审稿人实际能读到的答案。** 先把每个请求改写成短问句，再看草稿。遮住标题、转引和作者备注，只用这位审稿人收到的答句作答。问位置须交代去处，问科学问题则画出实际数值、用途、决定、理由或后果。多个答案共用一句时，分别指出新增的信息。试着删掉主题词，若剩下的只有“已澄清”，补回答案。“已有 X”仍未回答“试过 Y 吗、为什么、可能有何影响”。分清记录能说明的事实、未知项及因此不能得出的结论。有据拒绝可以答全，待核仍须保留。审稿人尚未得到的内容也记在信外。
+
+**用同一虚构问题双向核对。** 假设审稿人问“队长和扫描时间各测什么？为什么取中位数？两条路线有差异吗？”校样方法部分定义了两项指标，图注只写“分路线的中位数”，缺逐件时间和分析记录。可简答“队长是等待扫描的包裹数。扫描时间按每个包裹的秒数计（方法部分）。图注说明所用统计量是分路线的中位数。中位数比均值受极端耗时影响小。选择理由需要分析记录才能确认。缺少各路线的扫描耗时，无法比较两者的中位数。”示例仅在定义与证据吻合时适用。另向作者索取选择依据和各路线结果。不能说图注解释了选择原因。统计量的性质可以帮助读者理解，不能代替作者动机。
+
+**先判断对方要哪种答案。** 若问举例是否合适，就判断是否适用，给出依据和对解释的影响。指定分析暂时不可行时，先给仍有依据的比较，再说明它检验不了什么。例子不能代替敏感性分析。反过来，无法做新分析也未必妨碍解释例子。允许多选一时，完成一个有据可行的方案并说明选择。
 
 ### 选交付形式
 
@@ -132,7 +246,55 @@ Check signs, reference groups, denominators, time windows, intervals and figure 
 
 若对方允许“重算、撤回，或在两处说明方法”，写明选用方案及该方案要求的每一处位置。未确定选择时保留选项。交付前逐种语言回看原问题，给作者的提示不能替代回信中漏掉的请求。
 
+### 逐句对照交付稿
+
+先看实际改动。按原问题的子项在信外记下对象、版本、现行原句或可见图面，以及证据能支持的最强动词。拿最终英文逐句反查，包括总述和跨条引用。作者只要回信时，不擅改手稿来凑齐信中的说法。
+
+1. **拆开每项核对。** “在方法和图注中加入 X 和 Y”需要四次核对。分别读取清稿中的对应位置。遇到修订痕迹，按接受新增、排除删文后的文字判断，可在安全副本中查看。声称“图中显示”就要看图，改过源码不能证明导出图可见。写在回信里的建议也不能说成“论文中提出”。
+2. **按证据选择动词。** “现稿说明”需要现行文字。“新增、移至、纠正”要有改前改后的依据或作者具体确认。“删除”先证实原来有，再查所称范围内的同义残留。“重算”查运行记录或确认，“改善”查直接比较。只看过文字规定时注明规定出处，不能保证实际执行。某份文件没写数值，就把缺口限定在该文件。作者校样只能证明该副本的变化，可在信外统一说明所指版本。别把拟改文字、独立图样或新分析说成已写进手稿。
+3. **发现不符就纠正。** 必要修改已获授权且依据充分，可以补齐、更新校样再核。否则改写无据的分句，仍要在原条目正面回应未决问题。给作者的最少追问留在信外。作者确认的进度与手头版本不符，先说明版本冲突。未看见文件不能写成“我们没做”。
+4. **最后一次改动后双向复查。** 按句查依据，包含数值、动词、章节和范围。再按原信找答案，读图困难的简短理由和不同审稿人的重复要求都要照顾。排版、精简或翻译后重查图号、页码、量值、相关结论和例外。找到章节标题还要核实句中细节。
+
+示例。修订图注新增了参照组，方法原本就写了组别，两处均未写观察时段。对方要求两处都给出组别和时段。核清两处后，若日期未确认，可在部分答复中写 “We added the reference group to the caption of Fig. 1. Methods already identifies that group. Neither passage specifies the observation window.” 这不能推断作者没有日期记录。
+
+**位置紧跟对应事实。** 先去掉拟回复中的位置，再按事实一项一项补回。描述性结果和另一个检验同时出现时，在统计量前写出检验的实际对象。例如“图注给出各路线的包裹占比。表 2 的检验比较运输时间。”位置必须实际核实。句末并列多个地点，会让读者以为到每一处都能找到整句依据。若审稿人指定的第二处未改，核实后直接说明并交代如何处理。
+
+### 润色前核对科学语义
+
+**核对判断依据。** “定义为”要查到原定义。若两种分母都能复现同一个舍入值，写清本次试算的口径和据以区分的资料。表格里的零要分清未观察到、没有覆盖和缺失编码。说明设计目的要有理由，断言实际收益要有恰当比较。回信与改文都须保留这层限定。可选检查分别用 `verify_original_definition`、`recorded_zero_vs_absence` 和 `verify_effect_beyond_aim` 提示复读。词语相同无法证明推断成立。
+
+**保留原稿立场。** 分开读新旧两处。原文成立时，回信声称的旧观点是否仍可能为假？例如“磨损可能有影响”改成“磨损和载荷都可能是原因”，可答“修订稿增加了载荷这一可能原因”。若说“不再把损伤归因于磨损”，就把旧稿写成了定论，也抹去了新稿保留的可能性。只有现行段落时用现在时描述。对方追问改动时，说明还缺哪项前后对照。
+
+**让证据跟着对象走。** 对每个估计量问哪些观测实际参与计算，对每个局限问它削弱了什么结论。图可能只画末一小时，均值却覆盖整个班次。甲仓库的漏扫数量不能解释乙仓库未测的延误。必要时分两句写。若确认没做比较，指出怎样比较能解决问题。声称结果相容需要另有依据。原有比较确有证据时也应保留。
+
+**用交件检验最后一项要求。** “解释规则，给个算例，把阈值标在坐标轴上。”答全前两项要有规则和具体应用。第三项还需在轴上看到阈值。受阻时交代理由和实际替代措施。即使文件修改仍待办，也能答清单独的解释请求。分开记录两项结果，首问答清不能代表整段答完。
+
+从实际改动写到英文回信。暂时遮住回信，在信外逐处摘下最短完整表述及必要上下文。指出测量或假定了什么、适用对象、参照、关系、方向、时间、条件和推论强度。尽量沿用原词，前面只加真实动作与位置。邻近结果有助作答时，另写一句并标明各自出处。不能从结果反推出作者本意、选择理由或新做过计算。
+
+**尝试推翻改写。** 原文成立时，英文是否仍有可能出错？试着互换两组、换分母、让另一个终点保持不变，或恢复删掉的限定词。精准检查否定和不确定性修饰哪个动词。加上“可能”不能纠正变量、分母、来源、亚组或方向错误。也要防止润色抹掉有依据的效应。回信如实描述改动后，还要用独立于本次改动的依据核准事实。
+
+| 虚构的交件原意 | 无据推论 | 回信可用的表述 |
+|---|---|---|
+| 工作日回访用户的平均延迟降低 | 回访人数增加，或人人延迟都降低 | 修订段落报告了工作日回访用户的平均延迟降低。 |
+| 离散程度增加可能改变排名 | 离散程度增加可能降低排名 | 该段说明排名可能变化，方向尚不确定。 |
+| A 的故障频率低于 B | B 故障更少，或 A 防止了故障 | 该段报告 A 的故障频率低于 B。 |
+| 图注定义了阴影，图内未加新图例 | 已在图内加图例 | 我们在图注中解释了阴影，图面保持原样。 |
+
+末例只有在两版或明确确认支持时才用改动动词。若还问阴影的意义，信中另答原因或具体限制。每次收窄说法后再查原问题。
+
+### 看读者实际收到的内容
+
+核对最终保存版本。Markdown 优先在交付环境打开整份文档。若只用本地替代环境，在作者说明中说清。先核删除线和新增粗体的范围，再分别隐藏删文、隐藏增文，与预期清稿、确切原文逐项比对。检查改动两侧容易丢失的指数、区间、正负号、符号、面板对应、引用及否定词。支持转义的 Markdown 中，字面近似号可用 `\~`。尤其删除逗号和后接从句时，标记与前一个单词分开。只数标记对或用正则去掉标记，可能看不出更外层的删除范围吞掉了内容。Word 要核对两种视图中的图注及文本框。PDF 直接查看相关页面。
+
+标记显示不对，先在授权副本修复受影响的最短片段，再重开输出，比对两种读法并复核相关英文句子。若显示仍不确定，给作者说明限制，在受影响的标记片段旁另给预期无标记读法。保留科学原意和用户要求的修订标记。回信写清哪些文件实际改过。声称两个视图来自同一批记录时要有来源依据，不能靠视觉相似或猜测笔误确定出处。
+
 ### 保留每项行动的真实进度
+
+涉及[改图](figures.md#中文)时，把每个答复落到具体分图。移动面板时交代原编号。改了图注、重绘了分图、重做了分析和替换了投稿文件，分开确认。
+
+重绘时若发现漏点、组别对调或区间变化，先查出在哪一版。只在工作稿见到的问题，单列给作者，不推定送审图也有错。若确认更正了送审数据或图件，说明改了什么、位置及有依据的解释影响。影响未明时不要笼统说成排版微调。
+
+回信用本次送审稿的图号。日后发表时若又改号，在回顾记录中单列对应关系。只核过图注和坐标轴，就把回信结论限于这两处。参考预测的带状范围不能写成每个观测值的区间。
 
 同一轮有多种进度时，逐条对齐具体对象和版本、作者最新说法、实际查到的证据。仅在有助于统筹时展示。单看草稿只能说“信中写道”。作者确认后可以作者口吻起草。只有检查过相应文件，才能说自己核实了其中内容。
 
@@ -168,6 +330,10 @@ Revised text（拟改）
 我们~~成功~~分析了 ~~120~~ **114** 份**通过筛选的**记录。
 
 略去删除线部分应读出改后句，略去粗体部分应还原原句。整句新增时，整句加粗。若要替换的原句缺失，先给不带标记的建议稿，需要精确对照时再索取原句。
+
+**独立读回原稿。** 到原页同一正文段、图注或单元格中定位整个旧文，核对首尾、重复短语和中间的文字。PDF 抽取时可能插入表格、跳行或串栏。保留邻近内容，把不连续的改动分开标清位置。旧文存疑时只给拟改稿。不能拿标记稿本身当原稿。
+
+局部改动保留两版共用的分句和句界。数值与相关正负号、比较符或单位一起核。相隔较远的改动分开标。只有整句实质重写才整句替换，不为展示修改重写邻近文字。可选[短语标记工具](../scripts/revision_marks.py)为简短英文纯文本初拟修订。用 `[{"old":"We used 15 trials.","new":"We used 12 trials."}]` 在本地运行 `python3 -I -B scripts/revision_marks.py < pairs.json`。输出含稿件原文，留在本地。检查正反两种读法、标记渲染和科研含义。复杂格式、公式、歧义和语序大改处手工标记。
 
 ### 写出让对方能核实的段落
 
@@ -217,6 +383,40 @@ Revised text（拟改）
 **对方法保留异议。** 审稿人建议按年合并，但研究问题关注季度变化。作者已在方法中解释时间尺度，结果表也显示观测较少的站点估计精度较低。回复可同时交代保留原方案的依据和代价。
 
 > 我们保留了季度估计值，因为按年汇总会掩盖本研究关注的年内变化。我们已在方法部分明确时间尺度。观测较少的站点，其季度估计值的精度仍然较低。
+
+### 交付前反查漏答
+
+有本地长信时，在技能目录运行[原文覆盖检查](../scripts/review_coverage.py)。先用 `python3 -I -B scripts/review_coverage.py reviews.txt`，写好后用 `python3 -I -B scripts/review_coverage.py reviews.txt reply.txt --changes marked.md`。只有回信时省略 `--changes`。输入涵盖所有相关页，保留审稿人、轮次和原有定位。原文没有稳定编号时，可在内部副本加 RC2.7 等对应标识。每个标题单列一行，下一行起放答复。正式回信沿用用户要求的编号。
+
+工具报告从 1 起的物理行号。核查无编号行、混合或重复问题、缺失和多出的标题、照抄的原问、过短、空洞或重复使用的答复及标记风险。能识别行首 RC2.7、R2C7 和 Reviewer 2 下的编号等。合并标题、其他编号和同一行里的回答须人工核读。它不能确定范围、语义覆盖或最终页面是否显示正确。
+
+细查时加 `--map ranges.json`。内部清单例如 `[{"source":[1,1],"skip":"heading"},{"source":[2,3],"parts":[[5,6],null]}]`，每个原文区间下，按事先拆出的每个子问分别给回信区间。此例第二问待答，用 `null` 保留空位。原文范围不相交，不跨多个编号。跳过原因分别为 `context` 背景、`heading` 标题、`outside` 超出范围、`duplicate` 重复引文。逐项查看排除理由和共用答复。两个简短答案可在一句内，大段文字不能掩盖漏掉的子问。没有警报也不能据此声称已经答全。
+
+复杂问题可在 `parts` 中用 `{"need":"purpose","reply":[5,6],"answer":"It represents scheduled demand."}`。摘取正文中同一物理行内能唯一定位的作答原句，排除标题与备注。理由、方法、结果或后果能独立回答的各给一项，缺答用 `null`。检查未找到或重复共用的分句以及可能只提关键词的答句。问法和回答线索都可能隐含、缺失或误导，须回原文判断。支持的类别为 `status, purpose, reason, method, definition, comparison, result, consequence, location, evidence, action, example, other`。
+
+可选子项 `{"ask":"What does fare represent?","target":"fare","need":"purpose","reply":[5,5],"answer":"The fare represents cost per journey."}` 把唯一原问与实际答句相连。可选的 `target` 必须来自 `ask` 原词。先看 `unanswered_parts` 和 `other_point`，再看 `inspect_substance_first` 及各项的 `substance`。另查只给行号或复用的答句。改写、相邻句及隐含推理都可能误判，工具也无法判断未决理由是否成立。不要为消除提示而拉长完整的回答。
+
+使用 `ask` 时，看 `inspect_unquoted_requests` 中摘句之间或之后可能漏掉的要求。偏移从零起算，末端不含，按合并空白后的原文选段计算。检查 `inspect_excluded_requests` 中可能含有质疑的跳过行。对 `example` 找到例子本身。出现 `outside_requested_figure` 或 `placement_still_open` 时对照导出图。显式请求较易识别，整段只引一次仍可能漏拆子问。
+
+### 可选的逐词核对
+
+先看 `inspect_scope_first`，按其中各项的 `claim_link.cues` 查看对象、事实归属、时段、相容性或原稿立场是否有变。声称改动时以 `before` 或 `marked` 提供旧文。即使写对了，回顾原稿的句子也可能被标出。被摘掉的主语或条件可能紧挨分句，须连附近原文一起读。工具无法判定科学等价，也找不到两份摘录都没提的事实。
+
+长信可用只读[回信核对工具](../scripts/reply_check.py)查本地 UTF-8 文本片段。由助手根据最终文件准备对应关系。运行 `python3 -I -B scripts/reply_check.py letter.md revisions.md < checks.json`。例如回信第 3 行声称新增两个指标，用 `[{"reply":[3,3],"after":[1,8,9],"marked":true,"added":["precision","recall"]}]` 分别对照第一份依据文件第 8 至 9 行。另一位置再单列。继续检查同一行内的其他断言。
+
+文件和行号均从 1 开始。仅普通行内 `~~旧文~~ **新文**` 修订可用 `marked`。另有原稿时改用 `"before":[2,5,5]` 指定第二份依据文件的原句。`present` 查回信与现稿。`added`、`removed` 另查改前状态。`keep` 只查两版论文是否保留原条件，不要求回信复述。大小写要一致，保留足够上下文。PDF、Word 先定位现行文字，再另查实际渲染。
+
+**成对检查完整分句。** 同一命令可用[英文差异提示](../scripts/claim_review.py)。例如 `[{"reply":[3,3],"after":[1,8,9],"clause":{"claim":"The mean fell.","source":"The median may change."}}]`。从短范围内各摘录能唯一定位的原句，保留全部限定。出处必须在最终读法中可见。使用标记稿时可加 `"live":[2,1,1]` 指向实际渲染的清稿。其他主张及位置分别再查。先查 `inspect_science_first`，再看 `inspect_any` 和 `meaning_review`，分开看分句和上下文的变化。旧字段 `flagged_checks` 只列原有的措辞检查。逐项回到证据。丢失限定、主客倒置或新增因果动词都可能改变结论。合理改写也可能触发提示。未提示的总述、隐含意义、否定、密集数字与指代变化仍须读原文。
+
+同一完整主张提到多处时，逐处各查一次。英文为“Section 2 and Section 4 state that cost fell.”时，其中一项可用 `{"reply":[3,3],"site":"Section 2","subject":"cost","after":[1,8,9],"clause":{"claim":"cost fell.","source":"Average cost fell."}}`。第 4 节另取独立段落。可选的 `site` 在回信所选范围内须唯一。可选的 `subject` 须出自所摘主张。先看 `inspect_claim_links` 的局部风险和 `inspect_site_map` 的选段及共用证据问题，再将 `claim_link` 与上下文合读。工具不能认出所有位置、证明标题与句子的关系或发现全部无据事实。摘录保留大小写和限定，每项事实分别做。
+
+**争议图面要素**可在同一条中加 `"layer":{"edit":"assign","identity":{"basis":"record","at":[2,4,4]},"inclusion":null}`。操作选 `assign, remove, display` 或 `preserve`。两项判断分别定位另外的依据，类型为 `record, confirmation, inference` 或 `conflict`，无出处用 `null`。查看 `check_figure_sources` 和 `hold_figure_changes`。同一记录能回答两问时可以共用，不能拿新改文字自证。查清疑问再改变含义。工具看不到图，也无法判断记录能证明什么或批准提交。按[改图指南](figures.md#中文)复查。报告留在信外。 对单一且明确的符号，可在 `layer` 中同时给 `"panel":"Panel C"` 和 `"mark":"rings"`。分别核实独立依据是否明确对应这个面板、版本和符号。缺标签、跨面板和名称改变均需核读。没有提示也不能授权修改。
+
+使用 `"marked":true` 时，可用 `"live":[2,1,2]` 指定另一份纯文本中从真实渲染结果接收修订得到的对应清稿。即使与原始标记预读不符，也按该清稿查词。单句核对可运行 `python3 -I -B scripts/revision_marks.py --inspect < pairs.json`，数组内每项含 `old`、`new`、`marked` 和可选 `html`。最后一项提供可信本地渲染器的实际行内 HTML 片段，允许单个段落及简单 `del`、`strong` 标签。没有这一项时渲染仍未核实。文字比对会整理空白和标点前后空格。间距敏感及复杂格式另行人工核读。不要把私有文本送到外部渲染网站。
+
+运行 `--inspect` 时，每项可另给 `source_blocks`，例如 `["The field was dry.", "The road was wet."]`。从原稿独立读取未标记的正文段、图注或单元格，各放一个元素。元素内单次换行按空格处理。找不到或找到多处时须重新定位。覆盖报告的 `inspect_deletion_lines` 提示过长或疑似混入题注的删文，仍可能漏掉错位。即使是整段新增也要看版面并确认对象。
+
+回信检查会提示指定位置可能缺数字（`confirm_value_at_named_site`）、多项共指（`resolve_referenced_items`）及排名可能丢失计数口径（`confirm_ranking_unit`）。例如，“到访次数最多”和“不同访客最多”要分别核对排序。对每个位置点清实际列出的量，只写有据部分，分清自行推算和稿件明示。这些文字提示也会误报。
 
 ### 交付前按五项要求复核
 

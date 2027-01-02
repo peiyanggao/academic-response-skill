@@ -18,6 +18,8 @@
 !/academic-response/references/bias.md
 !/academic-response/references/claims.md
 !/academic-response/references/verification.md
+!/academic-response/references/figures.md
+!/academic-response/references/figure-data.md
 !/academic-response/references/reply.md
 !/academic-response/references/decision.md
 !/academic-response/references/followups.md
@@ -32,6 +34,13 @@
 !/academic-response/scripts/
 !/academic-response/scripts/percentage_counts.py
 !/academic-response/scripts/threshold_check.py
+!/academic-response/scripts/figure_edits.py
+!/academic-response/scripts/figure_check.py
+!/academic-response/scripts/figure_data.py
+!/academic-response/scripts/reply_check.py
+!/academic-response/scripts/claim_review.py
+!/academic-response/scripts/revision_marks.py
+!/academic-response/scripts/review_coverage.py
 !/academic-response/scripts/docx_evidence.py
 !/academic-response/scripts/case_lookup.py
 !/academic-response/scripts/response_score.py
@@ -61,6 +70,11 @@
 !/scripts/check_repo.py
 !/scripts/test_runtime.py
 !/scripts/test_assessment.py
+!/scripts/test_figures.py
+!/scripts/test_revision.py
+!/scripts/test_delivery.py
+!/scripts/test_meaning.py
+!/scripts/test_alignment.py
 !/scripts/test_stars.py
 !/scripts/update_stars.py
 !/docs/

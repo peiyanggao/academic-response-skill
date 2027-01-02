@@ -21,6 +21,16 @@ If a reviewer prescribes a method, [test whether it addresses the objection](met
 - **Look for a limit that is already sufficient.** With incomplete records, test the most and least favorable values consistent with the evidence. If every feasible value leads to the same decision, state the bound and remaining uncertainty. If the answer could change, identify the smallest extra fact that would settle it. Use the applicable, justified criterion, including whether equality counts. Never choose a threshold after seeing the result. A bound on observed records alone cannot establish a population effect.
 - **Test the most damaging exception.** Check what was excluded, held fixed or left out of a summary and whether it could invalidate the retained claim. Distinguish a missing result from one that rules the claim out. Resolve material inconsistencies before treating them as wording problems. A known error requires correcting the affected results and their downstream uses.
 
+**Separate the rule, its rationale and its effect.** Carry forward a documented cutoff direction, equality, denominator, unit, time window, comparison step and the decision it governed. If a detail is missing, preserve the known relation and isolate that detail. A strict inequality in Methods tells you how the rule is written. To assert how boundary observations were actually treated, check the implemented rule, affected records or author confirmation. If a legend conflicts with the method, name both readings and what would settle them. Check whether the difference changes inclusion, the plotted quantity or the conclusion before treating it as editorial.
+
+“Selected to reduce error” expresses an aim. To say it reduced error, compare the appropriate alternatives on comparable observations under the same metric and weighting. Identify what was tuned and on which observations. Improvement on those observations alone leaves generalization open. If only explaining a choice, report its basis and limits. Request a new comparison only when needed for the retained claim or explicitly required.
+
+### Explain why the distinction matters
+
+Give the shortest explanation that connects the design to the disputed inference. For changes in sampling, identify the independent unit and what information is lost, duplicated or reweighted. Fewer independent observations can make the same underlying effect harder to detect. The record count alone may tell little when readings share a subject or overlap in time. A difference in significance between two panels is not a test of the difference. If the question is about comparability, check the actual eligibility rule, dates, reference population, aggregation and adjustment separately for each side. A common label does not establish a common baseline.
+
+Before asking for new work, write the decision under each plausible outcome. If the recommendation would be unchanged, explain the remaining uncertainty briefly. If it could reverse, ask for the smallest discriminating check and name the conclusion at risk. If the author has already narrowed the claim, assess the revised wording. A missing provenance record may prevent naming a source even when the displayed quantity can be described. Use the available description without guessing the source.
+
 ### Which action closes the gap?
 
 | Current position | Recommend and stop when |
@@ -56,6 +66,16 @@ The development record shows this distinction. In D10.3, added simulations still
 - **先用已有信息**　如果可靠汇总已能唯一确定所求的量，直接算，写出关键算式和成立条件。求一个点估计、求它的不确定性、解释它为何变化，所需记录可能不同。若能构造两种都符合已知事实却给出不同答案的情形，指出能分清两者的那项信息。
 - **看看上下界够不够**　记录不全时，试算证据允许的最好和最坏情形。所有可行值都支持同一判断，就说明界限和剩余未知。若判断会变，找足以作决定的最少新增信息。沿用有依据的判据，核对等号是否计入。切勿按看到的结果事后选阈值。已观察记录的界限本身不能证明总体效应。
 - **找最可能推翻结论的例外**　核对哪些对象被排除、哪些量固定、汇总遗漏了什么，以及这些例外能否推翻保留的结论。缺少支持和已有结果否定结论，处理方法不同。实质冲突先追溯来源。已知错误要改到受影响的结果及所有引用它的地方。
+
+**把规则、理由和效果分开。** 对照原文保留已知的界限方向、等号、分母、单位、时间窗、比较步骤和据此作出的决定。细节不明只标出该项，不能连已知关系一并删去。方法中写明严格不等号，只能说明文字如何规定。声称边界观测实际如何处理，另查执行规则、相应记录或作者确认。图注与方法矛盾时写清两种读法和判别所需的记录。先判断是否改变入选范围、所画的量或结论，再决定能否只改文字。
+
+“为减少误差而选用”表示目的。要说误差确实降低，需在可比观测上按同一指标和权重比较相应方案。交代调了什么、用哪些观测调。只在这些观测上改善，不能推出可外推。若只问选择理由，说明依据和局限即可。只有保留的结论需要或对方明确要求，才提出新比较。
+
+### 说明这个区别为何影响判断
+
+用最短的解释把研究设计连到受质疑的推断。抽样改变时，说明独立单位是什么，哪些信息减少、重复或改变权重。独立观测减少可能使同样大小的真实效应更难检出。若同一个体有多次测量或时间重叠，记录总数本身不足以说明独立信息量。两个面板的显著性不同不能代替组间差异检验。若质疑可比性，分别核对两侧实际纳入规则、日期、参照人群、汇总和校正。名称相同不能确认基线相同。
+
+提出新增工作之前，先看每种可能结果对应什么决定。若建议不变，简要说明剩余不确定性。若可能逆转，指出受影响结论及能区分两种情形的最小核查。作者已收窄结论时，按现有表述判断。缺少来源记录有时不妨碍描述可见量，但不能据此认定其来源。
 
 ### 哪一步能解决问题？
 

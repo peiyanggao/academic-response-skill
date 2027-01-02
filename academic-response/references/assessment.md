@@ -10,9 +10,18 @@ Keep the author’s draft intact. For a qualitative review, follow the [reply gu
 
 ### Compare the original and the reply
 
+Test two different questions. Could a reader recover the requested decision, reason or result from the English alone? Can each fact and claimed action be recovered at the exact place named? Mark a correct statement at the wrong location as a location conflict and preserve any separate scientific error. A correct but unanswered topic stays open. Explicitly distinguish a justified refusal, an evidence-limited answer and a request left unresolved without explanation. Include a short repair that preserves any verified portion.
+
+Give separate findings for the scientific meaning of each English assertion, the answer to each request, and the basis of disputed artwork. Start with the largest consequence. At each claimed location reconstruct the fact from the actual deliverable before reading the paraphrase. Record a wrong entity, comparison, direction, qualifier or stage even when the keywords match. Distinguish contradiction, missing support and an accurate but partial statement. Give counts only with their units and scope.
+
+Ask each source question of its own answer with pointers and the revision hidden. A mention or a changed manuscript alone leaves it open. An unknown can be addressed by explaining the precise limit and its consequences. Check whether a new figure definition and its placement are independently supported. The words “may represent” in a reply leave a definitive new key unsupported. Correct the smallest affected clause or label, then recheck the original question.
+
+For a claimed [figure revision](figures.md#english), check the export at the requested location. For an in-panel request, hide the caption and sidebar. Record what the answer explains and what the delivered artwork accomplishes separately. For “no longer” check the original stance as well as the revision. A correct description of an incorrect change still needs correction. Record unsupported results under evidence and overstated progress under traceability. Keep the same rubric.
+
 1. Read every supplied page independently of the reply. Check the first and last point for every speaker in each round, the sequence between them, attachments and text after numbered lists. Mark gaps, skipped numbers and unreadable passages. Treat a paraphrase as a lead if the original is missing. In a mixed document, check the page layout and read the text immediately after each quotation. A direct answer can lack a response label. Neither a quote nor a general endorsement answers an outstanding point. Keep round, speaker, original number, subpart, location and strength. Split independently answerable requests. Keep mutually exclusive alternatives on a single row. Label a likely concern as an interpretation. Preserve the actual question.
 2. Separate instructions in the editor’s letter from applicable journal rules. Record the manuscript or article type, location and date checked for each source. Check the official URL for a public rule. A justified disagreement may fully answer a request. A binding instruction needs compliance, an allowed alternative or a documented waiver.
 3. Read the reply and add independent checks for central factual claims and claimed revisions. Separate the author’s account from observations in the matching result, table, attachment or manuscript version. Compare denominators and populations. If you have not seen a file, record that limit for the author. Leave the author's own verification status open unless confirmed.
+   Apply the [clause-by-clause reply checks](reply.md#english) to each asserted action and each named item at each destination. Retain separate findings for unsupported details inside otherwise correct sentences. Also flag unrequested claims made in summaries or notes to the reviewer, even if the original question has been answered.
    Check the fact and the progress verb separately. A correct quotation can still overstate sign-off. A revision with no further changes planned supports “revised”. Use “finalized” only with explicit confirmation of finalization. Track who confirmed which object in which version. Separate a request for approval from the decision, and a repository receipt from public access.
 4. Read the original documents again, paragraph by paragraph, against the list. Include unnumbered requests and later rounds. Mark this pass complete only after reconciling the whole supplied scope. For a second draft, keep the same list and evidence scope, adding and reassessing items in both drafts if the scope changes.
 5. Match each point to a reply location, finding and next action. A confirmed omission requires the complete response and a fully readable request. A complete point in an excerpt or quotation can support this local finding. If either is incomplete, limit the finding to what you saw. For a letter alone, usually assess clarity and tone and discuss internal consistency separately.
@@ -114,9 +123,18 @@ Use `revision`, `editor` or `evidence` for the record. List steps in a stable or
 
 ### 对照原意见与回信
 
+分两问核对。只读英文，能否说出审稿人要的决定、理由或结果？只查指定位置，能否找到每个事实和所称动作？内容正确却指错位置时记为位置冲突，若同时有科学错误则另记。只提及正确主题仍需补答。区分有依据的拒绝、证据所限的答复和未作解释的悬置。给出保留已核实内容的最短补法。
+
+分别报告英文陈述的科学含义、各项要求的实质答复及争议图面要素的依据。先说影响最大的问题。逐一从回信声称的交件位置还原事实，再读改写。即使关键词一致，也要指出对象、对照、方向、限定或进度的偏差。区分相互矛盾、缺少支持和准确但不完整。给出数量时说明单位和范围。
+
+逐问遮住转引和改稿，只读相应答句。仅提主题或只改文稿仍缺答。明确具体限制及后果也可正面回答未知项。新增图中定义和所在位置都要有独立依据。回信写“可能代表”也不能为确定的新图例背书。修正最小的出错分句或标签后，重查原问。
+
+回信声称[改了图](figures.md#中文)时，在指定位置查导出件。要求图内标注时遮住图注和侧栏。回信解释了什么、交件实际满足了什么分开记。“不再”既要核对新稿，也要核实原稿立场。回信如实描述了错误的修改，仍要纠正。结果缺依据记在事实与证据一致性，进度写过头记在修订可追溯性。沿用原评分维度。
+
 1. 先单独逐页读完原信。逐轮检查每位发言人的首条、末条和中间各项，另查附件和编号结束后的补充。标出缺页、跳号和无法辨认的段落。原信缺失时，回信转述只作线索。混排文件须回看原页和引文后的文字，直接作答时可能没有“回复”标题。不能把复述或总体肯定当成具体问题的答案。保留轮次、发言人、原编号、子项、位置和要求强度。可独立回答的事项分开列。互为替代的选项写在同一行。可能的顾虑标明是解读，保留原文实际要求。
 2. 分开记录编辑来信和适用的公开刊规。各自注明适用稿件或文章类型、具体位置、核对日期。公开规定核实官网链接。有依据的异议可以完整回答问题。硬性要求须满足、采用获准的替代方案或取得明确豁免。
 3. 再读回信，单列关键事实与声称完成的修订。将作者所述与实际查到的结果、表格、附件或对应稿件版本分开。核对分母和对象。助手没见过文件，向作者说明这个核查边界。作者本人是否已核验，以其确认或记录为准。
+   按[逐句回信核对](reply.md#中文)对每个动作、每个对象在每处的落实分别判断。一句中只有部分细节无据，也要单列。原问题已答，仍需查对方可见的摘要、附言中主动增加的断言。
    分开核对内容和进度动词。原文引述准确，仍可能夸大审批进度。确认已改且暂无再改计划，可以说 revised。只有明确确认定稿，才用 finalized。逐项记录谁确认了哪一版的什么对象，分别核对送批与获批、入库与公开。
 4. 拿清单逐段复读原材料，特别查没有编号的要求和后续轮次。对完所给全部范围，才标记为已复读。比较两稿时保持同一问题清单与材料范围。有新增事项，补入清单后两稿都重评。
 5. 逐项写明回答位置、判断和下一步。确认漏答须看过完整回信，且该项要求完整可读。片段和转引中完整出现的一项可以支持局部判断。任一条件不足时，只说在所给材料里看到什么。只有回信时，通常只评语言和语气，信内自洽性另说。

@@ -478,7 +478,54 @@ DISCLAIMED = re.compile(
     r"(?:(?!\b(?:but|instead|rather|please)\b|而是|只是|请|[,.!?;:。！？；，：\n\r]).)*")
 
 # Non-adjacent words in a single request. Labels are public descriptions, never user excerpts.
+FIGURE_MARKS = r"\b(?:curves?|lines?(?! of (?:work|research))|symbols?|colou?rs?|plots?|figures?|markers?|traces?|series|palette|panels? [a-z0-9])\b"
+WITHOUT_COLOUR = r"\b(?:gr[ae]yscale|colou?r[- ]?blind\w*|without colou?r|black[- ]and[- ]white|indistinguishable)\b"
 REQUESTS = {
+    "R01": (
+        (r"\b(?:figures?|panels?|legends?)\b.{0,25}?\b(?:sample sizes?|number of (?:replicates|runs|observations))\b", "sample size in figure"),
+        (r"\b(?:sample sizes?|number of (?:replicates|runs|observations))\b.{0,25}?\b(?:figures?|panels? [a-z0-9]|legends?)\b", "sample size in figure"),
+        (r"(?:图\s*\d+|fig(?:ure)?\s*\d+|分图|面板|图注|图例).{0,12}?(?:独立样本|样本量|独立重复|重复次数)", "图中样本量")),
+    # Keep a display cue close to the affected object. A bare resolution or
+    # a study of colour vision does not establish a figure request.
+    "R13": (
+        (r"\b(?:legends?|captions?)\b.{0,72}?\b(?:whereas|but|while|versus)\b.{0,25}?\b(?:axis|axes)\b.{0,25}?\b(?:units?|seconds?|minutes?|hours?|days?|mm|cm|ms|km)\b", "check units against axis"),
+        (r"(?:图注|图例|坐标轴|横轴|纵轴).{0,20}?(?:秒|分钟|小时|厘米|毫米|单位).{0,14}?(?:图注|图例|坐标轴|横轴|纵轴).{0,12}?(?:秒|分钟|小时|厘米|毫米|单位)", "图注与轴单位"),
+        (r"\b(?:figures?|panels?|axes|axis|plots?|insets?)\b.{0,36}?\b(?:wrong units?|units? (?:are |is )?(?:wrong|reversed|inconsistent))\b", "figure unit mismatch"),
+        (r"\b(?:axis|axes)\b.{0,35}?\b(?:units?|labelled|labeled|instead of|rather than)\b", "check axis label"),
+        (r"(?:图\s*\d+|分图|图中|面板|坐标轴|插图).{0,20}?单位.{0,6}?(?:错|写反|不符|不一致|缺|漏)", "图中单位有误")),
+    "R58": (
+        (r"\b(?:improve|revise|fix|redraw|replot|relabel|enlarge|resize)\s+(?:the\s+)?(?:figure|panel|plot)\s+(?:s?\d+[a-z]?|[a-z])\b", "inspect requested panel"),
+        (r"(?:改善|改进|修改|重画|重绘|调整|放大)(?:一下|这张)?(?:图\s*[sS]?\d+|分图\s*[a-z])", "核对指定分图"),
+        (r"\b(?:colour|color|visual) contrast\b|\bcontrast\b.{0,36}?\b(?:plotted curves|lines|symbols|labels|legend)\b", "visual contrast"),
+        (r"(?:图中|分图|标签|文字|两条线|配色|颜色).{0,12}?(?:对比度|分辨不出|无法辨认)", "成图可读性"),
+        (FIGURE_MARKS + r".{0,65}?" + WITHOUT_COLOUR, "distinguishable without color"),
+        (WITHOUT_COLOUR + r".{0,65}?" + FIGURE_MARKS, "distinguishable without color"),
+        (r"\b(?:legends?|labels?|ticks?|panels? [a-z0-9]|insets?|annotations?|figures?|images?)\b.{0,35}?"
+         r"\b(?:overlaps?|obscures?|conceals?|covering|covers|cropped|clipped|cut off|blurry|pixelated|too small|resolution|dpi|larger)\b", "figure legibility"),
+        (r"\b(?:resolution|dpi)\b.{0,25}?\b(?:figures?|panels? [a-z0-9]|plots?|charts?)\b", "figure resolution"),
+        (r"\b(?:larger|enlarge|increase|higher resolution|high[- ]resolution|higher dpi|move)\b.{0,32}?\b(?:axis labels?|tick labels?|legend text|panel labels?|figure resolution|figure files?)\b", "figure legibility"),
+        (r"(?:曲线|图例|线型|符号|标记|配色|图中|分图|红绿|图\s*\d+).{0,26}?(?:灰度|黑白|色盲|色觉|不用颜色|仅靠颜色|分不清|难以区分|区分不开)", "不用颜色区分"),
+        (r"(?:色盲|色觉|灰度|黑白|不用颜色|不靠颜色).{0,26}?(?:曲线|线型|图例|符号|标记|分图|配色|图\s*\d+|红绿)", "不用颜色区分"),
+        (r"(?:图\s*\d+|图像|图中|插图|彩图|原图|分图|面板|坐标轴|图例|刻度|轴标签|图的|图件|导出图).{0,18}?(?:分辨率|模糊|遮住|挡住|太小|放大|截断|裁切|裁掉|遮挡|重叠|看不清|字号)", "成图可读性"),
+        (r"(?:提高|调大|增大|放大|加大).{0,16}?(?:图的分辨率|图分辨率|图中文字|图例字号|轴标签|刻度字|分图标号)", "成图可读性")),
+    "R71": (
+        (r"\binsets?\b.{0,48}?\b(?:not (?:addressed|discussed|explained|described|mentioned|defined)|unexplained|undefined|not clear)\b", "explain inset"),
+        (r"\b(?:explain|describe|clarify|define|mention|discuss)\b.{0,30}?\binsets?\b", "explain inset"),
+        (r"(?:插图|内嵌图|内插图|小图|放大图|局部放大).{0,18}?(?:未解释|没有说明|没解释|未提及|没提到|缺少说明|未说明|没有提到|含义)", "解释插图"),
+        (r"(?:解释|说明|描述|补充).{0,12}?(?:内嵌图|内插图|局部放大图|图内小图)", "解释插图"),
+        (r"\b(?:what|which|explain|clarify)\b.{0,35}?\b(?:points?|dots?|arrows?)\b.{0,32}?\b(?:represent|indicate|mean|denote|correspond to|stand for)\b", "identify plotted marks"),
+        (r"(?:同色|两个|这两|红色|蓝色|黑色).{0,6}?(?:点|符号|标记).{0,14}?(?:代表|分别|对应|混淆|分不清|含义|什么意思)", "图中标记含义"),
+        (r"\b(?:what|which|do|does|identify|define)\b.{0,36}?\b(?:lines?|curves?|bars?|symbols?|colou?rs?)\b.{0,25}?\b(?:indicate|represent|denote|mean|stand for)\b", "meaning of graphical marks"),
+        (r"\b(?:show|overlay|plot|add|include)\b.{0,18}?\b(?:raw|individual|paired|all) (?:data )?(?:points?|observations?|values)\b", "individual data points"),
+        (r"(?:显示|绘制|叠加|标出|提供|补上|展示).{0,12}?(?:原始|个体|每个|配对)(?:数据点|观测值|散点|点)", "个体数据点"),
+        (r"(?:黑线|红线|实线|虚线|曲线|颜色|线型|点形|箭头).{0,10}?(?:代表|含义|表示|指代|对应)", "符号或线型含义"),
+        (r"\b(?:what|define|specify|explain|state|identify|clarify)\b.{0,35}?\b(?:error bars?|whiskers?|shaded areas?|shaded bands?)\b", "meaning of graphical marks"),
+        (r"(?:误差[线棒条]|阴影(?:区域|带|部分)?|虚线|实线).{0,12}?(?:什么|表示|指代|代表|含义|定义|标准差|标准误)", "误差或符号含义")),
+    "R93": (
+        (r"\b(?:lacking|lack|without|missing|omitted|invisible|not showing)\b.{0,18}?\berror bars?\b", "error bars not visible"),
+        (r"\b(?:add|draw|plot|plotting|include|show|display)\b.{0,26}?\b(?:error|uncertainty) (?:envelopes?|bands?|bounds?)\b", "display uncertainty"),
+        (r"(?:绘制|画出|画上|加上|补上|增加|标出|显示|补充).{0,10}?(?:误差带|误差包络|置信带|不确定性范围|不确定性带)", "补充不确定性"),
+        (r"(?:未给|未画|未标|看不见|未显示|看不到|省略|缺少).{0,7}?(?:误差棒|误差线|误差条|误差带)", "未见误差")),
     "R17": (
         (r"\b(?:rerun|recalculate|repeat|recompute|redo|remove|omit|delete|withdraw|drop|revise|retain)\b"
          r".{0,90}?\bor (?:else |explicitly |clearly )?(?:report|state|describe|identify|specify|clarify|explain|label|document|disclose|indicate|remove|delete|omit|withdraw|drop|revise)\b",
@@ -822,7 +869,12 @@ def suggest(rows, comment):
     records = tuple((r["rule"], r["cue_en"], r["cue_zh"], r["check_en"], r["check_zh"],
                      r["action_en"], r["action_zh"], r["limit_en"], r["limit_zh"]) for r in rows)
     examples, docs = public_index(records)
-    clean = DISCLAIMED.sub(" ", key(comment).replace("**", ""))
+    # Keep a figure abbreviation inside its request, including explicit disclaimers.
+    clean = re.sub(r"(?<![a-z0-9])fig(s?)\.\s*(?=[a-z]{0,2}\s*\d)", r"figure\1 ",
+                   key(comment).replace("**", ""))
+    # Keep lettered supplements together before sentence and disclaimer handling.
+    clean = re.sub(r"(\bfigures? [a-z]{0,2}\d+)\.([a-z])\b", r"\1\2", clean)
+    clean = DISCLAIMED.sub(" ", clean)
     units = normalized_units(clean)
     if not units or not rows:
         return []
